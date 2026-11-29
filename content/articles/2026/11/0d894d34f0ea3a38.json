@@ -1,0 +1,35 @@
+{
+  "id": "0d894d34f0ea3a38",
+  "slug": "8-k-icahn-enterprises-l-p-0000813762-filer",
+  "titleZh": "Icahn Enterprises 8-K 文件",
+  "titleOriginal": "8-K - ICAHN ENTERPRISES L.P. (0000813762) (Filer)",
+  "summary": "SEC 8-K 文件显示，Icahn Enterprises L.P. 于2026年11月27日提交项目5.02（离任/任命董事及高管及补偿安排）。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "SEC 8-K 文件于2026年11月27日提交",
+    "涉及项目5.02关于高管变动",
+    "文件大小197 KB"
+  ],
+  "category": "policy",
+  "tags": [
+    "SEC",
+    "8-K",
+    "Icahn Enterprises",
+    "公司治理",
+    "高管变动"
+  ],
+  "entities": [
+    "ICAHN ENTERPRISES L",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/813762/000110465926132525/0001104659-26-132525-index.htm",
+  "publishedAt": "2026-11-27T22:15:20.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "19bf3ce913963ee1",
+  "status": "published"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "944e40e4f017e850",
+  "slug": "8192-285b-32",
+  "titleZh": "8192张昇腾训出285B大模型权重开源",
+  "titleOriginal": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+  "summary": "国产昇腾芯片训练出2850亿参数大模型，权重已开源，并同步发布32页训练手册。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "昇腾芯片训练285B大模型",
+    "大模型权重全面开源",
+    "发布32页训练手册"
+  ],
+  "category": "ai",
+  "tags": [
+    "国产AI",
+    "昇腾",
+    "大模型",
+    "开源",
+    "训练"
+  ],
+  "entities": [],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/11/513535.html",
+  "publishedAt": "2026-11-28T14:12:50.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "bd94e58b6ff68e33",
+  "status": "published"
+}

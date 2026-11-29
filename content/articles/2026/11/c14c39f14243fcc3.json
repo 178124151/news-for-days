@@ -1,0 +1,34 @@
+{
+  "id": "c14c39f14243fcc3",
+  "slug": "the-iran-war-could-shatter-rising-expectations-of-surplus-oi",
+  "titleZh": "伊朗战争可能打破月内预期的石油供应过剩",
+  "titleOriginal": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+  "summary": "投资者预计中东产量回升，可能导致自战争爆发以来首次出现石油供应过剩，油价11月出现回调。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "投资者预计中东产量回升",
+    "或导致石油供应出现过剩",
+    "油价在11月出现回调"
+  ],
+  "category": "finance",
+  "tags": [
+    "石油",
+    "中东",
+    "供应过剩",
+    "油价",
+    "地缘政治"
+  ],
+  "entities": [
+    "The Iran"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+  "publishedAt": "2026-11-28T14:34:51.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "339581c8edaf18e7",
+  "status": "published"
+}

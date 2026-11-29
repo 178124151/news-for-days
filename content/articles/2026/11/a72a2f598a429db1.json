@@ -1,0 +1,36 @@
+{
+  "id": "a72a2f598a429db1",
+  "slug": "trump-backed-world-liberty-financial-blames-binance-after-cr",
+  "titleZh": "特朗普背后的 World Liberty Financial 责怪币安代币跌超 50%",
+  "titleOriginal": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+  "summary": "与特朗普家族背靠背的 World Liberty Financial 相关的加密货币在过去一天内价值下跌超过 50%。该项目随后将跌幅归咎于 Binance。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "World Liberty Financial 关联代币跌幅超过 50%",
+    "项目方将跌幅归咎于 Binance",
+    "涉及特朗普家族背景的加密项目"
+  ],
+  "category": "finance",
+  "tags": [
+    "World Liberty Financial",
+    "加密货币",
+    "币安",
+    "特朗普",
+    "市场波动"
+  ],
+  "entities": [
+    "Trump",
+    "World Liberty Financial",
+    "Binance"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+  "publishedAt": "2026-11-28T21:25:53.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5ced4a6d63f3094c",
+  "status": "published"
+}

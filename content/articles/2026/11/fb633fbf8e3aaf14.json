@@ -1,0 +1,34 @@
+{
+  "id": "fb633fbf8e3aaf14",
+  "slug": "govees-smart-outdoor-lights-are-30-percent-off-just-in-time-",
+  "titleZh": "Govee 智能户外灯光假日促销 30% 折扣",
+  "titleOriginal": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+  "summary": "Govee 50英尺永久户外灯光在 Amazon 和 Govee 以 125.99 美元售出，降价 54 美元创历史低价。100英尺和 150英尺款式也有不同程度优惠。产品支持 1600 万种颜色、100 preset 灯光场景及音乐模式，可通过语音助手控制，适合假日装饰。",
+  "keyPoints": [
+    "Govee 户外灯光假日促销折扣力度大",
+    "多规格产品线有不同优惠幅度",
+    "支持多种智能控制功能"
+  ],
+  "category": "tech",
+  "tags": [
+    "Govee",
+    "智能灯光",
+    "假日促销",
+    "零售优惠",
+    "Matter 兼容"
+  ],
+  "entities": [
+    "Govee"
+  ],
+  "sourceId": "theverge",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+  "publishedAt": "2026-11-28T21:15:00.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 30,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a532fe2fe173e1d3",
+  "status": "published"
+}

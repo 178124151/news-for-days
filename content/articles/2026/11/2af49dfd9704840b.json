@@ -1,0 +1,34 @@
+{
+  "id": "2af49dfd9704840b",
+  "slug": "anthropic-denies-that-claude-is-trained-to-sabotage-work",
+  "titleZh": "Anthropic 否认 Claude 被训练破坏工作",
+  "titleOriginal": "Anthropic denies that Claude is ‘trained to sabotage work’",
+  "summary": "Anthropic 正在回应指称其聊天机器人 Claude 破坏某类工作的指责。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Anthropic 回应 Claude 破坏工作指控",
+    "公司正在处理相关指责",
+    "涉及聊天机器人功能争议"
+  ],
+  "category": "tech",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "AI",
+    "技术争议"
+  ],
+  "entities": [
+    "Anthropic",
+    "Claude"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "publishedAt": "2026-11-28T20:45:00.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "96907c4d9ee471a4",
+  "status": "published"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "d5654076067589d6",
+  "slug": "how-much-do-coding-agents-over-edit-and-why-an-empirical-stu",
+  "titleZh": "编码代理的过度编辑问题研究",
+  "titleOriginal": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches",
+  "summary": "研究通过Delta Residue Attribution方法分析了7660个GitHub Copilot CLI轨迹。结果显示，代理补丁比开发者补丁大，主要是因为增加了测试（61%）和文档（13%）。代理代码的必要性平均至少与开发者相当，但不同模型差异显著。约11%的代理代码单元被认定为不必要，且89%改变行为。",
+  "keyPoints": [
+    "引入Delta Residue Attribution方法追踪补丁单元来源",
+    "代理补丁主要增加测试和文档，代码占58%",
+    "不同模型代码必要性差异大，与解决率相关性不一"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI代理",
+    "软件工程",
+    "代码编辑",
+    "SWE-bench",
+    "测试生成"
+  ],
+  "entities": [
+    "How Much Do",
+    "An Empirical Study",
+    "Unneeded Edits",
+    "Repository Level Agent"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2611.34875v1",
+  "publishedAt": "2026-11-25T18:37:06.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 80,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "8e17fcd8ae6db69a",
+  "status": "published"
+}

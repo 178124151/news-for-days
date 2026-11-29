@@ -1,0 +1,36 @@
+{
+  "id": "304cc5bc82560454",
+  "slug": "8-k-flyte-aviation-inc-0001716621-filer-304cc5",
+  "titleZh": "Flyte Aviation 8-K 文件",
+  "titleOriginal": "8-K - Flyte Aviation, Inc. (0001716621) (Filer)",
+  "summary": "SEC 8-K 文件显示，Flyte Aviation Inc. 于2026年11月27日提交项目1.01（进入重大契约）、项目3.02（未注册证券发行）及项目9.01（财务报表及展品）",
+  "keyPoints": [
+    "SEC 8-K 文件于2026年11月27日提交",
+    "包含项目1.01、3.02及9.01内容",
+    "文件大小407 KB"
+  ],
+  "category": "policy",
+  "tags": [
+    "SEC",
+    "8-K",
+    "Flyte Aviation",
+    "公司文件",
+    "合规"
+  ],
+  "entities": [
+    "Flyte Aviation",
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1716621/000143774926038392/0001437749-26-038392-index.htm",
+  "publishedAt": "2026-11-27T22:15:48.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "62c68e51a5775d46",
+  "status": "published"
+}

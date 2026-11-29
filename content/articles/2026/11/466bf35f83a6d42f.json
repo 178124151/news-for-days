@@ -1,0 +1,32 @@
+{
+  "id": "466bf35f83a6d42f",
+  "slug": "466bf35f83a6d42f",
+  "titleZh": "中国物流与采购联合会：物流行业平台化转型意愿较为明显",
+  "titleOriginal": "中国物流与采购联合会：物流行业平台化转型意愿较为明显",
+  "summary": "中国物流与采购联合会发布《2026物流平台与运力发展报告》，显示物流行业平台化转型意愿明显。网络货运平台在运力筛选、在途监控、服务管控等数字化能力优势渐显，高价值电子产品运输核心竞争力增强。调查显示60.34%传统物流企业有转型或拓展物流平台业务意愿，较上年显著上升。",
+  "keyPoints": [
+    "物流行业平台化转型意愿明显",
+    "网络货运平台数字化能力优势渐显",
+    "传统物流企业转型意愿显著上升"
+  ],
+  "category": "tech",
+  "tags": [
+    "物流",
+    "平台化",
+    "网络货运",
+    "数字化",
+    "运力发展"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4090212944771719?f=rss",
+  "publishedAt": "2026-11-29T03:00:48.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "16142e9ed3fee3dd",
+  "status": "published"
+}

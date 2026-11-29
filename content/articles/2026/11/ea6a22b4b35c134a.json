@@ -1,0 +1,32 @@
+{
+  "id": "ea6a22b4b35c134a",
+  "slug": "ea6a22b4b35c134a",
+  "titleZh": "云锋金融缩减虚拟资产投入",
+  "titleOriginal": "加密货币热潮降温 云锋金融缩减虚拟资产投入",
+  "summary": "FT中文网报道，保险公司云锋金融决定将去年募集的部分资金改用于偿还贷款，原先计划用于发展虚拟资产相关服务。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "云锋金融缩减虚拟资产投入",
+    "部分资金改用于偿还贷款",
+    "原计划发展虚拟资产服务"
+  ],
+  "category": "finance",
+  "tags": [
+    "云锋金融",
+    "虚拟资产",
+    "加密货币",
+    "保险公司",
+    "资金调配"
+  ],
+  "entities": [],
+  "sourceId": "ftchinese",
+  "sourceName": "FT中文网",
+  "sourceUrl": "https://www.ftchinese.com/story/42a09e1f-cf12-4cda-9117-1fbff2041506",
+  "publishedAt": "2026-11-26T16:00:00.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "16cc415e85532eea",
+  "status": "published"
+}

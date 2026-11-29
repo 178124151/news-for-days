@@ -1,0 +1,34 @@
+{
+  "id": "5ac96022fe0ad0a7",
+  "slug": "xai-90",
+  "titleZh": "xAI联创张国栋戴自航创业",
+  "titleOriginal": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+  "summary": "xAI联创张国栋与戴自航成立新公司，号称90天搓出互联网时光机，项目仍处于热身阶段。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "xAI联创成立新公司",
+    "号称90天搓出互联网时光机",
+    "项目处于热身阶段"
+  ],
+  "category": "ai",
+  "tags": [
+    "xAI",
+    "创业",
+    "AI产品",
+    "张国栋",
+    "戴自航"
+  ],
+  "entities": [
+    "xAI"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/11/513507.html",
+  "publishedAt": "2026-11-28T12:53:02.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b964ee7b8f4d3f99",
+  "status": "published"
+}

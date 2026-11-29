@@ -1,0 +1,31 @@
+{
+  "id": "2695016f9bedfaed",
+  "slug": "2695016f9bedfaed",
+  "titleZh": "台湾选举决战双北",
+  "titleOriginal": "台湾选举决战双北",
+  "summary": "FT中文网报道，分析人士认为蒋万安阵营近期选举策略有效，成功阻止‘洋流’扩大领先优势，现阶段两人选情处于紧绷的拉锯状态。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "蒋万安阵营策略有效",
+    "阻止‘洋流’扩大领先",
+    "两人选情处于拉锯状态"
+  ],
+  "category": "finance",
+  "tags": [
+    "台湾选举",
+    "蒋万安",
+    "拉锯状态",
+    "双北"
+  ],
+  "entities": [],
+  "sourceId": "ftchinese",
+  "sourceName": "FT中文网",
+  "sourceUrl": "https://www.ftchinese.com/story/aa353248-5644-41cc-b8d9-0a8eceb84e71",
+  "publishedAt": "2026-11-26T16:00:00.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "96c44337a47ee875",
+  "status": "published"
+}

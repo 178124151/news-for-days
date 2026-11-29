@@ -1,0 +1,32 @@
+{
+  "id": "353d5d589eb923fd",
+  "slug": "15-2",
+  "titleZh": "江西下达15.2亿元促进高质量发展激励资金",
+  "titleOriginal": "江西下达15.2亿元促进高质量发展激励资金",
+  "summary": "江西省财政厅修订《江西省促进高质量发展激励资金管理暂行办法》，将设有独立财政体制和国家金库的国家级开发区纳入省级激励资金分配对象。同步下达2026年促进高质量发展激励资金15.2亿元，较上年增长3.1%。",
+  "keyPoints": [
+    "江西省修订激励资金管理办法",
+    "国家级开发区纳入省级资金分配",
+    "2026年下达15.2亿元激励资金"
+  ],
+  "category": "tech",
+  "tags": [
+    "江西",
+    "开发区",
+    "财政资金",
+    "高质量发展",
+    "激励政策"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4090211190389382?f=rss",
+  "publishedAt": "2026-11-29T02:41:26.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "46d1279a510cf141",
+  "status": "published"
+}

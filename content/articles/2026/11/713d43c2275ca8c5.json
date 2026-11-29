@@ -1,0 +1,36 @@
+{
+  "id": "713d43c2275ca8c5",
+  "slug": "u-s-denies-iran-claims-over-uss-abraham-lincoln-strike-and-h",
+  "titleZh": "美国驳斥伊朗海军称击沉 Abraham Lincoln 的说法",
+  "titleOriginal": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+  "summary": "美国中东部司令部否认伊朗海军司令关于其部队在战争首日击沉 Abraham Lincoln 航母的说法。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "美国中东部司令部否认伊朗说法",
+    "涉及 Abraham Lincoln 航母被击沉",
+    "事件发生在战争首日"
+  ],
+  "category": "finance",
+  "tags": [
+    "军事",
+    "伊朗",
+    "美国海军",
+    "霍尔木兹海峡",
+    "冲突"
+  ],
+  "entities": [
+    "Iran",
+    "USS Abraham Lincoln",
+    "Hormuz"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+  "publishedAt": "2026-11-28T14:06:43.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "974f2786109a96bc",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "70f00a8c8e5d3890",
+  "slug": "iran-reportedly-used-starlink-in-military-operations-against",
+  "titleZh": "伊朗 reportedly 使用 Starlink 进行军事行动",
+  "titleOriginal": "Iran reportedly used Starlink in military operations against U.S.",
+  "summary": "外媒报道称伊朗在针对美国的军事行动中使用了Starlink。SpaceX CEO Elon Musk事后表示不满。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "伊朗 reportedly 在军事行动中使用 Starlink",
+    "针对美国的军事行动",
+    "SpaceX CEO Musk 事后表示不满"
+  ],
+  "category": "tech",
+  "tags": [
+    "Starlink",
+    "伊朗",
+    "军事",
+    "SpaceX",
+    "美国"
+  ],
+  "entities": [
+    "Iran",
+    "Starlink"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+  "publishedAt": "2026-11-28T22:28:01.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7f5f77efff71e356",
+  "status": "published"
+}

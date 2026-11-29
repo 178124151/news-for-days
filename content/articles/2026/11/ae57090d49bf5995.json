@@ -1,0 +1,35 @@
+{
+  "id": "ae57090d49bf5995",
+  "slug": "8-k-sentinel-holdings-ltd-0000889353-filer",
+  "titleZh": "8-K - Sentinel Holdings Ltd. (0000889353) (Filer)",
+  "titleOriginal": "8-K - Sentinel Holdings Ltd. (0000889353) (Filer)",
+  "summary": "Filed: 2026-11-27 AccNo: 0001096906-26-001913 Size: 132 KB Item 1.02: Termination of a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits",
+  "keyPoints": [
+    "Filed: 2026-11-27 AccNo: 0001096906-26-…",
+    "8-K - Sentinel Holdings Ltd. (000088935…",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "Sentinel Holdings Ltd",
+    "Filer",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Sentinel Holdings Ltd",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/889353/000109690626001913/0001096906-26-001913-index.htm",
+  "publishedAt": "2026-11-27T22:10:27.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 36,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "ab745ea6bd79f884",
+  "status": "published"
+}

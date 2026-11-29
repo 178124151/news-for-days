@@ -1,0 +1,36 @@
+{
+  "id": "9294d9bc13983732",
+  "slug": "interpretable-and-accurate-hybrid-decision-trees-with-select",
+  "titleZh": "可解释且准确的混合决策树",
+  "titleOriginal": "Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits",
+  "summary": "研究人员提出一种混合树架构，集成特征分割和案例分割，并引入一种利用选择性案例方法的新型分割方式。实验表明，该方法在平衡特异性与简洁性的同时，产生浅树且性能可与集成方法相媲美。",
+  "keyPoints": [
+    "提出混合树架构，集成特征分割与案例分割",
+    "引入利用选择性特征的新型案例分割方法",
+    "实验显示性能可与集成方法相媲美，且产生浅树"
+  ],
+  "category": "ai",
+  "tags": [
+    "机器学习",
+    "决策树",
+    "可解释性",
+    "混合模型",
+    "案例分割"
+  ],
+  "entities": [
+    "Interpretable",
+    "Accurate Hybrid Decision",
+    "Selective Case Based"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2611.34887v1",
+  "publishedAt": "2026-11-25T18:45:35.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 75,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "dbbf8d315e5a00d8",
+  "status": "published"
+}

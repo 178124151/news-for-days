@@ -1,0 +1,30 @@
+{
+  "id": "7836ef0ecab71dac",
+  "slug": "what-x2019-s-the-most-tax-efficient-way-to-donate-to-charity",
+  "titleZh": "税务高效的慈善捐赠方式",
+  "titleOriginal": "What&#x2019;s the most tax-efficient way to donate to charity?",
+  "summary": "材料信息有限。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "材料信息有限",
+    "税务高效的慈善捐赠方式",
+    "详见原文"
+  ],
+  "category": "finance",
+  "tags": [
+    "税务",
+    "慈善",
+    "捐赠"
+  ],
+  "entities": [],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
+  "publishedAt": "2026-11-28T14:27:00.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 0,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a4d0b1d70c128c18",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "bee72a1731612c1b",
+  "slug": "ai-data-center-boom-strains-construction-labor-across-the-u-",
+  "titleZh": "美国AI数据中心建设潮压缩建筑劳动力",
+  "titleOriginal": "AI data center boom strains construction labor across the U.S.",
+  "summary": "CNBC前往德克萨斯州阿比林，探究AI数据中心建设热潮对当地经济的双向影响。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "AI数据中心建设在阿比林等地兴起",
+    "影响当地经济呈现正负两方面",
+    "引发建筑劳动力市场压力"
+  ],
+  "category": "finance",
+  "tags": [
+    "AI",
+    "数据中心",
+    "建筑业",
+    "劳动力",
+    "美国经济"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+  "publishedAt": "2026-11-28T14:00:01.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d8fb8e9f8430be5f",
+  "status": "published"
+}

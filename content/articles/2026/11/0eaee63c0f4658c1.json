@@ -1,0 +1,32 @@
+{
+  "id": "0eaee63c0f4658c1",
+  "slug": "1700",
+  "titleZh": "新疆油田天然气日产突破1700万立方米",
+  "titleOriginal": "新疆油田天然气日产突破1700万立方米 创历史新高",
+  "summary": "中石油获悉，新疆油田天然气日产量首次突破1700万立方米，创历史新高。地处准噶尔盆地的新疆油田是国家重要油气生产基地。今年以来，多个区块新井陆续投入生产，同时深挖老井产气潜力。",
+  "keyPoints": [
+    "新疆油田天然气日产量突破1700万立方米",
+    "创投产以来历史最高产量",
+    "多个区块新井投产及老井深挖潜力"
+  ],
+  "category": "tech",
+  "tags": [
+    "新疆油田",
+    "天然气",
+    "能源产量",
+    "中石油",
+    "准噶尔盆地"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4090174380177801?f=rss",
+  "publishedAt": "2026-11-29T02:22:23.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d28c4285cf2e8aae",
+  "status": "published"
+}

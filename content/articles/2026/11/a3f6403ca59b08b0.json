@@ -1,0 +1,35 @@
+{
+  "id": "a3f6403ca59b08b0",
+  "slug": "ai-p-np",
+  "titleZh": "斯科特·阿伦森：AI实验室可能掌握重大密码分析突破",
+  "titleOriginal": "斯科特·阿伦森：AI实验室可能掌握重大密码分析突破，P≠NP证明或已不再遥远",
+  "summary": "阿伦森在博客表示，OpenAI和Anthropic近期在数学及理论计算机科学领域取得突破，包括证明矩阵乘法指数为9/4、证明VNP不等于VP等。他认为AI正逐步攻克复杂性理论难题，P≠NP证明或不再遥远。他称根据可靠消息，AI实验室掌握尚未公开的重大密码分析突破，可能涉及对现有密码系统的威胁，但他未掌握具体细节，故不愿传播未经核实的传闻。",
+  "keyPoints": [
+    "AI实验室在数学及理论计算机科学领域取得突破",
+    "阿伦森称AI可能掌握未公开的重大密码分析突破",
+    "P≠NP证明或不再遥远，但不直接意味着RSA等被破解"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI",
+    "密码分析",
+    "计算复杂性",
+    "OpenAI",
+    "理论突破"
+  ],
+  "entities": [
+    "AI",
+    "NP"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4090159095298436?f=rss",
+  "publishedAt": "2026-11-29T01:40:48.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d0e5a615727cbc93",
+  "status": "published"
+}

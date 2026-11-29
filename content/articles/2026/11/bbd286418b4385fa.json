@@ -1,0 +1,36 @@
+{
+  "id": "bbd286418b4385fa",
+  "slug": "tibo-gemini-4-neon",
+  "titleZh": "谷歌Tibo亲授Gemini 4 Neon内部打开方式",
+  "titleOriginal": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+  "summary": "量子位消息称，近期转投Gemini的用户有福了，第一步涉及删除旧规则。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "谷歌Tibo亲授Gemini 4 Neon使用方法",
+    "第一步为删除旧规则",
+    "近期转投Gemini用户有福"
+  ],
+  "category": "ai",
+  "tags": [
+    "Gemini",
+    "AI模型",
+    "谷歌",
+    "技术教程",
+    "Neon"
+  ],
+  "entities": [
+    "Gemini",
+    "Tibo",
+    "Neon"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/11/513555.html",
+  "publishedAt": "2026-11-28T14:29:15.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1747c3dce5158f44",
+  "status": "published"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "7899a915459b0d69",
+  "slug": "bench-benchmarking-multi-user-task-completion-in-shared-inte",
+  "titleZh": "μ-Bench: 多用户语音代理任务完成基准测试",
+  "titleOriginal": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+  "summary": "arXiv论文介绍μ-Bench基准测试，用于联合任务完成的闭环全双工多用户语音交互。基准包含20个领域100个场景，形成800个测试案例（408工具辅助、392工具-free）。测评13个语音代理，专有系统工具-free成功率62.24%，工具-augmented成功率65.44%，开源模型均低于20%。诊断显示开源模型在多轮归因和线索串联上表现不足，群体规模增大会降低成功率。",
+  "keyPoints": [
+    "介绍μ-Bench多用户语音交互基准测试",
+    "包含20个领域800个测试案例",
+    "开源模型成功率低于20%"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "语音代理",
+    "多用户交互",
+    "基准测试",
+    "开源模型"
+  ],
+  "entities": [
+    "Bench",
+    "Benchmarking Multi User",
+    "Shared Interaction Voice"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2611.34920v1",
+  "publishedAt": "2026-11-25T18:58:42.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 75,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3a5e77fc018e4e6b",
+  "status": "published"
+}

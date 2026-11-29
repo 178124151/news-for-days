@@ -1,0 +1,35 @@
+{
+  "id": "310b9ecc6036f10f",
+  "slug": "almost-every-great-black-friday-deal-is-still-available",
+  "titleZh": "黑五优惠仍可获购",
+  "titleOriginal": "Almost every great Black Friday deal is still available",
+  "summary": "黑五已过，但多数优惠仍可购买。The Verge 整理的同类优惠多仍可用，部分针对周日早些时候结束。Apple MacBook Air 降至涨价前水平，AirPods Pro 3 等依然有折扣。",
+  "keyPoints": [
+    "黑五优惠多数仍可购买",
+    "Apple MacBook Air 降至涨价前水平",
+    "AirPods Pro 3 等产品仍有折扣"
+  ],
+  "category": "tech",
+  "tags": [
+    "黑五",
+    "促销",
+    "Apple",
+    "AirPods Pro 3",
+    "折扣"
+  ],
+  "entities": [
+    "Almost",
+    "Black Friday"
+  ],
+  "sourceId": "theverge",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+  "publishedAt": "2026-11-29T00:29:18.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 40,
+  "readMinutes": 9,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1f084571b213e7f1",
+  "status": "published"
+}

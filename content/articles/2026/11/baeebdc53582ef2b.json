@@ -1,0 +1,35 @@
+{
+  "id": "baeebdc53582ef2b",
+  "slug": "enhancing-maritime-domain-awareness-using-latent-space-repre",
+  "titleZh": "利用潜空间表示增强海域情势感知",
+  "titleOriginal": "Enhancing Maritime Domain Awareness using Latent Space Representations",
+  "summary": "arXiv论文提出利用Earth Observation嵌入用于海域情势感知，通过在压缩潜空间而非原始Sentinel-1图像上操作，解决数据重力瓶颈。线性和非线性探测用于探测、定位及刻画舰船。舰船探测ROC-AUC 0.95，100米以上舰船定位中位误差约300米，AIS类型码分类准确率62%，与舰船长度高度相关。发布约2000对Sentinel-1图像与AIS信号配对数据集。",
+  "keyPoints": [
+    "利用GeoFM进行海域情势感知研究",
+    "舰船探测ROC-AUC达0.95",
+    "发布2000对图像-AIS配对数据集"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "海域情势感知",
+    "SAR影像",
+    "潜空间",
+    "数据集"
+  ],
+  "entities": [
+    "Enhancing Maritime Domain",
+    "Latent Space Representations"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2611.34899v1",
+  "publishedAt": "2026-11-25T18:51:36.000Z",
+  "fetchedAt": "2026-11-29T03:10:44.216Z",
+  "importance": 70,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "961f84e3670099c7",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "fb8f9eee232fced0",
+  "slug": "hungerg-step-5",
+  "titleZh": "阶跃认领匿名模型HungerG，印奇透露Step 5即将发布",
+  "titleOriginal": "阶跃认领匿名模型HungerG，印奇透露Step 5即将正式发布",
+  "summary": "阶跃星辰官方发布预热视频，正式认领海外开发者社区关注的匿名模型HungerG。印奇透露HungerG为Step 5早期测试版，架构相同但更聪明高效，Step 5即将发布。",
+  "keyPoints": [
+    "阶跃星辰官方发布预热视频认领模型HungerG",
+    "印奇透露HungerG为Step 5早期测试版，架构相同但更聪明高效",
+    "Step 5即将发布，模型已登陆OpenCode、Qoder平台"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI模型",
+    "阶跃星辰",
+    "Step 5",
+    "HungerG",
+    "编程平台"
+  ],
+  "entities": [
+    "HungerG",
+    "Step"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4091701308357253?f=rss",
+  "publishedAt": "2026-11-30T03:33:48.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "eeb60862638c520d",
+  "status": "published"
+}

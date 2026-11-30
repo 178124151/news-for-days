@@ -1,0 +1,37 @@
+{
+  "id": "a782da997264ccbe",
+  "slug": "four-tokens-to-find-waldo-steering-deterministic-visual-sear",
+  "titleZh": "四Token引导：冻结VLM确定性视觉搜索",
+  "titleOriginal": "Four Tokens to Find Waldo: Steering Deterministic Visual Search in Frozen VLMs",
+  "summary": "针对细粒度视觉推理（如寻找沃尔多），现有VLM采用主动视觉搜索，需多轮裁剪放大和推理，成本高昂且延迟高。本文提出将搜索压缩为确定性三轮流程：VLM先从全局视图提出搜索策略并裁剪候选区域，随后并行检查放大后的局部补丁并产生局部发现，最后汇总得出最终答案。仅通过监督微调学习4个前缀Token，即可引导搜索，且保持模型冻结。",
+  "keyPoints": [
+    "将开放式视觉搜索压缩为确定性三轮流程",
+    "仅学习4个前缀Token即可引导搜索，模型保持冻结",
+    "在5个细粒度基准测试中优于RL方法和专有模型"
+  ],
+  "category": "ai",
+  "tags": [
+    "视觉搜索",
+    "Vision-Language Model",
+    "监督微调",
+    "细粒度推理",
+    "多模态"
+  ],
+  "entities": [
+    "Four Tokens",
+    "Find Waldo",
+    "Steering Deterministic Visual",
+    "Frozen VLMs"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2611.35551v1",
+  "publishedAt": "2026-11-26T04:58:51.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 85,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3e3e39652b3f47be",
+  "status": "published"
+}

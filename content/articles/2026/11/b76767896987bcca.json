@@ -1,0 +1,35 @@
+{
+  "id": "b76767896987bcca",
+  "slug": "bank-of-japan-flags-monthly-core-inflation-could-exceed-3-in",
+  "titleZh": "日本央行标记2027年核心通胀可能超过3%",
+  "titleOriginal": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+  "summary": "日本央行指出，日本生产者物价指数保持约7%的高位，主要受AI相关需求、高油价和日元贬值影响。预计2027年核心通胀可能超过3%。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "日本央行指出生产者物价指数保持约7%高位",
+    "主要受AI相关需求、高油价和日元贬值影响",
+    "预计2027年核心通胀可能超过3%"
+  ],
+  "category": "finance",
+  "tags": [
+    "日本央行",
+    "通胀",
+    "经济预测",
+    "AI需求",
+    "货币政策"
+  ],
+  "entities": [
+    "Bank",
+    "Japan"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+  "publishedAt": "2026-11-30T03:26:34.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "8a3cde8254a9c266",
+  "status": "published"
+}

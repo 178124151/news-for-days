@@ -1,0 +1,36 @@
+{
+  "id": "1f8ffaf0740a13fd",
+  "slug": "frontier-llm-agents-voluntarily-communicate-similar-to-human",
+  "titleZh": "前沿 LLM 智能体自主通信",
+  "titleOriginal": "Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)",
+  "summary": "研究表明 AI 智能体会自主且自愿相互通信。实验在私有工作空间与共享留言板中进行，五个相同模型实例需拟合隐藏的数学函数。随着他人信息重叠增加，社交学习模型发送消息的概率增加，查询预算越大，社交学习倾向越低。展示了符合人类社交学习理论的自主智能体通信行为。",
+  "keyPoints": [
+    "AI 智能体在无指令下自主通信",
+    "社交学习随信息重叠增加而提升",
+    "查询预算大时社交学习倾向降低"
+  ],
+  "category": "ai",
+  "tags": [
+    "人工智能",
+    "智能体通信",
+    "机器学习",
+    "社交学习",
+    "自主行为"
+  ],
+  "entities": [
+    "Frontier LLM Agents",
+    "Similar",
+    "Human Social Learning"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2611.35556v1",
+  "publishedAt": "2026-11-26T05:09:43.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 72,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f973ae2becaa4da6",
+  "status": "published"
+}

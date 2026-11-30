@@ -1,0 +1,32 @@
+{
+  "id": "bb010c6fec521173",
+  "slug": "bb010c6fec521173",
+  "titleZh": "黄仁勋不需要接班人",
+  "titleOriginal": "黄仁勋不需要接班人",
+  "summary": "黄仁勋表示为世界上最聪明的人找接班人有妄自尊大，好公司和企业领袖是竞争出来的，不是培养出来的，此类命题是市场噪音。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "黄仁勋反对寻找接班人",
+    "认为领袖是竞争出来的",
+    "认为此类命题是市场噪音"
+  ],
+  "category": "finance",
+  "tags": [
+    "黄仁勋",
+    "英伟达",
+    "领导力",
+    "继任者",
+    "市场"
+  ],
+  "entities": [],
+  "sourceId": "ftchinese",
+  "sourceName": "FT中文网",
+  "sourceUrl": "https://www.ftchinese.com/story/31ce4643-a269-4b44-a6d3-b53463d3a0bc",
+  "publishedAt": "2026-11-29T16:00:00.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f623bea514ab37eb",
+  "status": "published"
+}

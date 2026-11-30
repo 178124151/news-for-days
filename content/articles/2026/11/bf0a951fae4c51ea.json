@@ -1,0 +1,32 @@
+{
+  "id": "bf0a951fae4c51ea",
+  "slug": "3-20",
+  "titleZh": "原生货运物理AI",
+  "titleOriginal": "3年20倍，自动驾驶卡车开始收「复利」",
+  "summary": "材料信息有限。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "信息有限",
+    "涉及货运物理AI",
+    "提及20倍增长"
+  ],
+  "category": "ai",
+  "tags": [
+    "货运",
+    "AI",
+    "物理AI",
+    "自动驾驶",
+    "物流"
+  ],
+  "entities": [],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/11/513789.html",
+  "publishedAt": "2026-11-30T00:41:41.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 50,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "cacd9abcdb6d8987",
+  "status": "published"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "793040de8f569673",
+  "slug": "north-koreas-kim-jong-un-to-visit-china-at-xis-invitation-st",
+  "titleZh": "金正恩受邀访问中国",
+  "titleOriginal": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+  "summary": "朝鲜领导人金正恩将应中国国家主席习近平邀请进行国事访问，据州媒体报道。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "金正恩将访问中国",
+    "访问由习近平邀请",
+    "根据州媒体报道"
+  ],
+  "category": "finance",
+  "tags": [
+    "朝鲜",
+    "中国",
+    "外交",
+    "金正恩",
+    "习近平"
+  ],
+  "entities": [
+    "North Korea",
+    "Kim Jong Un",
+    "China",
+    "Xi"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+  "publishedAt": "2026-11-30T03:30:44.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "4024c32ac071778b",
+  "status": "published"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "6a194370e39a6469",
+  "slug": "8-k-moleculin-biotech-inc-0001659617-filer",
+  "titleZh": "8-K - Moleculin Biotech, Inc. (0001659617) (Filer)",
+  "titleOriginal": "8-K - Moleculin Biotech, Inc. (0001659617) (Filer)",
+  "summary": "Filed: 2026-11-27 AccNo: 0001437749-26-038383 Size: 5 MB Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+  "keyPoints": [
+    "Filed: 2026-11-27 AccNo: 0001437749-26-…",
+    "8-K - Moleculin Biotech, Inc. (00016596…",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "Moleculin Biotech",
+    "Inc",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Moleculin Biotech",
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926038383/0001437749-26-038383-index.htm",
+  "publishedAt": "2026-11-27T22:00:31.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 35,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "ee53a2656076fd0c",
+  "status": "published"
+}

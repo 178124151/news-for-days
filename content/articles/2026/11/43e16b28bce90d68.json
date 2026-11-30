@@ -1,0 +1,37 @@
+{
+  "id": "43e16b28bce90d68",
+  "slug": "collective-intelligence-or-collective-error-social-epistemic",
+  "titleZh": "集体智慧还是集体错误？多代理社会社会-认识力动力学",
+  "titleOriginal": "Collective Intelligence or Collective Error? Social-Epistemic Dynamics in Diverse Multi-Agent Societies",
+  "summary": "研究多语言模型组成的多代理社会在协作推理中的社会-认识力动力学。实验表明，代理间的多样性 alone 不可靠地产生集体智慧，反而可能放大集体错误。当社会影响与认识能力对齐时，可带来显著准确率提升；反之，当影响集中在能力较弱代理时，重复交互会系统性降低性能并抹杀有用的认识分歧。该模式在顺序决策中同样持续存在，能力对齐的交互能提升任务成功率，而对抗性影响则会累积错误。",
+  "keyPoints": [
+    "代理多样性 alone 不可靠，可能放大集体错误",
+    "社会影响与认识能力对齐可显著提升准确率",
+    "影响集中在弱能力代理时，重复交互会降低性能"
+  ],
+  "category": "ai",
+  "tags": [
+    "多代理系统",
+    "社会-认识力",
+    "语言模型",
+    "协作推理",
+    "错误放大"
+  ],
+  "entities": [
+    "Collective Intelligence",
+    "Collective Error",
+    "Social Epistemic Dynamics",
+    "Diverse Multi Agent"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2611.35547v1",
+  "publishedAt": "2026-11-26T04:53:37.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 78,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "4b129ce671b14bc7",
+  "status": "published"
+}

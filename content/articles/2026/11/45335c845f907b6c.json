@@ -1,0 +1,37 @@
+{
+  "id": "45335c845f907b6c",
+  "slug": "third-tanker-hits-naval-mine-in-strait-of-hormuz-irgc-claims",
+  "titleZh": "霍尔木兹海峡再次发生袭击",
+  "titleOriginal": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+  "summary": "伊朗革命卫队称第三艘油轮在霍尔木兹海峡撞上水雷，航运交通仍低于战前水平。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "第三艘油轮在霍尔木兹海峡受袭",
+    "伊朗革命卫队宣称责任",
+    "航运交通低于战前水平"
+  ],
+  "category": "finance",
+  "tags": [
+    "霍尔木兹海峡",
+    "油轮",
+    "伊朗",
+    "航运",
+    "水雷"
+  ],
+  "entities": [
+    "Third",
+    "Strait",
+    "Hormuz",
+    "IRGC"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+  "publishedAt": "2026-11-30T02:34:00.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "669e5e27a6d16450",
+  "status": "published"
+}

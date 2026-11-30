@@ -1,0 +1,36 @@
+{
+  "id": "ee6c22adf69dd224",
+  "slug": "trump-meloni-hail-sa-nchez-defeat-as-spains-conservative-par",
+  "titleZh": "特朗普梅洛尼庆祝桑切斯败选",
+  "titleOriginal": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+  "summary": "西班牙选举推翻桑切斯，这位左翼领袖和特朗普的批评者，引发包括特朗普在内的右翼领袖欢呼。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "西班牙选举结果导致桑切斯下台",
+    "特朗普等右翼领袖对结果表示欢迎",
+    "桑切斯曾是特朗普的 vocal critic"
+  ],
+  "category": "finance",
+  "tags": [
+    "西班牙",
+    "选举",
+    "政治",
+    "特朗普",
+    "右翼"
+  ],
+  "entities": [
+    "Trump",
+    "Meloni",
+    "Spain"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+  "publishedAt": "2026-11-30T03:13:41.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3845554f6ce036b2",
+  "status": "published"
+}

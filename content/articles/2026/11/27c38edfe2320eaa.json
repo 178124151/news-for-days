@@ -1,0 +1,36 @@
+{
+  "id": "27c38edfe2320eaa",
+  "slug": "8-k-q-c-technologies-inc-0001321834-filer-27c38e",
+  "titleZh": "8-K - Q/C TECHNOLOGIES, INC. (0001321834) (Filer)",
+  "titleOriginal": "8-K - Q/C TECHNOLOGIES, INC. (0001321834) (Filer)",
+  "summary": "Filed: 2026-11-27 AccNo: 0001493152-26-054517 Size: 204 KB Item 5.08: Shareholder Nominations Pursuant to Exchange Act Rule 14a-11",
+  "keyPoints": [
+    "Filed: 2026-11-27 AccNo: 0001493152-26-…",
+    "8-K - Q/C TECHNOLOGIES, INC. (000132183…",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "C TECHNOLOGIES",
+    "INC",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "C TECHNOLOGIES",
+    "INC",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1321834/000149315226054517/0001493152-26-054517-index.htm",
+  "publishedAt": "2026-11-27T22:08:17.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 35,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "559e5358449827ae",
+  "status": "published"
+}

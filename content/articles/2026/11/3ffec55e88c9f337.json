@@ -1,0 +1,36 @@
+{
+  "id": "3ffec55e88c9f337",
+  "slug": "8-k-summit-healthcare-reit-inc-0001310383-filer",
+  "titleZh": "8-K - Summit Healthcare REIT, Inc (0001310383) (Filer)",
+  "titleOriginal": "8-K - Summit Healthcare REIT, Inc (0001310383) (Filer)",
+  "summary": "Filed: 2026-11-27 AccNo: 0001104659-26-132515 Size: 232 KB Item 1.01: Entry into a Material Definitive Agreement Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+  "keyPoints": [
+    "Filed: 2026-11-27 AccNo: 0001104659-26-…",
+    "8-K - Summit Healthcare REIT, Inc (0001…",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "Summit Healthcare REIT",
+    "Inc",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Summit Healthcare REIT",
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1310383/000110465926132515/0001104659-26-132515-index.htm",
+  "publishedAt": "2026-11-27T21:59:56.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 35,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "a8089b891500c975",
+  "status": "published"
+}

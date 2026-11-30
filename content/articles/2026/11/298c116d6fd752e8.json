@@ -1,0 +1,37 @@
+{
+  "id": "298c116d6fd752e8",
+  "slug": "agent-manifold-ai-robodojo-ai",
+  "titleZh": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜",
+  "titleOriginal": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+  "summary": "Manifold AI流形空间在RoboDojo主榜登顶，展示物理AI无需Agent即可创造生产力的能力。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Manifold AI流形空间登顶RoboDojo主榜",
+    "物理AI开始创造生产力",
+    "无需Agent即可实现生产力创造"
+  ],
+  "category": "ai",
+  "tags": [
+    "物理AI",
+    "RoboDojo",
+    "流形空间",
+    "生产力",
+    "无需Agent"
+  ],
+  "entities": [
+    "Agent",
+    "Manifold AI",
+    "RoboDojo",
+    "AI"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/11/513753.html",
+  "publishedAt": "2026-11-29T14:27:14.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 70,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f72a4decc8a1334e",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "6e1f30a32e753fb5",
+  "slug": "a-stock-market-bottom-could-be-forming-x2014-but-the-fed-rem",
+  "titleZh": "A stock-market bottom could be forming",
+  "titleOriginal": "A stock-market bottom could be forming &#x2014; but the Fed remains a wild card",
+  "summary": "MarketWatch报道称，股市底部可能形成，但如果在美联储加息期间出现，股市反弹可能会导致更低的低点。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "股市底部可能形成",
+    "若在美联储加息期间反弹可能导致更低低点",
+    "美联储加息是股市反弹的关键不确定因素"
+  ],
+  "category": "finance",
+  "tags": [
+    "股市",
+    "底部",
+    "美联储",
+    "利率",
+    "反弹"
+  ],
+  "entities": [
+    "Fed"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+  "publishedAt": "2026-11-29T14:00:00.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "36652516ae457fb4",
+  "status": "published"
+}

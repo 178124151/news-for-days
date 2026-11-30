@@ -1,0 +1,35 @@
+{
+  "id": "8e4bba6cb4448b8e",
+  "slug": "whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-",
+  "titleZh": "无论做什么，别用AI秘密录音约会",
+  "titleOriginal": "Whatever you do with AI, don’t use it to secretly record your dates",
+  "summary": "一位对优化追求恋爱极度痴迷的对冲基金经理，秘密录制了自己的约会过程。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "对冲基金经理痴迷优化追求恋爱",
+    "秘密录制了约会过程",
+    "涉及AI秘密录音使用"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI伦理",
+    "隐私保护",
+    "约会",
+    "对冲基金",
+    "科技应用"
+  ],
+  "entities": [
+    "Whatever",
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+  "publishedAt": "2026-11-29T21:29:31.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "72174f602448903d",
+  "status": "published"
+}

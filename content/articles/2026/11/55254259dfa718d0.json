@@ -1,0 +1,35 @@
+{
+  "id": "55254259dfa718d0",
+  "slug": "ai-workbuddy",
+  "titleZh": "腾讯AI赛马：WorkBuddy已立",
+  "titleOriginal": "腾讯AI赛马：WorkBuddy已立",
+  "summary": "腾讯AI赛马项目中WorkBuddy已立，展示腾讯在AI应用赛道的布局情况。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "腾讯AI赛马项目WorkBuddy已立",
+    "展示腾讯在AI应用赛道的布局",
+    "具体项目进展情况"
+  ],
+  "category": "ai",
+  "tags": [
+    "腾讯",
+    "AI赛马",
+    "WorkBuddy",
+    "AI应用",
+    "项目布局"
+  ],
+  "entities": [
+    "AI",
+    "WorkBuddy"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/11/513721.html",
+  "publishedAt": "2026-11-29T06:48:54.000Z",
+  "fetchedAt": "2026-11-30T03:40:04.125Z",
+  "importance": 45,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3e057bd5ebf3e81f",
+  "status": "published"
+}

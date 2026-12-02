@@ -1,0 +1,36 @@
+{
+  "id": "cbb6995e15aca479",
+  "slug": "8-k-new-concept-energy-inc-0000105744-filer",
+  "titleZh": "新概念能源 2026 年 12 月 2日 8-K 文件",
+  "titleOriginal": "8-K - New Concept Energy, Inc. (0000105744) (Filer)",
+  "summary": "公司于 2026 年 12 月 2 日提交 8-K 文件，涉及业务运营和财务状况结果及财务报表展项。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "2026-12-02 提交 8-K 文件",
+    "涉及业务运营和财务状况",
+    "包含财务报表展项"
+  ],
+  "category": "policy",
+  "tags": [
+    "SEC EDGAR",
+    "8-K 文件",
+    "业务运营",
+    "财务状况",
+    "财务报表"
+  ],
+  "entities": [
+    "New Concept Energy",
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/105744/000121465926014997/0001214659-26-014997-index.htm",
+  "publishedAt": "2026-12-02T17:33:53.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0a7585ccb5756b8d",
+  "status": "published"
+}

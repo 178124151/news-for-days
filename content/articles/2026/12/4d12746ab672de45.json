@@ -1,0 +1,38 @@
+{
+  "id": "4d12746ab672de45",
+  "slug": "republican-and-democratic-lawmakers-are-frustrated-with-jens",
+  "titleZh": "国会两党议员愤怒詹斯-黄的含糊其辞",
+  "titleOriginal": "Republican and Democratic lawmakers are frustrated with Jensen Huang&#x2019;s evasiveness. Now they&#x2019;re grilling Nvidia&#x2019;s top lawyer.",
+  "summary": "在证词中，NvidiaCEO常说“我不知道、我记得不清”，据众议院委员会主席称。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "国会两党议员不满Nvidia CEO含糊",
+    "证词中多次使用“我不知道、我记得不清”",
+    "众议院委员会正对顶律师进行质询"
+  ],
+  "category": "finance",
+  "tags": [
+    "Nvidia",
+    "国会",
+    "詹斯-黄",
+    "法律",
+    "财经"
+  ],
+  "entities": [
+    "NVIDIA",
+    "Nvidia",
+    "Republican",
+    "Democratic",
+    "Jensen Huang"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-02T16:46:00.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b4856c9474473eb4",
+  "status": "published"
+}

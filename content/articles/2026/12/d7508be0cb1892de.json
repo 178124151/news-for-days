@@ -1,0 +1,32 @@
+{
+  "id": "d7508be0cb1892de",
+  "slug": "8-4",
+  "titleZh": "蔚来盈利不再新闻 李斌谈国内空间",
+  "titleOriginal": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+  "summary": "李斌表示，蔚来在国内市场仍有的增长空间。此前，蔚来获长鑫多赚8.4亿元，但盈利已不再是新闻焦点。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "蔚来国内市场有空间",
+    "获长鑫多赚8.4亿元",
+    "盈利不再是核心新闻"
+  ],
+  "category": "ai",
+  "tags": [
+    "蔚来",
+    "李斌",
+    "国内市场",
+    "投资回报",
+    "业务增长"
+  ],
+  "entities": [],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/514369.html",
+  "publishedAt": "2026-12-02T02:10:47.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c90d8ed8b6df2262",
+  "status": "published"
+}

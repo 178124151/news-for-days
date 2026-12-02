@@ -1,0 +1,35 @@
+{
+  "id": "1ef0bdc50fee2a2a",
+  "slug": "omai-ai",
+  "titleZh": "OmAI联汇获资本青睐完成新一轮融资",
+  "titleOriginal": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+  "summary": "OmAI联汇以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "OmAI联汇完成新一轮融资",
+    "聚焦端侧原生多模态基础模型",
+    "推动AI在物理世界规模化落地"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "融资",
+    "基础模型",
+    "物理AI",
+    "资本"
+  ],
+  "entities": [
+    "OmAI",
+    "AI"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/514400.html",
+  "publishedAt": "2026-12-02T06:04:44.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "421a0874874fb9f4",
+  "status": "published"
+}

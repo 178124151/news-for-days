@@ -1,0 +1,36 @@
+{
+  "id": "0578a492dd719d53",
+  "slug": "openai-and-aws-expand-partnership-at-re-invent",
+  "titleZh": "OpenAI与AWS扩大合作",
+  "titleOriginal": "OpenAI and AWS expand partnership at re:Invent",
+  "summary": "OpenAI与AWS宣布扩大合作，旨在帮助企业加强网络安全并将AI技术应用于生产环境。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "OpenAI与AWS扩大合作",
+    "帮助企业加强网络安全",
+    "推动AI技术应用于生产"
+  ],
+  "category": "ai",
+  "tags": [
+    "OpenAI",
+    "AWS",
+    "企业AI",
+    "网络安全",
+    "合作扩大"
+  ],
+  "entities": [
+    "OpenAI",
+    "AWS",
+    "Invent"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026",
+  "publishedAt": "2026-12-01T16:30:00.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d4c75b53ea1c03d1",
+  "status": "published"
+}

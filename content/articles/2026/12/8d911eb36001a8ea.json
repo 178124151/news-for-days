@@ -1,0 +1,36 @@
+{
+  "id": "8d911eb36001a8ea",
+  "slug": "eva-bench-goes-multilingual-what-english-scores-dont-tell-yo",
+  "titleZh": "EVA-Bench多语言化：英语评分之外",
+  "titleOriginal": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "summary": "EVA-Bench推出多语言版本，旨在揭示英语评分无法涵盖的内容。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "EVA-Bench推出多语言版本",
+    "旨在揭示英语评分局限",
+    "涉及多语言评估内容"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "多语言",
+    "评估",
+    "EVA-Bench",
+    "基准"
+  ],
+  "entities": [
+    "EVA Bench Goes",
+    "What English Scores",
+    "Tell You"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "publishedAt": "2026-12-02T15:06:47.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 50,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3a37f08fa387095a",
+  "status": "published"
+}

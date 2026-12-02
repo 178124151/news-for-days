@@ -1,0 +1,32 @@
+{
+  "id": "993dd79bc8a473e5",
+  "slug": "i-have-a-700-000-investment-account-my-adviser-wants-me-to-s",
+  "titleZh": "投资账户税务策略咨询",
+  "titleOriginal": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+  "summary": "材料信息有限，仅知投资者询问是否应将 mutual funds 卖出进行 tax-loss harvesting。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "投资者询问 mutual funds 处置事宜",
+    "涉及 tax-loss harvesting 策略",
+    "材料未提供具体建议或结果"
+  ],
+  "category": "finance",
+  "tags": [
+    "投资",
+    "税务",
+    "mutual funds",
+    "adviser",
+    "策略"
+  ],
+  "entities": [],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-02T15:15:00.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6137b9bdb41aefa6",
+  "status": "published"
+}

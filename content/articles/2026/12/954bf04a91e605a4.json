@@ -1,0 +1,34 @@
+{
+  "id": "954bf04a91e605a4",
+  "slug": "mastodon-launches-a-big-update-with-pop-out-composer-and-a-v",
+  "titleZh": "Mastodon 推出大更新：弹出式作曲器和视觉刷新",
+  "titleOriginal": "Mastodon launches a big update with pop-out composer and a visual refresh",
+  "summary": "Mastodon 推出 5.0 版本，新增弹出式作曲器覆盖动态，并更换字体为 Inter，新增五种主题色自定义界面。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "新增弹出式作曲器覆盖动态",
+    "字体更换为 Inter 并新增五种主题色",
+    "更新间距和图标以进行视觉刷新"
+  ],
+  "category": "tech",
+  "tags": [
+    "Mastodon",
+    "更新",
+    "界面设计",
+    "社交媒体",
+    "功能优化"
+  ],
+  "entities": [
+    "Mastodon"
+  ],
+  "sourceId": "theverge",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
+  "publishedAt": "2026-12-02T17:42:27.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "8dff684d63369152",
+  "status": "published"
+}

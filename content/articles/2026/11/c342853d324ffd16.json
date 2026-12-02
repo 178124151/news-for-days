@@ -1,0 +1,34 @@
+{
+  "id": "c342853d324ffd16",
+  "slug": "netomi-unlocks-the-agentic-web-for-the-enterprise",
+  "titleZh": "Netomi发布智能体数字体验工作室",
+  "titleOriginal": "Netomi unlocks the agentic web for the enterprise",
+  "summary": "Netomi利用OpenAI前沿智能技术，推出Agentic Digital Experience Studio，旨在为企业塑造数字世界，提升客户探索体验。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Netomi利用OpenAI技术",
+    "推出Agentic Digital Experience Studio",
+    "助力企业塑造数字体验"
+  ],
+  "category": "ai",
+  "tags": [
+    "Netomi",
+    "OpenAI",
+    "智能体",
+    "数字体验",
+    "企业应用"
+  ],
+  "entities": [
+    "Netomi"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/business/customer-stories/netomi-2026",
+  "publishedAt": "2026-11-30T08:00:00.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6352aed19b014007",
+  "status": "published"
+}

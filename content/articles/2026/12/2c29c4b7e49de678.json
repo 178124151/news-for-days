@@ -1,0 +1,35 @@
+{
+  "id": "2c29c4b7e49de678",
+  "slug": "8-k-insight-enterprises-inc-0000932696-filer",
+  "titleZh": "洞察企业 2026 年 12 月 2日 8-K 文件",
+  "titleOriginal": "8-K - INSIGHT ENTERPRISES INC (0000932696) (Filer)",
+  "summary": "公司于 2026 年 12 月 2 日提交 8-K 文件，涉及监管 FD 披露及财务报表展项。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "2026-12-02 提交 8-K 文件",
+    "涉及监管 FD 披露",
+    "包含财务报表展项"
+  ],
+  "category": "policy",
+  "tags": [
+    "SEC EDGAR",
+    "8-K 文件",
+    "监管 FD",
+    "财务报表",
+    "披露"
+  ],
+  "entities": [
+    "INSIGHT ENTERPRISES INC",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/932696/000093269626000093/0000932696-26-000093-index.htm",
+  "publishedAt": "2026-12-02T16:55:46.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "704ff79925cf93f3",
+  "status": "published"
+}

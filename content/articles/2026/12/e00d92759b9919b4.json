@@ -1,0 +1,36 @@
+{
+  "id": "e00d92759b9919b4",
+  "slug": "8-k-corning-inc-ny-0000024741-filer",
+  "titleZh": "科宁公司 2026 年 12 月 2日 8-K 文件",
+  "titleOriginal": "8-K - CORNING INC /NY (0000024741) (Filer)",
+  "summary": "公司于 2026 年 12 月 2 日提交 8-K 文件，涉及某些高管离任或当选及补偿安排等事项及财务报表展项。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "2026-12-02 提交 8-K 文件",
+    "涉及高管变动及补偿安排",
+    "包含财务报表展项"
+  ],
+  "category": "policy",
+  "tags": [
+    "SEC EDGAR",
+    "8-K 文件",
+    "高管变动",
+    "补偿安排",
+    "财务报表"
+  ],
+  "entities": [
+    "CORNING INC",
+    "NY",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/24741/000120677426000621/0001206774-26-000621-index.htm",
+  "publishedAt": "2026-12-02T17:17:08.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "4e02a0cfc8ea0a4a",
+  "status": "published"
+}

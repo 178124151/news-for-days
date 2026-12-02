@@ -1,0 +1,37 @@
+{
+  "id": "986195eabde7d9c4",
+  "slug": "meta-expands-ai-labeling-requirements-to-include-ai-generate",
+  "titleZh": "Meta扩大AI标签范围",
+  "titleOriginal": "Meta expands AI labeling requirements to include AI-generated photorealistic images and bans \"unlabeled realistic AI content\" from appearing in recommendations (Jess Weatherbed/The Verge)",
+  "summary": "Meta扩大AI标签要求，涵盖AI生成的照片实像图像，并屏蔽未标记的逼真AI内容出现在推荐中。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Meta扩大AI标签范围",
+    "涵盖照片实像图像",
+    "屏蔽未标记AI内容"
+  ],
+  "category": "tech",
+  "tags": [
+    "Meta",
+    "AI内容",
+    "标签政策",
+    "平台治理",
+    "版权合规"
+  ],
+  "entities": [
+    "Meta",
+    "AI",
+    "Jess Weatherbed",
+    "The Verge"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261202/p27#a261202p27",
+  "publishedAt": "2026-12-02T16:25:01.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "466b8f40a72a5096",
+  "status": "published"
+}

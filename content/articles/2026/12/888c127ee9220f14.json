@@ -1,0 +1,35 @@
+{
+  "id": "888c127ee9220f14",
+  "slug": "senate-democrats-move-to-curb-iran-war-funds-as-oil-slips-pa",
+  "titleZh": "美国民主党限制伊朗战争资金",
+  "titleOriginal": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+  "summary": "美国参议院民主党推动限制对伊朗军事行动的资金，货物持续突破海上封锁。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "民主党限制伊朗军费资金",
+    "货物突破海上封锁",
+    "美国军事行动资金受阻"
+  ],
+  "category": "finance",
+  "tags": [
+    "美国政治",
+    "伊朗",
+    "军费",
+    "海上封锁",
+    "参议院"
+  ],
+  "entities": [
+    "Senate Democrats",
+    "Iran"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+  "publishedAt": "2026-12-02T17:02:44.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b00d189231f53815",
+  "status": "published"
+}

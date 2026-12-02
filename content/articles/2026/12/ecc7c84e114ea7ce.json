@@ -1,0 +1,36 @@
+{
+  "id": "ecc7c84e114ea7ce",
+  "slug": "musks-push-to-acquire-starlink-mobile-spectrum-faces-opposit",
+  "titleZh": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian…",
+  "titleOriginal": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
+  "summary": "Ukrainian American groups are urging the FCC to deny a SpaceX plan to acquire valuable spectrum licenses for Starlink Mobile in the U.S.",
+  "keyPoints": [
+    "Ukrainian American groups are urging th…",
+    "Musk's push to acquire Starlink Mobile …",
+    "详见原文"
+  ],
+  "category": "finance",
+  "tags": [
+    "Musk",
+    "Starlink Mobile",
+    "并购",
+    "金融",
+    "行业动态"
+  ],
+  "entities": [
+    "Musk",
+    "Starlink Mobile",
+    "Ukrainian Americans"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
+  "publishedAt": "2026-12-02T12:06:01.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 76,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "80b355942b065509",
+  "status": "published"
+}

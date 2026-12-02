@@ -1,0 +1,38 @@
+{
+  "id": "8541838d89cd6c5e",
+  "slug": "lutnick-will-sit-for-transcribed-interview-about-nvidia-befo",
+  "titleZh": "卢蒂克将于 12 月 17 日接受参议院关于 Nvidia 的转录访谈",
+  "titleOriginal": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
+  "summary": "商务部长卢蒂克将就其对 Nvidia CEO 黄仁勋的处理以及芯片公司与 Megaspeed 的关系接受参议院转录访谈。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "卢蒂克接受参议院转录访谈",
+    "聚焦 Nvidia 与情报处理相关问题",
+    "涉及 Nvidia CEO 黄仁勋与公司关系"
+  ],
+  "category": "finance",
+  "tags": [
+    "卢蒂克",
+    "Nvidia",
+    "参议院访谈",
+    "芯片行业",
+    "情报处理"
+  ],
+  "entities": [
+    "NVIDIA",
+    "Nvidia",
+    "Lutnick",
+    "Senate",
+    "Dec"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+  "publishedAt": "2026-12-02T17:26:38.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1eda994280227f75",
+  "status": "published"
+}

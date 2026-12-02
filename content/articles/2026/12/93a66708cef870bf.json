@@ -1,0 +1,35 @@
+{
+  "id": "93a66708cef870bf",
+  "slug": "blackrock-unveils-hybrid-etfs-to-expand-access-to-private-ma",
+  "titleZh": "BlackRock推出混合ETF",
+  "titleOriginal": "BlackRock unveils hybrid ETFs to expand access to private markets",
+  "summary": "BlackRock计划推出三种新的交易所交易间隔基金策略，以扩大对私募市场的准入。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "BlackRock推出新基金架构",
+    "三种投资策略",
+    "扩大私募市场准入"
+  ],
+  "category": "finance",
+  "tags": [
+    "BlackRock",
+    "ETF",
+    "私募市场",
+    "基金架构",
+    "资产配置"
+  ],
+  "entities": [
+    "BlackRock",
+    "ETFs"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/02/blackrock-exchange-traded-interval-fund.html",
+  "publishedAt": "2026-12-02T15:07:06.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3c66152f38c03bcb",
+  "status": "published"
+}

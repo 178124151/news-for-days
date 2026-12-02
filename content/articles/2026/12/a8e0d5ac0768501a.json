@@ -1,0 +1,35 @@
+{
+  "id": "a8e0d5ac0768501a",
+  "slug": "why-warren-buffett-thought-berkshire-hathaway-x2019-s-stock-",
+  "titleZh": "巴菲特为何认为伯克希尔哈撒韦股价将上涨",
+  "titleOriginal": "Why Warren Buffett thought Berkshire Hathaway&#x2019;s stock would rise when he died",
+  "summary": "巴菲特曾表示，他认为股价在其去世后会上涨，因为投资者会开始对集团拆分进行投机。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "巴菲特预测股价在其去世后上涨",
+    "原因是投资者会投机集团拆分",
+    "涉及伯克希尔哈撒韦股份公司"
+  ],
+  "category": "finance",
+  "tags": [
+    "巴菲特",
+    "股价",
+    "投资",
+    "集团拆分",
+    "财经"
+  ],
+  "entities": [
+    "Why Warren Buffett",
+    "Berkshire Hathaway"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-02T17:29:00.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "9e3fa2400f1c3597",
+  "status": "published"
+}

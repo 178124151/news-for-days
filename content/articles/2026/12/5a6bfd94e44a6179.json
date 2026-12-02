@@ -1,0 +1,35 @@
+{
+  "id": "5a6bfd94e44a6179",
+  "slug": "instagram-bans-unlabeled-realistic-ai-content-from-recommend",
+  "titleZh": "Instagram 禁止未标注逼真 AI 内容出现在推荐中",
+  "titleOriginal": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+  "summary": "Meta 扩大 AI 标注要求，将逼真图片列入限制，未标注真实感 AI 内容将不得出现在推荐流中。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "扩大 AI 标注要求至逼真图片",
+    "未标注真实感 AI 内容将被限制推荐",
+    "旨在遏制 AI 影响者和深度伪造信息"
+  ],
+  "category": "tech",
+  "tags": [
+    "Instagram",
+    "AI 标注",
+    "内容审核",
+    "Meta",
+    "深度伪造"
+  ],
+  "entities": [
+    "Instagram",
+    "AI"
+  ],
+  "sourceId": "theverge",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+  "publishedAt": "2026-12-02T16:00:00.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 75,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ef85be2d95ce50c5",
+  "status": "published"
+}

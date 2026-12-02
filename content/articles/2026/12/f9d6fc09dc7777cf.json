@@ -1,0 +1,37 @@
+{
+  "id": "f9d6fc09dc7777cf",
+  "slug": "google-launches-gemini-4-live-saying-it-is-3x-faster-than-ge",
+  "titleZh": "Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, an…",
+  "titleOriginal": "Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half (Google)",
+  "summary": "Google : Google launches Gemini 4 Live, saying it is 3x+ faster than Gemini 3.8 Live, and Gemini 4 Live Translate, which cuts initial translation latency nearly in half &mdash; Gemini 4 Live and Gem…",
+  "keyPoints": [
+    "Google : Google launches Gemini 4 Live,…",
+    "Google launches Gemini 4 Live, saying i…",
+    "详见原文"
+  ],
+  "category": "tech",
+  "tags": [
+    "Google",
+    "Gemini",
+    "产品发布",
+    "科技",
+    "行业动态"
+  ],
+  "entities": [
+    "Google",
+    "Gemini",
+    "Live",
+    "Live Translate"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261202/p30#a261202p30",
+  "publishedAt": "2026-12-02T17:25:01.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 79,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "adb5808eb44c10f9",
+  "status": "published"
+}

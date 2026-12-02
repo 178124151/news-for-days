@@ -1,0 +1,34 @@
+{
+  "id": "b1357dcd4ff7b8a4",
+  "slug": "ai-b1357d",
+  "titleZh": "韩国推出基于本国AI模型的公共服务",
+  "titleOriginal": "韩国将推出基于本国AI模型的公共服务",
+  "summary": "韩国科学技术信息通信部称，本月15日将推出基于本国AI模型的免费公共服务\"全民AI\"。项目由政府主导，由SK电信、韩国电信和多音通讯三大运营商研发，目前仍在调试中。",
+  "keyPoints": [
+    "韩国政府主导推出全民AI公共服务",
+    "由三大通信运营商共同研发",
+    "目前仍处于技术调试阶段"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI",
+    "韩国",
+    "政府项目",
+    "通信运营商",
+    "公共服务"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4095050277159687?f=rss",
+  "publishedAt": "2026-12-02T12:20:33.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a671fda43e6efc9f",
+  "status": "published"
+}

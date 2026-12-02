@@ -1,0 +1,35 @@
+{
+  "id": "02aec8b53abe4b23",
+  "slug": "bringing-dots-to-more-people-in-chatgpt",
+  "titleZh": "ChatGPT 中的点功能现已全球推出",
+  "titleOriginal": "Bringing dots to more people in ChatGPT",
+  "summary": "OpenAI 宣布点功能现已全球推出，适用于 ChatGPT Plus 用户。该功能可作为主动助手，跨应用处理日常任务，协助家庭和工作场景。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "点功能全球推出",
+    "适用 ChatGPT Plus 用户",
+    "跨应用处理日常任务"
+  ],
+  "category": "ai",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "AI 助手",
+    "功能更新",
+    "全球推出"
+  ],
+  "entities": [
+    "ChatGPT",
+    "Bringing"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "publishedAt": "2026-12-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "22b7a0da40e0f3eb",
+  "status": "published"
+}

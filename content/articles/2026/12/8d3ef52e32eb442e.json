@@ -1,0 +1,37 @@
+{
+  "id": "8d3ef52e32eb442e",
+  "slug": "ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480",
+  "titleZh": "Ambani 的 Jio 与 Accenture 合作 4.8 亿美元进军企业 AI 市场",
+  "titleOriginal": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+  "summary": "Jio 将利用其业务开发和测试 AI 产品，并通过 Accenture 的全球客户基础进行销售。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Jio 与 Accenture 合作 4.8 亿美元",
+    "聚焦企业 AI 市场开发和测试",
+    "利用 Accenture 客户基础进行产品销售"
+  ],
+  "category": "tech",
+  "tags": [
+    "Jio",
+    "Accenture",
+    "企业 AI",
+    "4.8亿美元",
+    "合资"
+  ],
+  "entities": [
+    "Ambani",
+    "Jio",
+    "AI",
+    "Accenture"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+  "publishedAt": "2026-12-02T13:01:50.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "8dd18afbb9350f9a",
+  "status": "published"
+}

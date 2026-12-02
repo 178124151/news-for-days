@@ -1,0 +1,35 @@
+{
+  "id": "a924c2aceb0ca438",
+  "slug": "europes-planet-a-looks-beyond-climate-tech-with-new-215m-fun",
+  "titleZh": "Planet A 扩大基金投资范围",
+  "titleOriginal": "Europe’s Planet A looks beyond climate tech with new $215M fund",
+  "summary": "Planet A 发布新基金 21500 万美元，不再专注于 climate tech，而是计划投资于解决社会和环境问题的早期欧洲科技初创企业。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "新基金规模 2150 万美元",
+    "拓展至非 climate tech 领域",
+    "聚焦早期欧洲社会与环境科技项目"
+  ],
+  "category": "tech",
+  "tags": [
+    "基金",
+    "Planet A",
+    "欧洲",
+    "气候科技",
+    "初创企业"
+  ],
+  "entities": [
+    "Europe",
+    "Planet A"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+  "publishedAt": "2026-12-02T07:00:00.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f84b28bfd917e3ac",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "b63be8ae138dbd99",
+  "slug": "introducing-molmoweb-2-advancing-open-visual-web-agents-with",
+  "titleZh": "介绍MolmoWeb 2：推进开源视觉网页代理",
+  "titleOriginal": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "summary": "Hugging Face介绍MolmoWeb 2，旨在通过强化学习推进开源视觉网页代理的发展。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "发布MolmoWeb 2",
+    "聚焦开源视觉网页代理",
+    "利用强化学习推进发展"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "开源",
+    "视觉代理",
+    "强化学习",
+    "Hugging Face"
+  ],
+  "entities": [
+    "Introducing MolmoWeb",
+    "Advancing"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+  "publishedAt": "2026-12-02T15:59:23.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 55,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "108e222bb97021e0",
+  "status": "published"
+}

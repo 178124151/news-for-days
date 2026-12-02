@@ -1,0 +1,38 @@
+{
+  "id": "8baf9f33e017c0c6",
+  "slug": "uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-ame",
+  "titleZh": "Bolt 收购 Bird 和 Spin 北美资产",
+  "titleOriginal": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+  "summary": "Bolt 正在美国城市收购 Bird 的部分许可证，而其他城市的 Bird 业务正在关闭。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Bolt 收购 Bird 美国部分许可证",
+    "多个城市的 Bird 业务关闭",
+    "Bolt 北美业务扩张"
+  ],
+  "category": "tech",
+  "tags": [
+    "Bolt",
+    "Bird",
+    "北美扩张",
+    "交通出行",
+    "许可证收购"
+  ],
+  "entities": [
+    "Uber",
+    "Bolt",
+    "Bird",
+    "Spin",
+    "North American"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+  "publishedAt": "2026-12-02T14:50:26.000Z",
+  "fetchedAt": "2026-12-02T17:46:23.195Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5308b686f9e3078d",
+  "status": "published"
+}

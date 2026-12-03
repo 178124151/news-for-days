@@ -1,0 +1,34 @@
+{
+  "id": "96c498cd8fa0ccdd",
+  "slug": "anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spi",
+  "titleZh": "Anthropic 股价创新高 网络安全关注度上升",
+  "titleOriginal": "Anthropic shares reach a new high as cybersecurity fears spike",
+  "summary": "Anthropic 将网络安全列为最重要的近期机遇之一。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Anthropic 将网络安全视为重要近期机遇",
+    "股价在网络安全关注度上升后创新高",
+    "公司强调网络安全业务价值"
+  ],
+  "category": "finance",
+  "tags": [
+    "Anthropic",
+    "网络安全",
+    "股市",
+    "AI安全",
+    "市场表现"
+  ],
+  "entities": [
+    "Anthropic"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-03T21:39:00.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b51beef5564b737c",
+  "status": "published"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "02452d5ab7a3ade0",
+  "slug": "51",
+  "titleZh": "四通股份拟收购胜创光电51%股权",
+  "titleOriginal": "四通股份：拟收购光通信器件公司胜创光电51%股权并取得控制权",
+  "summary": "四通股份拟以现金收购胜创光电51%股权并取得控制权，同时出售卫生陶瓷等亏损业务，股东拟转让合计16.80%股份。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "拟收购胜创光电51%股权",
+    "同时出售多个亏损业务板块",
+    "交易涉及股东股份协议转让"
+  ],
+  "category": "tech",
+  "tags": [
+    "四通股份",
+    "胜创光电",
+    "光通信",
+    "资产重组",
+    "并购"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4096504292574464?f=rss",
+  "publishedAt": "2026-12-03T12:59:39.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f0ee7b51c569bbea",
+  "status": "published"
+}

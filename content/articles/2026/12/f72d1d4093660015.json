@@ -1,0 +1,34 @@
+{
+  "id": "f72d1d4093660015",
+  "slug": "3-gemini-holiday-trends-and-prompts-to-try",
+  "titleZh": "Gemini节日趋势与提示",
+  "titleOriginal": "3 Gemini holiday trends — and prompts to try",
+  "summary": "Google AI Blog介绍2026年节日购物、旅行计划和厨房换新趋势，并提供相关提示。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "揭示2026年节日购物趋势",
+    "分析旅行计划相关搜索趋势",
+    "提供节日主题使用提示"
+  ],
+  "category": "ai",
+  "tags": [
+    "Gemini",
+    "节日趋势",
+    "2026",
+    "购物",
+    "旅行"
+  ],
+  "entities": [
+    "Gemini"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+  "publishedAt": "2026-12-03T14:00:00.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 45,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7d79412655effb45",
+  "status": "published"
+}

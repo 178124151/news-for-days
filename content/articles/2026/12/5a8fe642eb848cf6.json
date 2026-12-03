@@ -1,0 +1,34 @@
+{
+  "id": "5a8fe642eb848cf6",
+  "slug": "claude",
+  "titleZh": "Claude 攻克希尔伯特空间不变子空间问题",
+  "titleOriginal": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+  "summary": "Claude 成功解决了长期悬而未决的希尔伯特空间不变子空间问题，属于数学领域的突破。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "解决数十年数学悬案",
+    "突破希尔伯特空间不变子空间",
+    "体现 AI 在数学研究中的进展"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "数学",
+    "Claude",
+    "突破",
+    "研究"
+  ],
+  "entities": [
+    "Claude"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/514860.html",
+  "publishedAt": "2026-12-03T13:41:53.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 85,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "9178649cc4cc2555",
+  "status": "published"
+}

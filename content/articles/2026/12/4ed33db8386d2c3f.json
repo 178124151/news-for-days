@@ -1,0 +1,35 @@
+{
+  "id": "4ed33db8386d2c3f",
+  "slug": "8-k-pennantpark-private-income-fund-0002089126-filer",
+  "titleZh": "彭纳蒂克私收益基金 8-K 文件",
+  "titleOriginal": "8-K - PennantPark Private Income Fund (0002089126) (Filer)",
+  "summary": "2026年12月3日提交8-K文件，包含Item 8.01其他事件及Item 9.01财务报表和展览。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "2026年12月3日提交8-K文件",
+    "包含其他事件披露",
+    "包含财务报表和展览项目"
+  ],
+  "category": "policy",
+  "tags": [
+    "8-K",
+    "监管文件",
+    "私收益基金",
+    "合规披露",
+    "SEC"
+  ],
+  "entities": [
+    "PennantPark Private Income",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2089126/000119312526487062/0001193125-26-487062-index.htm",
+  "publishedAt": "2026-12-03T21:35:13.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7c7ca0aa19d86c61",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "45df022f8faf8f8a",
+  "slug": "should-you-worry-about-ai-cracking-the-encryption-on-your-ba",
+  "titleZh": "AI或破解银行账户加密？专家支招",
+  "titleOriginal": "Should you worry about AI cracking the encryption on your bank account? Here&#x2019;s what to know.",
+  "summary": "市场关注科技巨头关于网络安全的警报。文章介绍了消费者在面对潜在加密风险时应采取的措施及注意事项，但未提及具体的破解技术或当前威胁等级。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "科技巨头发出网络安全警报",
+    "文章提供消费者应对加密风险的建议",
+    "内容侧重于消费者防护而非技术细节"
+  ],
+  "category": "finance",
+  "tags": [
+    "AI",
+    "网络安全",
+    "加密",
+    "银行",
+    "科技巨头"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-03T20:32:00.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 58,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e99c7d0696497096",
+  "status": "published"
+}

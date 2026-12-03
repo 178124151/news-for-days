@@ -1,0 +1,36 @@
+{
+  "id": "aa891bdfa4f8b029",
+  "slug": "amazon-buys-120-satellite-launches-with-bezos-blue-origin-am",
+  "titleZh": "亚马逊再次订购120次蓝色起源发射",
+  "titleOriginal": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+  "summary": "亚马逊已与蓝色达成120次火箭发射合同，以应对火箭产能紧张。此前亚马逊已确保24次发射，蓝色起源正努力恢复新 Glenn火箭的飞行，该火箭在5月曾发生巨大爆炸。",
+  "keyPoints": [
+    "亚马逊总计订购120次蓝色起源发射",
+    "因火箭产能紧张而扩大订单",
+    "蓝色起源正恢复新 Glenn火箭飞行"
+  ],
+  "category": "finance",
+  "tags": [
+    "亚马逊",
+    "蓝色起源",
+    "火箭发射",
+    "产能",
+    "太空物流"
+  ],
+  "entities": [
+    "Amazon",
+    "Bezos",
+    "Blue Origin"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+  "publishedAt": "2026-12-03T20:55:47.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "cef84feb5dafe677",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "975ea570db17371e",
+  "slug": "ukraines-robot-missions-and-russian-war-casualties-both-reac",
+  "titleZh": "乌克兰机器人任务激增至月均3.1万次",
+  "titleOriginal": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+  "summary": "乌克兰国防部称，2026年机器人月均任务从1月的7500余次激增至10月的31000余次。无人地面车辆执行补给和伤员撤离任务，因前线敌机威胁大幅减少士兵出勤。乌克兰为减少自身伤亡以抵消俄罗斯军事人数优势，特别倾向使用机器人。俄罗斯也部署地面机器人，但规模有限。",
+  "keyPoints": [
+    "乌克兰2026年机器人月均任务激增四倍至3.1万次",
+    "主要用于前线补给和伤员撤离，因敌机威胁大",
+    "乌克兰为减少自身伤亡以抵消俄罗斯军事人数优势"
+  ],
+  "category": "tech",
+  "tags": [
+    "乌克兰",
+    "军事技术",
+    "无人系统",
+    "俄罗斯入侵",
+    "国防"
+  ],
+  "entities": [
+    "Ukraine",
+    "Russian"
+  ],
+  "sourceId": "arstechnica",
+  "sourceName": "Ars Technica",
+  "sourceUrl": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+  "publishedAt": "2026-12-03T19:50:34.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 78,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6d48dd5cbe2bf682",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "3e66faa090f5761e",
+  "slug": "pillsbury-is-rethinking-access-to-its-collective-legal-knowl",
+  "titleZh": "Pillsbury利用AI重组法律知识",
+  "titleOriginal": "Pillsbury is rethinking access to its collective legal knowledge",
+  "summary": "OpenAI News报道Pillsbury首席AI官介绍AI如何帮助律师利用 prior work 同时保持专业判断。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Pillsbury首席AI官解释AI应用",
+    "AI可帮助律师调阅 prior work",
+    "保持法律判断在人手中"
+  ],
+  "category": "ai",
+  "tags": [
+    "Pillsbury",
+    "AI法律",
+    "OpenAI",
+    "法律科技",
+    "知识管理"
+  ],
+  "entities": [
+    "Pillsbury"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/business/customer-stories/pillsbury",
+  "publishedAt": "2026-12-03T08:00:00.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 50,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d77f203b79de1ef8",
+  "status": "published"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "47c21b4c33ee9ca7",
+  "slug": "huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+  "titleZh": "黄仁勋称Nvidia六月封禁美光因芯片走私顾虑",
+  "titleOriginal": "Huang explains why Nvidia banned Megaspeed in June 2025",
+  "summary": "Nvidia CEO黄仁勋向国会表示，公司于2025年6月停止向马来西亚数据中心运营商美光供应AI芯片，原因是该公司抵制检查设备，引发关于芯片走私中国的担忧。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Nvidia在2025年6月封禁美光供货",
+    "原因涉及芯片走私中国及设备检查争议",
+    "CEO黄仁勋向法官解释了封禁原因"
+  ],
+  "category": "tech",
+  "tags": [
+    "Nvidia",
+    "AI芯片",
+    "美光",
+    "出口管制",
+    "黄仁勋"
+  ],
+  "entities": [
+    "NVIDIA",
+    "Nvidia",
+    "Huang",
+    "Megaspeed",
+    "June"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+  "publishedAt": "2026-12-03T16:40:08.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 72,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "8d4f4916ea628a93",
+  "status": "published"
+}

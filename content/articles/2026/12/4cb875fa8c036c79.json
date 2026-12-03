@@ -1,0 +1,36 @@
+{
+  "id": "4cb875fa8c036c79",
+  "slug": "intuit-and-openai-build-nightfalcon-to-secure-complex-workfl",
+  "titleZh": "Intuit与OpenAI合作NightFalcon保障复杂工作流",
+  "titleOriginal": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "summary": "NightFalcon结合Intuit的业务背景与OpenAI的网络安全能力，自动化调查并指引补救。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "NightFalcon融合Intuit业务背景与OpenAI网络安全能力",
+    "自动化调查并指引补救措施",
+    "旨在保障复杂工作流安全"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "网络安全",
+    "Intuit",
+    "OpenAI",
+    "工作流自动化"
+  ],
+  "entities": [
+    "OpenAI",
+    "Intuit",
+    "NightFalcon"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/business/customer-stories/intuit",
+  "publishedAt": "2026-12-03T14:00:00.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "929d23556c945275",
+  "status": "published"
+}

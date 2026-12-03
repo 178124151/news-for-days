@@ -1,0 +1,34 @@
+{
+  "id": "0a330435bb4d4bdf",
+  "slug": "youtube-tvs-base-plan-price-is-increasing-by-7",
+  "titleZh": "YouTube TV 基础计划价格上涨7美元",
+  "titleOriginal": "YouTube TV’s base plan price is increasing by $7",
+  "summary": "YouTube TV 基础月费从上次调整两年后再次上涨7美元，此前价格从72.99美元调整至82.99美元。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "基础计划价格上涨7美元",
+    "上次调整时间两年前",
+    "Google旗下服务调整"
+  ],
+  "category": "tech",
+  "tags": [
+    "YouTube TV",
+    "价格上涨",
+    "Google",
+    "流媒体",
+    "订阅费"
+  ],
+  "entities": [
+    "YouTube TV"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+  "publishedAt": "2026-12-03T19:10:41.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "89ac7dd42167e208",
+  "status": "published"
+}

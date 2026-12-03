@@ -1,0 +1,36 @@
+{
+  "id": "0405faf8d62e05fc",
+  "slug": "8-k-federal-home-loan-bank-of-new-york-0001329842-filer-0405fa",
+  "titleZh": "联邦住房贷款银行纽约分行 8-K 文件",
+  "titleOriginal": "8-K - Federal Home Loan Bank of New York (0001329842) (Filer)",
+  "summary": "2026年12月3日提交8-K文件，涉及Item 2.03直接财务义务或资产负表外安排创建，及Item 9.01财务报表和展览。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "2026年12月3日提交8-K文件",
+    "涉及直接财务义务或资产负表外安排",
+    "包含财务报表和展览项目"
+  ],
+  "category": "policy",
+  "tags": [
+    "8-K",
+    "监管文件",
+    "联邦住房贷款银行",
+    "合规披露",
+    "SEC"
+  ],
+  "entities": [
+    "Federal Home Loan",
+    "New York",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1329842/000165495426010349/0001654954-26-010349-index.htm",
+  "publishedAt": "2026-12-03T21:41:54.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c7903bac24ab2ba3",
+  "status": "published"
+}

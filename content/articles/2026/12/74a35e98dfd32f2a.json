@@ -1,0 +1,36 @@
+{
+  "id": "74a35e98dfd32f2a",
+  "slug": "8-k-harbourvest-private-equity-secondaries-fund-te-l-p-00021",
+  "titleZh": "HarbourVest私权次级基金 8-K 文件",
+  "titleOriginal": "8-K - HarbourVest Private Equity Secondaries Fund (TE) L.P. (0002117580) (Filer)",
+  "summary": "2026年12月3日提交8-K文件，涉及Item 8.01其他事件。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "2026年12月3日提交8-K文件",
+    "涉及其他事件披露",
+    "提交编号0001193125-26-487039"
+  ],
+  "category": "policy",
+  "tags": [
+    "8-K",
+    "监管文件",
+    "私权次级基金",
+    "合规披露",
+    "SEC"
+  ],
+  "entities": [
+    "HarbourVest Private Equity",
+    "TE",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2117580/000119312526487039/0001193125-26-487039-index.htm",
+  "publishedAt": "2026-12-03T21:32:09.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "98d848ff2a39de7a",
+  "status": "published"
+}

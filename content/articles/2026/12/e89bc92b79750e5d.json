@@ -1,0 +1,36 @@
+{
+  "id": "e89bc92b79750e5d",
+  "slug": "trump-says-he-received-phone-call-from-warsh-ahead-of-fed-me",
+  "titleZh": "特朗普称收到华盛顿先前于联邦会议的电话",
+  "titleOriginal": "Trump says he received phone call from Warsh ahead of Fed meeting",
+  "summary": "特朗普表示与华盛顿讨论了经济和劳动力市场。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "特朗普称收到华盛顿来电",
+    "双方讨论经济与劳动力市场",
+    "此前于联邦会议前发生"
+  ],
+  "category": "finance",
+  "tags": [
+    "特朗普",
+    "华盛顿",
+    "经济",
+    "劳动力市场",
+    "联邦会议"
+  ],
+  "entities": [
+    "Trump",
+    "Warsh",
+    "Fed"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+  "publishedAt": "2026-12-03T21:13:49.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c01f8c33074d8dbc",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "954a5cab6888cd47",
+  "slug": "the-most-important-indicator-in-ai-hasnt-turned-red-yet",
+  "titleZh": "AI最重要指标尚未变红",
+  "titleOriginal": "The most important indicator in AI hasn’t turned red yet",
+  "summary": "文章观察显示，密切关注的GPU租赁价格保持稳定，因为计算市场正在评估Nvidia的状态。材料为文章标题和简介，无完整正文内容。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "GPU租赁价格保持稳定",
+    "计算市场正评估Nvidia状态",
+    "关注AI基础设施市场动态"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI",
+    "GPU",
+    "算力市场",
+    "Nvidia",
+    "科技趋势"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+  "publishedAt": "2026-12-03T19:59:55.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "742018cf6da01937",
+  "status": "published"
+}

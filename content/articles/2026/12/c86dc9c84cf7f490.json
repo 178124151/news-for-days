@@ -1,0 +1,35 @@
+{
+  "id": "c86dc9c84cf7f490",
+  "slug": "molmo-3-bringing-3d-understanding-and-grounding-to-an-open-v",
+  "titleZh": "Molmo 3：引入3D理解和 grounding 的开放视觉语言模型",
+  "titleOriginal": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "summary": "Hugging Face 发布 Molmo 3，该模型具备 3D 理解和 grounding 能力，属于开放视觉语言模型。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "具备 3D 理解能力",
+    "支持 grounding 功能",
+    "为开放视觉语言模型"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "视觉语言模型",
+    "3D",
+    "Hugging Face",
+    "开源"
+  ],
+  "entities": [
+    "Molmo",
+    "Bringing"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+  "publishedAt": "2026-12-03T15:55:32.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 75,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c1e70e67cb67fd07",
+  "status": "published"
+}

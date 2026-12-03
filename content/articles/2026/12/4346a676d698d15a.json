@@ -1,0 +1,36 @@
+{
+  "id": "4346a676d698d15a",
+  "slug": "introducing-mid-conversation-instructions-in-the-gemini-api",
+  "titleZh": "Gemini API推出 mid-对话内指令",
+  "titleOriginal": "Introducing mid-conversation instructions in the Gemini API",
+  "summary": "更新系统指令和工具，保持提示词缓存。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Gemini API支持 mid-对话内指令",
+    "可更新系统指令和工具",
+    "保持提示词缓存不受影响"
+  ],
+  "category": "ai",
+  "tags": [
+    "Gemini",
+    "API",
+    "对话系统",
+    "系统指令",
+    "提示词缓存"
+  ],
+  "entities": [
+    "Gemini",
+    "Introducing",
+    "Gemini API"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "publishedAt": "2026-12-03T18:00:00.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e5dce9f3ca43ad2e",
+  "status": "published"
+}

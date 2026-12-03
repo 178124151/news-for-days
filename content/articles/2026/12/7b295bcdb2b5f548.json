@@ -1,0 +1,36 @@
+{
+  "id": "7b295bcdb2b5f548",
+  "slug": "congress-to-jensen-seriously",
+  "titleZh": "国会质问黄仁勋：真的吗？",
+  "titleOriginal": "Congress to Jensen: Seriously?",
+  "summary": "在涉嫌与中国间谍情有所露后，黄仁勋首次公开出庭，坦言过去几年领导价值数百亿美元的公司，早年主要为视频游戏图形芯片研发。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "首次公开出庭应对争议",
+    "坦言公司演变与昔日初心",
+    "强调需更加小心谨慎"
+  ],
+  "category": "tech",
+  "tags": [
+    "Nvidia",
+    "黄仁勋",
+    "国会听证会",
+    "政治争议",
+    "科技企业"
+  ],
+  "entities": [
+    "Congress",
+    "Jensen",
+    "Seriously"
+  ],
+  "sourceId": "theverge",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+  "publishedAt": "2026-12-03T21:36:56.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ae29f7a5948c3aa6",
+  "status": "published"
+}

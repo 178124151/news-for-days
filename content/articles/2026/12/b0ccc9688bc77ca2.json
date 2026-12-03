@@ -1,0 +1,35 @@
+{
+  "id": "b0ccc9688bc77ca2",
+  "slug": "micron-x2019-s-stock-is-now-a-x2018-buy-x2019-x2014-and-more",
+  "titleZh": "高盛推荐Micron 看空Seagate",
+  "titleOriginal": "Micron&#x2019;s stock is now a &#x2018;buy&#x2019; &#x2014; and more of Goldman Sachs&#x2019;s new calls on the chip sector",
+  "summary": "高盛分析师认为Micron股价被不公平抛售，但对Seagate持谨慎态度。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "高盛分析师看好Micron股票",
+    "认为Micron被不公平抛售",
+    "对Seagate股份持谨慎观望"
+  ],
+  "category": "finance",
+  "tags": [
+    "Micron",
+    "Seagate",
+    "高盛",
+    "芯片行业",
+    "股票评级"
+  ],
+  "entities": [
+    "Micron",
+    "Goldman Sachs"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-03T21:33:00.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f4c7c898ee1d0463",
+  "status": "published"
+}

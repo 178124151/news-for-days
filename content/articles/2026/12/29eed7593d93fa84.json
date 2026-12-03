@@ -1,0 +1,36 @@
+{
+  "id": "29eed7593d93fa84",
+  "slug": "nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chi",
+  "titleZh": "Nvidia CEO 称供应链泄漏导致芯片走私",
+  "titleOriginal": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+  "summary": "Nvidia CEO Jensen Huang 在参议院听证会上表示，若客户转卖芯片，公司无法可靠追踪其流向。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "黄仁勋在参议院听证会作证",
+    "承认若客户转卖芯片无法追踪",
+    "供应链泄漏是走私根源"
+  ],
+  "category": "tech",
+  "tags": [
+    "Nvidia",
+    "供应链",
+    "芯片走私",
+    "参议院听证会",
+    "Jensen Huang"
+  ],
+  "entities": [
+    "NVIDIA",
+    "Nvidia",
+    "Nvidia CEO Jensen"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+  "publishedAt": "2026-12-03T19:52:11.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "9f19491aab37864f",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "6f2c7745bbaeb422",
+  "slug": "toyota-expects-record-rav4-u-s-sales-in-2027-after-tough-tra",
+  "titleZh": "预计2027年雷克萨斯RAV4美国销量创新高",
+  "titleOriginal": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+  "summary": "丰田预计其明年在美国的雷克萨斯RAV4销量将创历史新高。该车型过去十年一直是美国最畅销车型之一，但2026年销量出现下滑，被视为公司正经历的过渡年。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "丰田预计2027年RAV4美国销量创历史新高",
+    "2026年销量下滑被视为过渡年",
+    "该车型过去十年美国市场长期畅销"
+  ],
+  "category": "finance",
+  "tags": [
+    "丰田",
+    "RAV4",
+    "美国销量",
+    "汽车市场",
+    "2027年展望"
+  ],
+  "entities": [
+    "Toyota",
+    "RAV4 U"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
+  "publishedAt": "2026-12-03T17:12:30.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "8eaf8ff6f942f647",
+  "status": "published"
+}

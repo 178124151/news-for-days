@@ -1,0 +1,34 @@
+{
+  "id": "0209bd07a1e80a05",
+  "slug": "anthropic-rises-8-closing-above-111-50-debut-price",
+  "titleZh": "Anthropic股价上涨8%，收于111.50美元首日价",
+  "titleOriginal": "Anthropic rises 8%, closing above $111.50 debut price",
+  "summary": "该公司完成有史最大规模IPO，但交易开局波动。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Anthropic完成有史最大规模IPO",
+    "股价上涨8%，收于111.50美元",
+    "交易开局波动"
+  ],
+  "category": "finance",
+  "tags": [
+    "Anthropic",
+    "IPO",
+    "股价",
+    "市场",
+    "首日交易"
+  ],
+  "entities": [
+    "Anthropic"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
+  "publishedAt": "2026-12-03T21:40:08.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ed1a68621a87cbad",
+  "status": "published"
+}

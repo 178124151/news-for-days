@@ -1,0 +1,35 @@
+{
+  "id": "45bf7ff98000f99b",
+  "slug": "40-oceanbase-ai",
+  "titleZh": "OceanBase融资超40亿创纪录",
+  "titleOriginal": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
+  "summary": "投后总估值有望超240亿元，创融资纪录。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "融资规模超40亿元创新高",
+    "投后估值有望突破240亿元",
+    "突破企业AI最难数据关"
+  ],
+  "category": "ai",
+  "tags": [
+    "OceanBase",
+    "企业AI",
+    "数据库",
+    "融资",
+    "独角兽"
+  ],
+  "entities": [
+    "OceanBase",
+    "AI"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/514561.html",
+  "publishedAt": "2026-12-03T07:43:33.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "94e38d0fe4cdaf97",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "20dd18be59872232",
+  "slug": "amazon-just-broke-its-own-record-for-the-largest-launch-cont",
+  "titleZh": "Amazon 创历史最大发射合同",
+  "titleOriginal": "Amazon just broke its own record for the largest launch contract in history",
+  "summary": "Amazon 与 Blue Origin 宣布合同，将发射超5000颗下一代宽带卫星，涉及120次New Glenn火箭发射，发射时间从2029年开始。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "合同为历史最大发射合同",
+    "涉及超5000颗卫星发射",
+    "发射计划从2029年开始"
+  ],
+  "category": "tech",
+  "tags": [
+    "Amazon",
+    "Blue Origin",
+    "卫星发射",
+    "New Glenn",
+    "太空竞争"
+  ],
+  "entities": [
+    "Amazon"
+  ],
+  "sourceId": "arstechnica",
+  "sourceName": "Ars Technica",
+  "sourceUrl": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+  "publishedAt": "2026-12-03T10:31:08.000Z",
+  "fetchedAt": "2026-12-03T21:43:58.976Z",
+  "importance": 80,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "425440bfdc21516c",
+  "status": "published"
+}

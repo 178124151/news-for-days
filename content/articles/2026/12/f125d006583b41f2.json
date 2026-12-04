@@ -1,0 +1,35 @@
+{
+  "id": "f125d006583b41f2",
+  "slug": "8-k-amplify-energy-corp-0001533924-filer",
+  "titleZh": "Amplify Energy Corp. 8-K filing",
+  "titleOriginal": "8-K - Amplify Energy Corp. (0001533924) (Filer)",
+  "summary": "Amplify Energy Corp. 于2026年12月4日提交8-K文件，涉及重大协议、直接财务义务或离表外安排及财务报告项目。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "提交8-K文件",
+    "涉及重大协议",
+    "涉及财务义务"
+  ],
+  "category": "policy",
+  "tags": [
+    "政策",
+    "文件",
+    "能源",
+    "合规",
+    "财务"
+  ],
+  "entities": [
+    "Amplify Energy Corp",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926134526/0001104659-26-134526-index.htm",
+  "publishedAt": "2026-12-04T11:04:22.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "11e67948348bd4bf",
+  "status": "published"
+}

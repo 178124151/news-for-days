@@ -1,0 +1,35 @@
+{
+  "id": "1b76d04a0f1f8886",
+  "slug": "anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-w",
+  "titleZh": "Anthropic获纳斯达克-100快速通道",
+  "titleOriginal": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+  "summary": "Anthropic上市后股价上涨，近期获纳斯达克-100快速通道资格。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Anthropic股价上涨",
+    "获纳斯达克-100快速通道",
+    "市场表现受关注"
+  ],
+  "category": "finance",
+  "tags": [
+    "Anthropic",
+    "纳斯达克",
+    "IPO",
+    "AI公司",
+    "市场"
+  ],
+  "entities": [
+    "Anthropic",
+    "Nasdaq"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-04T02:34:00.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "8845ed818a1fac19",
+  "status": "published"
+}

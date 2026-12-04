@@ -1,0 +1,36 @@
+{
+  "id": "cb268dfcb2ffdabc",
+  "slug": "how-leave-a-nests-cio-caught-an-outdated-slide-with-his-dot",
+  "titleZh": "Leave a Nest CIO用点发现过时幻灯片",
+  "titleOriginal": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+  "summary": "乔治·吉冈在研讨会前一天用点发现了过时幻灯片。Leave a Nest的CIO分享其点如何帮助处理Slack中的IT请求。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "CIO在研讨会前发现过时幻灯片",
+    "点系统帮助处理Slack IT请求",
+    "协助日常工作流管理"
+  ],
+  "category": "ai",
+  "tags": [
+    "CIO管理",
+    "点系统",
+    "Slack工作流",
+    "研讨会准备",
+    "IT请求处理"
+  ],
+  "entities": [
+    "How Leave",
+    "Nest",
+    "CIO"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/business/customer-stories/leave-a-nest",
+  "publishedAt": "2026-12-02T20:00:00.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ae8fb84160303b7a",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "b54a019d79bf3672",
+  "slug": "grok-build-gpt-6",
+  "titleZh": "奥特曼马斯克握手言和",
+  "titleOriginal": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+  "summary": "奥特曼与马斯克握手言和，Grok Build重获全系GPT-6。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "奥特曼与马斯克握手言和",
+    "Grok Build重获全系GPT-6",
+    "AI领域合作或竞争动态变化"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "马斯克",
+    "奥特曼",
+    "Grok",
+    "GPT-6"
+  ],
+  "entities": [
+    "GPT",
+    "Grok Build"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/515018.html",
+  "publishedAt": "2026-12-04T06:37:47.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 85,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c16c0a6b80770db2",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "98dee0df67685d80",
+  "slug": "indias-central-bank-hikes-rates-by-a-sharper-than-expected-5",
+  "titleZh": "印度央行大幅加息50个基点",
+  "titleOriginal": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+  "summary": "印度零售通胀10月达6.09%，多位经济学家预计将保持高位至2027年中。印度央行基于通胀风险大幅加息50个基点。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "印度零售通胀10月达6.09%",
+    "印度央行大幅加息50个基点",
+    "经济学家预计通胀将保持高位至2027年中"
+  ],
+  "category": "finance",
+  "tags": [
+    "印度央行",
+    "利率决议",
+    "通胀风险",
+    "货币政策",
+    "金融市场"
+  ],
+  "entities": [
+    "India"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+  "publishedAt": "2026-12-04T06:03:37.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "95e29e815bad4b8b",
+  "status": "published"
+}

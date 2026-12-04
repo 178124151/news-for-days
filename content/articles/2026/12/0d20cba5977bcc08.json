@@ -1,0 +1,32 @@
+{
+  "id": "0d20cba5977bcc08",
+  "slug": "0d20cba5977bcc08",
+  "titleZh": "中证协发布证券行业文化建设意见",
+  "titleOriginal": "中证协发布进一步深化证券行业文化建设与廉洁从业工作的意见",
+  "summary": "中国证券业协会发布《关于进一步深化证券行业文化建设与廉洁从业工作的意见》，明确‘十五五’时期总体要求，强调以高质量党建引领行业文化建设，强化政治导向，把廉洁从业贯穿全过程，推动行业文化建设与廉洁从业从理念倡导向价值认同、行为治理全面转化。",
+  "keyPoints": [
+    "中证协发布证券行业文化建设与廉洁从业意见",
+    "强调以高质量党建引领行业文化建设",
+    "推动行业文化建设从理念倡导向价值认同、行为治理全面转化"
+  ],
+  "category": "tech",
+  "tags": [
+    "证监会",
+    "行业文化",
+    "廉洁从业",
+    "党建引领",
+    "价值认同"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4097796534207752?f=rss",
+  "publishedAt": "2026-12-04T10:54:11.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "9e5080fd1578c0dc",
+  "status": "published"
+}

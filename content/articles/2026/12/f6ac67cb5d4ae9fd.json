@@ -1,0 +1,35 @@
+{
+  "id": "f6ac67cb5d4ae9fd",
+  "slug": "ai-jitters-are-giving-this-victorian-market-an-edge-over-u-s",
+  "titleZh": "FTSE 100优于纳斯达克抵御波动",
+  "titleOriginal": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+  "summary": "伦敦富时100指数今年跑赢纳斯达克-100，投资者寻求对市场波动的防御。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "FTSE 100跑赢纳斯达克-100",
+    "投资者寻求防御波动",
+    "市场转向维多利亚时代风格板块"
+  ],
+  "category": "finance",
+  "tags": [
+    "FTSE 100",
+    "纳斯达克",
+    "市场波动",
+    "防御性投资",
+    "伦敦股市"
+  ],
+  "entities": [
+    "AI",
+    "Victorian"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+  "publishedAt": "2026-12-04T09:07:43.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f78be43d1c3d0d4b",
+  "status": "published"
+}

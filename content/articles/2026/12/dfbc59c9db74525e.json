@@ -1,0 +1,32 @@
+{
+  "id": "dfbc59c9db74525e",
+  "slug": "9-5-100",
+  "titleZh": "信濠光电拟9.5亿元收购迪滴新能源",
+  "titleOriginal": "信濠光电：拟9.5亿元收购迪滴新能源100%股权",
+  "summary": "信濠光电公告，拟以9.5亿元收购迪滴新能源100%股权，交易完成后将成为公司全资子公司。股权转让款分两期支付，首期30%，剩余70%在协议生效后20个工作日内支付。",
+  "keyPoints": [
+    "信濠光电拟以9.5亿元收购迪滴新能源100%股权",
+    "交易完成后将成为公司全资子公司",
+    "股权转让款分两期支付，首期30%，余款20个工作日内支付"
+  ],
+  "category": "tech",
+  "tags": [
+    "信濠光电",
+    "并购",
+    "新能源",
+    "股权收购",
+    "全资子公司"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4097726199301377?f=rss",
+  "publishedAt": "2026-12-04T10:18:25.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "74631e6d7e76553d",
+  "status": "published"
+}

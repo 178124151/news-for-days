@@ -1,0 +1,36 @@
+{
+  "id": "5eca8860eaebf67e",
+  "slug": "welcome-qwen-4-cutting-edge-intelligence-on-device",
+  "titleZh": "Qwen 4登场",
+  "titleOriginal": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "summary": "Qwen 4在设备端提供前沿智能。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Qwen 4发布",
+    "在设备端提供前沿智能",
+    "AI模型本地化部署"
+  ],
+  "category": "ai",
+  "tags": [
+    "Qwen",
+    "AI模型",
+    "设备端",
+    "前沿智能",
+    "Hugging Face"
+  ],
+  "entities": [
+    "Qwen",
+    "Welcome Qwen",
+    "Cutting"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/qwen4",
+  "publishedAt": "2026-12-04T00:00:00.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 70,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b1af13ffafb46681",
+  "status": "published"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "c5d826738d9fa66a",
+  "slug": "sources-terawulf-seeks-5b-in-debt-led-by-morgan-stanley-and-",
+  "titleZh": "TeraWulf 寻求 50 亿美元债务并承诺 10 亿美元股权",
+  "titleOriginal": "Sources: TeraWulf seeks ~$5B in debt led by Morgan Stanley and will commit ~$1B in equity to fund a 401MW Kentucky data center leased to Anthropic for 20 years (Ryan McMorrow/Financial Times)",
+  "summary": "TeraWulf 计划通过 Morgan Stanley 主导的约 50 亿美元债务融资，并自注资 10 亿美元股权，用于建设位于肯塔基州的 401MW 数据中心。该项目将租赁给 Anthropic 使用 20 年。",
+  "keyPoints": [
+    "TeraWulf 寻求约 50 亿美元债务融资",
+    "计划自注资 10 亿美元股权建设肯塔基州 401MW 数据中心",
+    "数据中心将租赁给 Anthropic 使用 20 年"
+  ],
+  "category": "tech",
+  "tags": [
+    "TeraWulf",
+    "数据中心",
+    "融资",
+    "Anthropic",
+    "肯塔基州"
+  ],
+  "entities": [
+    "Anthropic",
+    "Sources",
+    "TeraWulf",
+    "Morgan Stanley",
+    "Kentucky",
+    "Ryan McMorrow",
+    "Financial Times"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261204/p4#a261204p4",
+  "publishedAt": "2026-12-04T06:30:03.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f8958e0f40287c60",
+  "status": "published"
+}

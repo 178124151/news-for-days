@@ -1,0 +1,36 @@
+{
+  "id": "574d4df48ddda667",
+  "slug": "why-the-russian-exclave-of-kaliningrad-is-back-in-the-spotli",
+  "titleZh": "俄罗斯飞地加里宁格勒再成北约焦点",
+  "titleOriginal": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+  "summary": "俄罗斯指责欧洲政府讨论封锁并可能吞并加里宁格勒飞地，该地区重新成为北约焦点。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "俄罗斯指责欧洲封锁加里宁格勒",
+    "可能涉及吞并讨论",
+    "地区成为北约焦点"
+  ],
+  "category": "finance",
+  "tags": [
+    "加里宁格勒",
+    "北约",
+    "俄罗斯",
+    "地缘政治",
+    "军事冲突"
+  ],
+  "entities": [
+    "Russian",
+    "Kaliningrad",
+    "NATO"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+  "publishedAt": "2026-12-04T11:03:42.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f20e9cc71457ef72",
+  "status": "published"
+}

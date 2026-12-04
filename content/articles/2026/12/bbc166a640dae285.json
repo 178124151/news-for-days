@@ -1,0 +1,35 @@
+{
+  "id": "bbc166a640dae285",
+  "slug": "8-k-a-odyssey-marine-exploration-inc-0000798528-filer",
+  "titleZh": "8-K/A - ODYSSEY MARINE EXPLORATION INC (0000798528) (Filer)",
+  "titleOriginal": "8-K/A - ODYSSEY MARINE EXPLORATION INC (0000798528) (Filer)",
+  "summary": "Filed: 2026-12-04 AccNo: 0001193125-26-487641 Size: 149 KB Item 8.01: Other Events",
+  "keyPoints": [
+    "Filed: 2026-12-04 AccNo: 0001193125-26-…",
+    "8-K/A - ODYSSEY MARINE EXPLORATION INC …",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "ODYSSEY MARINE EXPLORATION",
+    "Filer",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "ODYSSEY MARINE EXPLORATION",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/798528/000119312526487641/0001193125-26-487641-index.htm",
+  "publishedAt": "2026-12-04T11:02:00.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "c9578874009e64b1",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "571f9d81793008c1",
+  "slug": "a-former-textile-factory-in-lithuania-aims-to-become-europes",
+  "titleZh": "立陶宛前纺织厂变身最大科技校园",
+  "titleOriginal": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+  "summary": "立陶宛科技校园 Tech Zity Vilnius 正式开放，旨在成为欧洲最大科技校园。该项目位于前纺织厂，标志着立陶宛科技场景的快速发展。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "立陶宛 Tech Zity Vilnius 科技校园正式开放",
+    "位于前纺织厂旨在成为欧洲最大科技校园",
+    "标志着立陶宛科技场景快速发展"
+  ],
+  "category": "tech",
+  "tags": [
+    "Tech Zity Vilnius",
+    "科技校园",
+    "立陶宛",
+    "欧洲"
+  ],
+  "entities": [
+    "Lithuania",
+    "Europe"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+  "publishedAt": "2026-12-04T08:50:43.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 45,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "72141474b8ef55e9",
+  "status": "published"
+}

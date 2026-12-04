@@ -1,0 +1,34 @@
+{
+  "id": "a8bc7d2f1b0a3274",
+  "slug": "heres-how-ai-is-hijacking-the-drug-industry-from-the-inside",
+  "titleZh": "AI或将颠覆制药行业",
+  "titleOriginal": "Here’s how AI is hijacking the drug industry from the inside",
+  "summary": "材料信息有限。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "信息不足无法生成要点",
+    "材料内容涉及AI在药物研发中的争议",
+    "缺乏具体数据支撑"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI",
+    "制药业",
+    "技术应用",
+    "行业变革",
+    "MIT Technology Review"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "mittr",
+  "sourceName": "MIT Technology Review",
+  "sourceUrl": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+  "publishedAt": "2026-12-04T10:00:00.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 50,
+  "readMinutes": 5,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f8679c896db36473",
+  "status": "published"
+}

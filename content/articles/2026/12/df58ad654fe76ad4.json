@@ -1,0 +1,36 @@
+{
+  "id": "df58ad654fe76ad4",
+  "slug": "us-banks-are-sharing-social-security-numbers-with-advertisin",
+  "titleZh": "美国银行与 Reddit X 共享社保号",
+  "titleOriginal": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+  "summary": "有研究发现，美国银行向广告巨头 Reddit 和 X 共享了银行账户申请人的社保号和个人信息。其中一家银行在研究人员发现问题后移除了相关数据收集代码。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "美国银行向 Reddit 和 X 共享社保号和个人信息",
+    "研究人员发现后一家银行移除了相关代码",
+    "涉及银行账户申请人的个人信息泄露风险"
+  ],
+  "category": "tech",
+  "tags": [
+    "美国银行",
+    "Reddit",
+    "X",
+    "社保号",
+    "隐私"
+  ],
+  "entities": [
+    "US",
+    "Social Security",
+    "Reddit"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+  "publishedAt": "2026-12-03T22:10:01.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "9fe4e9c16518064c",
+  "status": "published"
+}

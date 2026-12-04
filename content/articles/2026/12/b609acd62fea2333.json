@@ -1,0 +1,35 @@
+{
+  "id": "b609acd62fea2333",
+  "slug": "the-latest-ai-news-we-announced-in-november-2026",
+  "titleZh": "Google 11月AI更新",
+  "titleOriginal": "The latest AI news we announced in November 2026",
+  "summary": "Google在2026年11月发布最新AI更新。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Google发布2026年11月AI更新",
+    "包括多项新功能和改进",
+    "AI产品迭代动态"
+  ],
+  "category": "ai",
+  "tags": [
+    "Google",
+    "AI更新",
+    "2026年11月",
+    "AI产品",
+    "技术迭代"
+  ],
+  "entities": [
+    "AI",
+    "November"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+  "publishedAt": "2026-12-03T17:00:00.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "fb97a5c0890b5714",
+  "status": "published"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "b29cd02dde08de01",
+  "slug": "the-demand-for-frontier-intelligence",
+  "titleZh": "OpenAI研究经济需求增长",
+  "titleOriginal": "The demand for frontier intelligence",
+  "summary": "OpenAI Economic Research 考察前沿推理模型在业务中的使用增长情况及跨角色和能力的使用差异。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "研究考察前沿推理模型业务使用增长",
+    "分析跨角色和能力的使用差异",
+    "关注业务应用模型使用变化"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI研究",
+    "经济研究",
+    "模型使用",
+    "业务应用",
+    "能力差异"
+  ],
+  "entities": [],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "publishedAt": "2026-12-02T20:00:00.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "afad90c7b9f399d7",
+  "status": "published"
+}

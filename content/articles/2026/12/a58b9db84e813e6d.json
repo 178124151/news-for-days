@@ -1,0 +1,37 @@
+{
+  "id": "a58b9db84e813e6d",
+  "slug": "nvidia-x2019-s-stock-is-x2018-attractive-x2019-and-sk-hynix-",
+  "titleZh": "Nvidia股票被看好",
+  "titleOriginal": "Nvidia&#x2019;s stock is &#x2018;attractive,&#x2019; and SK Hynix isn&#x2019;t headed for the collapse markets are pricing in, says early AI investor",
+  "summary": "早期AI投资者Stephen Yiu仍看好AI基础设施股票，认为市场对SK Hynix的担忧被放大，Nvidia具备吸引力。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "看好AI基础设施股",
+    "认为市场担忧被放大",
+    "Nvidia具备吸引力"
+  ],
+  "category": "finance",
+  "tags": [
+    "AI",
+    "股票",
+    "投资",
+    "半导体",
+    "市场"
+  ],
+  "entities": [
+    "NVIDIA",
+    "Nvidia",
+    "SK Hynix",
+    "AI"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-04T08:11:00.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "bd15f28d5bdb424f",
+  "status": "published"
+}

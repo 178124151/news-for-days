@@ -1,0 +1,35 @@
+{
+  "id": "11bab915594dae91",
+  "slug": "escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-a",
+  "titleZh": "6位名人谈搬家保健康",
+  "titleOriginal": "Escaping mold, humidity and toxic metals: 6 celebrities talk about moving to save their health",
+  "summary": "多位名人坦言因霉菌、潮湿及有毒金属等健康问题，搬至新居以求保障健康。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "名人因健康原因搬家",
+    "提及霉菌、潮湿及有毒金属",
+    "旨在保障健康"
+  ],
+  "category": "finance",
+  "tags": [
+    "健康",
+    "搬家",
+    "名人",
+    "环境",
+    "生活"
+  ],
+  "entities": [
+    "Meta",
+    "Escaping"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-04T09:58:00.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b656ef784729c553",
+  "status": "published"
+}

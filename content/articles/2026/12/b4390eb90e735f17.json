@@ -1,0 +1,35 @@
+{
+  "id": "b4390eb90e735f17",
+  "slug": "8-k-oncor-electric-delivery-co-llc-0001193311-filer",
+  "titleZh": "Oncor Electric Delivery 8-K filing",
+  "titleOriginal": "8-K - ONCOR ELECTRIC DELIVERY CO LLC (0001193311) (Filer)",
+  "summary": "Oncor Electric Delivery Co. LLC 于2026年12月4日提交8-K文件，涉及董事或高管变动及补偿安排。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "提交8-K文件",
+    "涉及董事变动",
+    "涉及补偿安排"
+  ],
+  "category": "policy",
+  "tags": [
+    "政策",
+    "文件",
+    "电力",
+    "合规",
+    "管理"
+  ],
+  "entities": [
+    "ONCOR ELECTRIC DELIVERY",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1193311/000119312526487639/0001193125-26-487639-index.htm",
+  "publishedAt": "2026-12-04T11:01:26.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 35,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "60fa0fa82d490e15",
+  "status": "published"
+}

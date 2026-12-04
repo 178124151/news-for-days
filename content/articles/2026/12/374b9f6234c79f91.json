@@ -1,0 +1,37 @@
+{
+  "id": "374b9f6234c79f91",
+  "slug": "cnbcs-official-formula-1-team-valuations-2026-ferrari-leads-",
+  "titleZh": "2026年F1车队估值：法拉利领跑100亿美元",
+  "titleOriginal": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
+  "summary": "CNBC发布2026年F1车队估值，法拉利位居首位估值100亿美元，11支车队平均估值54亿美元。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "法拉利估值100亿美元",
+    "11支车队平均估值54亿美元",
+    "CNBC 2026年估值报告"
+  ],
+  "category": "finance",
+  "tags": [
+    "F1",
+    "法拉利",
+    "车队估值",
+    "金融",
+    "体育产业"
+  ],
+  "entities": [
+    "CNBC",
+    "Official Formula",
+    "Team Valuations",
+    "Ferrari"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
+  "publishedAt": "2026-12-04T11:00:01.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "dfc2833f777adf32",
+  "status": "published"
+}

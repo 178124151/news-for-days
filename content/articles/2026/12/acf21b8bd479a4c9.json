@@ -1,0 +1,32 @@
+{
+  "id": "acf21b8bd479a4c9",
+  "slug": "138",
+  "titleZh": "深交所监管138起证券异常交易",
+  "titleOriginal": "深交所：本周对138起证券异常交易行为采取了自律监管措施",
+  "summary": "2026年11月30日至12月4日，深交所对138起证券异常交易行为采取自律监管措施，涉及盘中拉抬打压、虚假申报等情形，共对4起上市公司重大事项进行核查。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "深交所对138起证券异常交易行为采取自律监管措施",
+    "涉及盘中拉抬打压、虚假申报等异常交易情形",
+    "共对4起上市公司重大事项进行核查"
+  ],
+  "category": "tech",
+  "tags": [
+    "证监会",
+    "深交所",
+    "证券监管",
+    "市场监管",
+    "异常交易"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4097807207138561?f=rss",
+  "publishedAt": "2026-12-04T11:05:03.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "af8a4f3ec5d5b260",
+  "status": "published"
+}

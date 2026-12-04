@@ -1,0 +1,36 @@
+{
+  "id": "1e64b36b869d8d72",
+  "slug": "openai-and-salesforce-expand-partnership-to-bring-salesforce",
+  "titleZh": "OpenAI与Salesforce合作扩展",
+  "titleOriginal": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "summary": "OpenAI和Salesforce扩大合作，通过更新后的插件将销售、营销和收入运营工作流带到ChatGPT和点上。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "扩大OpenAI与Salesforce合作",
+    "将工作流集成到ChatGPT和点",
+    "覆盖销售营销收入运营"
+  ],
+  "category": "ai",
+  "tags": [
+    "合作扩展",
+    "ChatGPT集成",
+    "Salesforce",
+    "工作流自动化",
+    "插件更新"
+  ],
+  "entities": [
+    "OpenAI",
+    "ChatGPT",
+    "Salesforce"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "publishedAt": "2026-12-02T01:05:00.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3fbd7ac5ca78f663",
+  "status": "published"
+}

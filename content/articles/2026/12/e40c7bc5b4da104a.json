@@ -1,0 +1,31 @@
+{
+  "id": "e40c7bc5b4da104a",
+  "slug": "d",
+  "titleZh": "开源中国完成 D 融资",
+  "titleOriginal": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+  "summary": "国内头部科技创新基础设施服务商开源中国近日完成 D 轮融资。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "开源中国完成 D 轮融资",
+    "为国内头部科技创新基础设施服务商",
+    "旨在穿越周期筑牢开发者底座"
+  ],
+  "category": "ai",
+  "tags": [
+    "开源中国",
+    "D 轮融资",
+    "科技基础设施",
+    "开发者"
+  ],
+  "entities": [],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/514932.html",
+  "publishedAt": "2026-12-04T06:17:48.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f30e48c0b40de959",
+  "status": "published"
+}

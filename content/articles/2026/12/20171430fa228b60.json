@@ -1,0 +1,35 @@
+{
+  "id": "20171430fa228b60",
+  "slug": "googlebooks-now-let-you-remap-caps-lock",
+  "titleZh": "Googlebooks 新增 Caps Lock 重映功能",
+  "titleOriginal": "Googlebooks now let you remap Caps Lock",
+  "summary": "Googlebooks 更新后用户可自定义重映 Quick Insert 键，恢复传统 Caps Lock 键功能。此前用户需按功能键加快捷键才能访问 Caps Lock，现可在设置中直接调整修饰键实现一键切换。",
+  "keyPoints": [
+    "Googlebooks 新增 Caps Lock 键重映功能",
+    "用户可在设置中调整修饰键实现直接访问",
+    "此前需按功能键加快捷键才能访问 Caps Lock"
+  ],
+  "category": "tech",
+  "tags": [
+    "Googlebooks",
+    "Caps Lock",
+    "键位重映",
+    "更新"
+  ],
+  "entities": [
+    "Google",
+    "Googlebooks",
+    "Caps Lock"
+  ],
+  "sourceId": "theverge",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+  "publishedAt": "2026-12-04T11:02:49.000Z",
+  "fetchedAt": "2026-12-04T11:12:48.239Z",
+  "importance": 30,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "896f6bf91d7fa214",
+  "status": "published"
+}

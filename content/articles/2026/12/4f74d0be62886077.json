@@ -1,0 +1,36 @@
+{
+  "id": "4f74d0be62886077",
+  "slug": "joint-statement-from-openai-and-anthropic-on-recent-advances",
+  "titleZh": "OpenAI与Anthropic联合声明",
+  "titleOriginal": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "summary": "OpenAI和Anthropic报告在线部分加密存在弱点，支持更快采用NSIT后量子标准，现有标准不受影响。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "报告在线加密弱点",
+    "支持采用后量子标准",
+    "现有标准不受影响"
+  ],
+  "category": "ai",
+  "tags": [
+    "OpenAI",
+    "Anthropic",
+    "加密",
+    "网络安全",
+    "量子"
+  ],
+  "entities": [
+    "OpenAI",
+    "Anthropic",
+    "Joint"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "publishedAt": "2026-12-05T09:00:00.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "974dfaec9893ab9b",
+  "status": "published"
+}

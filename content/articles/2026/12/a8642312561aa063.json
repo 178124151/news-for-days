@@ -1,0 +1,36 @@
+{
+  "id": "a8642312561aa063",
+  "slug": "snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate",
+  "titleZh": "SNL讽刺黄仁勋参议院听证会‘两党合作的狂风'",
+  "titleOriginal": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+  "summary": "节目对黄仁勋参议院听证会的表现进行了讽刺，评论其‘两党合作的狂风'。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "SNL讽刺黄仁勋参议院听证会",
+    "聚焦‘两党合作的狂风'主题",
+    "节目对政治讽刺"
+  ],
+  "category": "tech",
+  "tags": [
+    "SNL",
+    "黄仁勋",
+    "参议院听证会",
+    "讽刺",
+    "政治"
+  ],
+  "entities": [
+    "SNL",
+    "Jensen Huang",
+    "Senate"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+  "publishedAt": "2026-12-06T21:03:40.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ecfc46f2bc368b6d",
+  "status": "published"
+}

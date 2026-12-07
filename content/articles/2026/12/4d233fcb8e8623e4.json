@@ -1,0 +1,35 @@
+{
+  "id": "4d233fcb8e8623e4",
+  "slug": "ash-a-leading-physical-ai-model-built-for-the-edge",
+  "titleZh": "Ash：专为边缘设计的领先物理 AI 模型",
+  "titleOriginal": "Ash: a leading Physical AI model built for the edge",
+  "summary": "Hugging Face 发布名为 Ash 的物理 AI 模型，专为边缘设备优化。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Ash 是专为边缘设计的物理 AI 模型",
+    "由 Hugging Face 发布",
+    "针对边缘部署进行了优化"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "物理 AI",
+    "边缘计算",
+    "Hugging Face",
+    "模型"
+  ],
+  "entities": [
+    "Ash",
+    "Physical AI"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "publishedAt": "2026-12-04T15:30:06.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 55,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a7c6c52d926a6263",
+  "status": "published"
+}

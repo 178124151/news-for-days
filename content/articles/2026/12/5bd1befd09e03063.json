@@ -1,0 +1,34 @@
+{
+  "id": "5bd1befd09e03063",
+  "slug": "joint-statement-on-transition-to-post-quantum-cryptography",
+  "titleZh": "Joint statement on transition to post-quantum cryptography",
+  "titleOriginal": "Joint statement on transition to post-quantum cryptography",
+  "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S.call for faster adoption of NIST’s post-quantum cryptography standards.",
+  "keyPoints": [
+    "Amazon, Anthropic, Apple, Cloudflare, G…",
+    "call for faster adoption of NIST’s post…",
+    "Joint statement on transition to post-q…"
+  ],
+  "category": "ai",
+  "tags": [
+    "Joint",
+    "AI",
+    "行业动态",
+    "每日速览",
+    "全球市场"
+  ],
+  "entities": [
+    "Joint"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "publishedAt": "2026-12-02T08:00:00.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 48,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "cd677a665e8f11f8",
+  "status": "published"
+}

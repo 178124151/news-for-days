@@ -1,0 +1,32 @@
+{
+  "id": "206f7a374bb31799",
+  "slug": "206f7a374bb31799",
+  "titleZh": "发布《中国证券业文化建设纲领》",
+  "titleOriginal": "\"十五五\"时期证券业文化建设纲领文件发布，提出减少同质化无序竞争",
+  "summary": "中国证券业协会发布《关于进一步深化证券行业文化建设与廉洁从业工作的意见》，被视为\"十五五\"时期证券业文化建设的纲领性文件。文件提出行业发展目标是文化建设与廉洁从业成果转化为共同价值追求，特色化差异化发展格局更加稳固，同质化无序竞争明显减少，行业整体呈现规范有序、稳健向善的生态。",
+  "keyPoints": [
+    "发布证券业文化建设纲领性文件",
+    "提出文化建设与廉洁从业转化为共同价值",
+    "同质化无序竞争明显减少"
+  ],
+  "category": "tech",
+  "tags": [
+    "证券业",
+    "文化建设",
+    "廉洁从业",
+    "行业规范",
+    "十五五"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4101549637223430?f=rss",
+  "publishedAt": "2026-12-07T02:32:02.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "bb3e9065b17dd5a3",
+  "status": "published"
+}

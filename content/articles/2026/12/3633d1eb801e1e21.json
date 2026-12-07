@@ -1,0 +1,36 @@
+{
+  "id": "3633d1eb801e1e21",
+  "slug": "8-k-a-midland-states-bancorp-inc-0001466026-filer",
+  "titleZh": "Midland States Bancorp 8-K/A 文件",
+  "titleOriginal": "8-K/A - Midland States Bancorp, Inc. (0001466026) (Filer)",
+  "summary": "Midland States Bancorp, Inc. 于 2026-12-04 提交 8-K/A 文件，包含其他事项和财务报表展项目。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "文件于 2026-12-04 提交",
+    "包含其他事项项目",
+    "涉及财务报表和展项目"
+  ],
+  "category": "policy",
+  "tags": [
+    "金融",
+    "SEC 文件",
+    "Midland States",
+    "合规",
+    "银行"
+  ],
+  "entities": [
+    "Midland States Bancorp",
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1466026/000110465926134850/0001104659-26-134850-index.htm",
+  "publishedAt": "2026-12-04T22:10:25.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "25c4e22f732bf4a5",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "6583f846bcc9be68",
+  "slug": "ceo",
+  "titleZh": "黄仁勋在二次出局路口",
+  "titleOriginal": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+  "summary": "黄仁勋形象转变，面临关键时期挑战。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "黄仁勋形象有所转变",
+    "面临重要转折点",
+    "科技行业领袖的挑战期"
+  ],
+  "category": "ai",
+  "tags": [
+    "黄仁勋",
+    "NVIDIA",
+    "CEO",
+    "行业格局",
+    "转型"
+  ],
+  "entities": [
+    "CEO"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/515585.html",
+  "publishedAt": "2026-12-06T04:01:42.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "184104c936b98c37",
+  "status": "published"
+}

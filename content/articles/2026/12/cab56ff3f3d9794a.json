@@ -1,0 +1,35 @@
+{
+  "id": "cab56ff3f3d9794a",
+  "slug": "u-s-says-it-disabled-tanker-trying-to-run-iran-blockade-as-h",
+  "titleZh": "美国阻断试图突破伊朗封锁的油轮",
+  "titleOriginal": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+  "summary": "美国已阻止一艘商船试图突破对伊朗港口的封锁，随着海湾调停者努力复活搁置的和平谈判，局势持续紧张。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "美国阻断试图突破伊朗封锁的油轮",
+    "海湾调停者努力复活搁置谈判",
+    "局势持续紧张"
+  ],
+  "category": "finance",
+  "tags": [
+    "伊朗",
+    "海上封锁",
+    "美国海军",
+    "中东局势",
+    "和平谈判"
+  ],
+  "entities": [
+    "Iran",
+    "Hormuz"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+  "publishedAt": "2026-12-07T02:47:29.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7e785ba29095ac7d",
+  "status": "published"
+}

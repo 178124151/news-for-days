@@ -1,0 +1,41 @@
+{
+  "id": "504953f580133f2c",
+  "slug": "slovenia-based-sunrise-robotics-which-builds-ai-powered-robo",
+  "titleZh": "斯洛文尼亚 Sunrise Robotics 获 4000 万欧元 Series A",
+  "titleOriginal": "Slovenia-based Sunrise Robotics, which builds AI-powered robotic work cells to help factories in Europe automate tasks, raised a $40M Series A led by Atomico (John Reynolds/Tech.eu)",
+  "summary": "斯洛文尼亚公司 Sunrise Robotics 完成 4000 万欧元 Series A 融资，Atomico 领投，旨在利用 AI 机器人帮助欧洲工厂自动化以应对劳动力短缺。",
+  "keyPoints": [
+    "Sunrise Robotics 获得 4000 万欧元融资",
+    "Atomico 领投 Series A 轮",
+    "开发 AI 驱动机器人帮助欧洲工厂自动化"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI 机器人",
+    "融资",
+    "欧洲制造",
+    "劳动力短缺",
+    "Atomico"
+  ],
+  "entities": [
+    "Slovenia",
+    "Sunrise Robotics",
+    "AI",
+    "Europe",
+    "Series A",
+    "Atomico",
+    "John Reynolds",
+    "Tech"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261206/p18#a261206p18",
+  "publishedAt": "2026-12-07T03:15:01.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ef3e67611d4263f6",
+  "status": "published"
+}

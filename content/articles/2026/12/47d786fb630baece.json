@@ -1,0 +1,32 @@
+{
+  "id": "47d786fb630baece",
+  "slug": "a-1",
+  "titleZh": "A股三大指数午间休盘集体下跌",
+  "titleOriginal": "A股三大指数午间休盘集体下跌，创业板指跌超1%",
+  "summary": "A股三大指数午间休盘集体下跌，沪指跌0.46%，深成指跌0.52%，创业板指跌1.53%。航天军工、通信设备、电子元器件板块领跌，茂莱光学跌超15%，国盾量子跌超14%，中航成飞跌超6%；摩托车、日用化工、造纸板块领涨，恒丰纸业涨幅居前，嘉亨家化涨近13%，春风动力涨超3%。",
+  "keyPoints": [
+    "三大指数午间休盘集体下跌",
+    "创业板指跌超1%，领跌板块包括航天军工",
+    "摩托车、日用化工板块领涨"
+  ],
+  "category": "tech",
+  "tags": [
+    "A股",
+    "沪指",
+    "创业板指",
+    "板块轮动",
+    "午间休盘"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4101608940094472?f=rss",
+  "publishedAt": "2026-12-07T03:32:22.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d77f9d0b4017dc4d",
+  "status": "published"
+}

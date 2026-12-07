@@ -1,0 +1,35 @@
+{
+  "id": "d5586bff1aad9fb6",
+  "slug": "sierra-completes-3-months-of-work-in-2-days-with-codex",
+  "titleZh": "Sierra 利用 Codex 构建内部 AI 平台",
+  "titleOriginal": "Sierra completes 3 months of work in 2 days with Codex",
+  "summary": "Sierra 使用 Codex 构建和扩展内部 AI 平台，帮助员工查找信息、准备会议、编写代码等。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Sierra 使用 Codex 构建内部 AI 平台",
+    "平台帮助员工查找信息和准备会议",
+    "支持代码编写和项目扩展"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "Codex",
+    "内部平台",
+    "Sierra",
+    "效率提升"
+  ],
+  "entities": [
+    "Sierra",
+    "Codex"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "publishedAt": "2026-12-04T00:00:00.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "63b527b1329bdb30",
+  "status": "published"
+}

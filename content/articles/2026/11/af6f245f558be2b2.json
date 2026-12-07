@@ -1,0 +1,32 @@
+{
+  "id": "af6f245f558be2b2",
+  "slug": "how-agents-are-reshaping-software-engineering",
+  "titleZh": "谷歌 Antigravity 负责人分享代理重塑软件工程",
+  "titleOriginal": "How agents are reshaping software engineering",
+  "summary": "谷歌 Antigravity 负责人 Varun Mohan 分享了自主代理和 Gemini 4 如何重塑日常软件工程。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "自主代理重塑日常软件工程",
+    "Gemini 4 在软件工程中的应用",
+    "Google AI Blog 发布相关内容"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "软件工程",
+    "代理",
+    "Gemini",
+    "Google"
+  ],
+  "entities": [],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "publishedAt": "2026-11-30T17:00:00.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3f642cf0ce078ac2",
+  "status": "published"
+}

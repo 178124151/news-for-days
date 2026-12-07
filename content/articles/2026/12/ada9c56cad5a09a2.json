@@ -1,0 +1,36 @@
+{
+  "id": "ada9c56cad5a09a2",
+  "slug": "vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a",
+  "titleZh": "AI应用构建初创公司Anything关停",
+  "titleOriginal": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+  "summary": "该公司已建议其应用构建客户迁移至竞争对手Replit，业务于一年后关停。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "AI应用构建公司Anything关停",
+    "建议客户迁移至Replit",
+    "业务运行一年后关停"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI应用",
+    "创业公司",
+    "Replit",
+    "业务关停",
+    "迁移"
+  ],
+  "entities": [
+    "Vibe",
+    "Anything",
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+  "publishedAt": "2026-12-06T21:42:49.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b37e370787b7d8c6",
+  "status": "published"
+}

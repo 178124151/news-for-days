@@ -1,0 +1,36 @@
+{
+  "id": "7e16100a84baaa31",
+  "slug": "federal-reserve-board-announces-approval-of-application-by-f",
+  "titleZh": "联邦储备批准First Bancorp申请",
+  "titleOriginal": "Federal Reserve Board announces approval of application by First Bancorp",
+  "summary": "联邦储备批准了First Bancorp的申请，具体内容未在材料中详述。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "联邦储备批准申请",
+    "涉及First Bancorp",
+    "具体细节材料未提供"
+  ],
+  "category": "policy",
+  "tags": [
+    "联邦储备",
+    "First Bancorp",
+    "批准",
+    "金融",
+    "监管"
+  ],
+  "entities": [
+    "Federal Reserve",
+    "Federal Reserve Board",
+    "First Bancorp"
+  ],
+  "sourceId": "federalreserve",
+  "sourceName": "美联储",
+  "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+  "publishedAt": "2026-12-04T21:30:00.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d1efbecd0351ec05",
+  "status": "published"
+}

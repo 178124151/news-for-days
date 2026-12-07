@@ -1,0 +1,35 @@
+{
+  "id": "74dccfcb3dcd7f9e",
+  "slug": "bitcoin-rebounds-past-46-000-as-ai-labs-calm-encryption-pani",
+  "titleZh": "比特币反弹突破4.6万美元",
+  "titleOriginal": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+  "summary": "分析师称，加密货币在上周创下历史最低位后，因处于超卖状态而准备短期止盈反弹。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "分析师称比特币进入超卖区域",
+    "预计将出现短期止盈反弹",
+    "交易仍呈波动格局"
+  ],
+  "category": "finance",
+  "tags": [
+    "比特币",
+    "加密货币",
+    "市场分析",
+    "止盈",
+    "交易波动"
+  ],
+  "entities": [
+    "Bitcoin",
+    "AI"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+  "publishedAt": "2026-12-07T03:22:58.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b7393c8adf7b1c18",
+  "status": "published"
+}

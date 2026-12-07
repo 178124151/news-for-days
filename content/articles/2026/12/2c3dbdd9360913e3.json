@@ -1,0 +1,35 @@
+{
+  "id": "2c3dbdd9360913e3",
+  "slug": "chinas-3-trillion-succession-planning-test-for-beijings-comm",
+  "titleZh": "中国 3 万亿财富传承测试：北京‘共同富裕’",
+  "titleOriginal": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+  "summary": "现代中国首代企业家面临业务转型考验，涉及约 3 万亿元资产的 succession planning（继承规划）测试，与北京‘共同富裕’目标相关。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "涉及 3 万亿元资产的继承规划测试",
+    "首代企业家面临业务转型",
+    "与北京‘共同富裕’政策相关"
+  ],
+  "category": "finance",
+  "tags": [
+    "财富传承",
+    "共同富裕",
+    "企业转型",
+    "北京政策",
+    "金融市场"
+  ],
+  "entities": [
+    "China",
+    "Beijing"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+  "publishedAt": "2026-12-07T00:52:54.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c06024aa126a0226",
+  "status": "published"
+}

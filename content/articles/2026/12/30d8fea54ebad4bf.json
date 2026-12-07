@@ -1,0 +1,35 @@
+{
+  "id": "30d8fea54ebad4bf",
+  "slug": "jensen-huang-x2019-s-senate-performance-was-revealing-x2014-",
+  "titleZh": "黄仁勋参议院表现揭示",
+  "titleOriginal": "Jensen Huang&#x2019;s Senate performance was revealing &#x2014; but not because of his answers",
+  "summary": "黄仁勾在参议院听证会上显得平淡无奇，未展现出以往的AI领袖气场。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "黄仁勋参议院表现平淡",
+    "形象转变显得普通谦卑",
+    "未展现以往AI领袖气场"
+  ],
+  "category": "finance",
+  "tags": [
+    "黄仁勋",
+    "参议院",
+    "AI",
+    "政治",
+    "表现"
+  ],
+  "entities": [
+    "Jensen Huang",
+    "Senate"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-06T22:46:00.000Z",
+  "fetchedAt": "2026-12-07T03:45:28.139Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0a9c7da3f6cb5c6f",
+  "status": "published"
+}

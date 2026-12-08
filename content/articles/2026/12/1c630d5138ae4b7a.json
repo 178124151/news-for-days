@@ -1,0 +1,35 @@
+{
+  "id": "1c630d5138ae4b7a",
+  "slug": "nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-gal",
+  "titleZh": "NASA罗马望远镜释放首批星空图像",
+  "titleOriginal": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+  "summary": "NASA发布罗马望远镜首批七张图像，展示其深空成像与广角观测相结合的独特能力。望远镜近三月前发射，将进入日地二号拉格朗日点运行，将于明年一月开始常规科学观测。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "罗马望远镜发布首批观测图像",
+    "展示深成像与广角观测能力",
+    "将于明年一月开始常规科学运行"
+  ],
+  "category": "tech",
+  "tags": [
+    "罗马望远镜",
+    "NASA",
+    "天文观测",
+    "太空科学",
+    "图像发布"
+  ],
+  "entities": [
+    "NASA",
+    "Roman"
+  ],
+  "sourceId": "arstechnica",
+  "sourceName": "Ars Technica",
+  "sourceUrl": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+  "publishedAt": "2026-12-08T02:25:21.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 85,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7341888de8f27a40",
+  "status": "published"
+}

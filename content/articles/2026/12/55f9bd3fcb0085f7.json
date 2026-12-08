@@ -1,0 +1,32 @@
+{
+  "id": "55f9bd3fcb0085f7",
+  "slug": "a-36",
+  "titleZh": "云能魔方完成近亿元A轮融资，聚焦移动储能",
+  "titleOriginal": "聚焦移动储能与光储微网，「云能魔方」完成近亿元A轮融资｜36氪首发",
+  "summary": "苏州云能魔方能源科技有限公司完成近亿元A轮融资，由无锡锡创苏环基金和许昌赋豫创投基金联合投资。募集资金将用于移动储能与光储微网核心技术研发、产品认证及两大生产基地产线建设。公司从工商业储能转向移动储能，针对油田、矿山等场景提供电代油方案，以降低能源成本。",
+  "keyPoints": [
+    "完成近亿元A轮融资，聚焦移动储能与光储微网核心技术",
+    "从工商业储能转向移动储能，针对油田矿山等场景提供电代油方案",
+    "移动储能可将能源成本降低约三分之一，具备较高经济价值"
+  ],
+  "category": "tech",
+  "tags": [
+    "储能",
+    "移动储能",
+    "光储微网",
+    "融资",
+    "能源成本"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/p/4101948142093318?f=rss",
+  "publishedAt": "2026-12-08T02:00:00.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 70,
+  "readMinutes": 6,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0ec975631f0c8c41",
+  "status": "published"
+}

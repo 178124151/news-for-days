@@ -1,0 +1,35 @@
+{
+  "id": "49d02f52b0832db5",
+  "slug": "8-k-rbb-bancorp-0001499422-filer",
+  "titleZh": "RBB Bancorp 监管披露",
+  "titleOriginal": "8-K - RBB Bancorp (0001499422) (Filer)",
+  "summary": "RBB Bancorp 于2026年12月7日提交8-K文件，包含监管FD披露及财务报表和展项。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "于2026年12月7日提交8-K文件",
+    "包含监管FD披露内容",
+    "涉及财务报表和展项"
+  ],
+  "category": "policy",
+  "tags": [
+    "RBB Bancorp",
+    "8-K",
+    "监管披露",
+    "财务报表",
+    "SEC"
+  ],
+  "entities": [
+    "RBB Bancorp",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1499422/000162828026077748/0001628280-26-077748-index.htm",
+  "publishedAt": "2026-12-07T22:16:21.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2a170bcd8cca9039",
+  "status": "published"
+}

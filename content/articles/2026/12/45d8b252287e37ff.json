@@ -1,0 +1,39 @@
+{
+  "id": "45d8b252287e37ff",
+  "slug": "amazon-confirms-it-is-testing-stair-climbing-four-wheeled-de",
+  "titleZh": "Amazon测试瑞弗四轮爬楼配送机器人",
+  "titleOriginal": "Amazon confirms it is testing stair-climbing, four-wheeled delivery robots from Rivr, a Zurich-based autonomous robotics startup it acquired in March (Todd Bishop/GeekWire)",
+  "summary": "Amazon确认正测试由瑞弗提供的爬楼四轮配送机器人。该公司在3月收购该 Zurich 总部的自主机器人创业公司后，新型配送助手具备四轮和四条腿功能，目前仍需人员陪伴。",
+  "keyPoints": [
+    "Amazon测试爬楼四轮配送机器人",
+    "机器人由瑞弗提供，为其在3月收购的自主机器人创业公司产品",
+    "目前测试阶段仍需人员陪伴"
+  ],
+  "category": "tech",
+  "tags": [
+    "Amazon",
+    "配送机器人",
+    "瑞弗",
+    "自动驾驶",
+    "物流"
+  ],
+  "entities": [
+    "Amazon",
+    "Rivr",
+    "Zurich",
+    "March",
+    "Todd Bishop",
+    "GeekWire"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261208/p7#a261208p7",
+  "publishedAt": "2026-12-08T07:05:43.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 62,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "facb7e6a97a083a7",
+  "status": "published"
+}

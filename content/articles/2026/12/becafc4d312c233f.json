@@ -1,0 +1,36 @@
+{
+  "id": "becafc4d312c233f",
+  "slug": "trump-defends-planned-use-of-tiktok-settlement-funds-to-buil",
+  "titleZh": "特朗普捍卫计划用TikTok基金建华盛顿凯旋门",
+  "titleOriginal": "Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington",
+  "summary": "特朗普计划将TikTok和解基金用于建设华盛顿凯旋门，该款项已划入国家公园管理局账户。众议员要求就数亿美元的未披露捐款提出质疑。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "特朗普计划用TikTok和解基金建凯旋门",
+    "款项已划入国家公园管理局账户",
+    "众议员质疑数亿美元未披露捐款"
+  ],
+  "category": "finance",
+  "tags": [
+    "特朗普",
+    "TikTok",
+    "政治",
+    "基金",
+    "建筑"
+  ],
+  "entities": [
+    "Trump",
+    "TikTok",
+    "Washington"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+  "publishedAt": "2026-12-08T01:12:37.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0b642d0ae8f08833",
+  "status": "published"
+}

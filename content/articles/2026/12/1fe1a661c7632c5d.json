@@ -1,0 +1,35 @@
+{
+  "id": "1fe1a661c7632c5d",
+  "slug": "bitcoin-x2019-s-doomsday-clock-is-ticking-again-is-the-ai-en",
+  "titleZh": "比特币倒计时再启，AI加密恐慌或只是短暂波动？",
+  "titleOriginal": "Bitcoin&#x2019;s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+  "summary": "市场对比特币的预测频繁，受监管打击和主要玩家倒闭影响，但每次都出现反弹。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "比特币频繁出现倒计时预测",
+    "受监管打击和玩家倒闭影响",
+    "历史上每次都出现反弹"
+  ],
+  "category": "finance",
+  "tags": [
+    "比特币",
+    "加密货币",
+    "市场预测",
+    "监管",
+    "反弹"
+  ],
+  "entities": [
+    "Bitcoin",
+    "AI"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-07T21:51:00.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ed6eac9a0008e0f2",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "0e45762faf7aa0a2",
+  "slug": "adaptive-continuum-armed-bandits-under-ho-lder-gap-drift",
+  "titleZh": "HölderGap下的连续多臂博弈算法MDBE",
+  "titleOriginal": "Adaptive Continuum-Armed Bandits under Hölder Gap Drift",
+  "summary": "研究提出在非平稳环境下的多臂博弈算法MDBE，针对Hölder gap环境给出动态 regret 的理论保证。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "提出MDBE算法解决非平稳环境",
+    "结合Lipschitz平滑性和Hölder gap模型",
+    "给出动态 regret 的理论上界"
+  ],
+  "category": "ai",
+  "tags": [
+    "多臂博弈",
+    "非平稳环境",
+    "理论算法",
+    "Hölder gap",
+    "动态 regret"
+  ],
+  "entities": [
+    "Adaptive Continuum Armed",
+    "Gap Drift"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.11488v1",
+  "publishedAt": "2026-12-07T17:00:01.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 80,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3f83044e4e4e6e97",
+  "status": "published"
+}

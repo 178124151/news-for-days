@@ -1,0 +1,35 @@
+{
+  "id": "c80b24cda19c41c8",
+  "slug": "8-k-ageagle-aerial-systems-inc-0000008504-filer",
+  "titleZh": "AgEagle航空系统8-K文件披露",
+  "titleOriginal": "8-K - AgEagle Aerial Systems Inc. (0000008504) (Filer)",
+  "summary": "SEC 8-K文件显示，AgEagle Aerial Systems任命某些高管并安排补偿安排，涉及董事或高管变动。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "8-K文件披露高管变动",
+    "涉及任命和补偿安排",
+    "符合SEC披露要求"
+  ],
+  "category": "policy",
+  "tags": [
+    "AgEagle",
+    "8-K文件",
+    "高管变动",
+    "SEC披露",
+    "公司治理"
+  ],
+  "entities": [
+    "AgEagle Aerial Systems",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/8504/000149315226055711/0001493152-26-055711-index.htm",
+  "publishedAt": "2026-12-07T22:30:38.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "30db4346255de628",
+  "status": "published"
+}

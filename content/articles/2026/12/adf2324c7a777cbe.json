@@ -1,0 +1,35 @@
+{
+  "id": "adf2324c7a777cbe",
+  "slug": "how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-laun",
+  "titleZh": "12月股市走势艰难，纳斯达克和NYSE Arca开启夜间交易",
+  "titleOriginal": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+  "summary": "12月股市走势艰难，美国股票周一再度下跌。纳斯达克和NYSE Arca近期推出夜间交易时段。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "12月股市走势艰难",
+    "美国股票周一再度下跌",
+    "纳斯达克和NYSE Arca开启夜间交易"
+  ],
+  "category": "finance",
+  "tags": [
+    "股市",
+    "纳斯达克",
+    "NYSE Arca",
+    "夜间交易",
+    "下跌"
+  ],
+  "entities": [
+    "Nasdaq",
+    "NYSE Arca"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-08T00:27:00.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 45,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "253ea515a52a2701",
+  "status": "published"
+}

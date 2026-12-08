@@ -1,0 +1,36 @@
+{
+  "id": "3040c08627a7be9b",
+  "slug": "indian-carrier-spicejets-auditor-quits-flights-grounded-as-i",
+  "titleZh": "SpiceJet审计师辞职，航班受伊朗战争影响停飞",
+  "titleOriginal": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+  "summary": "SpiceJet航空公司计划募集550亿卢比（约5.93亿美元）以恢复运营，并积极与潜在投资者接触。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "SpiceJet审计师辞职导致运营受阻",
+    "公司计划募资5.93亿美元恢复运营",
+    "伊朗战争局势对航空业造成影响"
+  ],
+  "category": "finance",
+  "tags": [
+    "SpiceJet",
+    "航空业",
+    "募资",
+    "伊朗局势",
+    "财务恢复"
+  ],
+  "entities": [
+    "Indian",
+    "SpiceJet",
+    "Iran"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+  "publishedAt": "2026-12-08T04:48:03.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "17a9474d7623654a",
+  "status": "published"
+}

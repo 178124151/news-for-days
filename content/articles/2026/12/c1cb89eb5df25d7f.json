@@ -1,0 +1,36 @@
+{
+  "id": "c1cb89eb5df25d7f",
+  "slug": "treasury-yields-little-changed-ahead-of-feds-december-meetin",
+  "titleZh": "美国国债收益率稳步等待联储12月会议",
+  "titleOriginal": "Treasury yields little changed ahead of Fed’s December meeting",
+  "summary": "美国国债收益率周二基本持平，投资者等待联储12月会议。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "美国国债收益率周二基本持平",
+    "投资者等待联储12月会议",
+    "市场关注联储政策动向"
+  ],
+  "category": "finance",
+  "tags": [
+    "国债",
+    "收益率",
+    "联储",
+    "金融市场",
+    "经济数据"
+  ],
+  "entities": [
+    "Treasury",
+    "Fed",
+    "December"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+  "publishedAt": "2026-12-08T07:17:47.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "cf96bc9ffff42ec1",
+  "status": "published"
+}

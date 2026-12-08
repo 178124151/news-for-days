@@ -1,0 +1,36 @@
+{
+  "id": "21baa3a3dd6fd4ff",
+  "slug": "post-quantum-ssh-on-the-hub",
+  "titleZh": "Hub上后量子SSH",
+  "titleOriginal": "Post-quantum SSH on the Hub",
+  "summary": "Hugging Face平台发布后量子SSH相关内容，涉及后量子密码领域的开源项目。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Hugging Face平台发布后量子SSH",
+    "涉及后量子密码领域",
+    "开源项目发布"
+  ],
+  "category": "ai",
+  "tags": [
+    "后量子",
+    "SSH",
+    "Hugging Face",
+    "密码学",
+    "开源"
+  ],
+  "entities": [
+    "Post",
+    "SSH",
+    "Hub"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/ssh-post-quantum",
+  "publishedAt": "2026-12-08T00:00:00.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 20,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e810cc0f24f9534e",
+  "status": "published"
+}

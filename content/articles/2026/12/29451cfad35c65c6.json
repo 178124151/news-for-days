@@ -1,0 +1,36 @@
+{
+  "id": "29451cfad35c65c6",
+  "slug": "how-godaddy-brings-openai-daybreak-into-everyday-security-wo",
+  "titleZh": "GoDaddy使用OpenAI Daybreak",
+  "titleOriginal": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+  "summary": "GoDaddy利用OpenAI Daybreak加速代码审查和漏洞 triage，增强红队演练，并将安全测试集成到产品开发流程中。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "GoDaddy使用Daybreak加速代码审查",
+    "应用于漏洞 triage 和红队演练",
+    "集成安全测试至产品开发"
+  ],
+  "category": "ai",
+  "tags": [
+    "GoDaddy",
+    "OpenAI",
+    "网络安全",
+    "代码审查",
+    "产品开发"
+  ],
+  "entities": [
+    "OpenAI",
+    "How GoDaddy",
+    "OpenAI Daybreak"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/business/customer-stories/godaddy",
+  "publishedAt": "2026-12-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7654b5cb0929bda9",
+  "status": "published"
+}

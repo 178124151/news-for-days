@@ -1,0 +1,35 @@
+{
+  "id": "c2d79a5b8d7f9cbd",
+  "slug": "gpt-6-3-sonnet-5-6",
+  "titleZh": "GPT-6.3和Sonnet 5.6双双偷跑",
+  "titleOriginal": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+  "summary": "量子位报道称GPT-6.3和Sonnet 5.6双双提前发布，基模训练竞争持续加剧。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "GPT-6.3和Sonnet 5.6双双提前发布",
+    "基模训练竞争持续加剧",
+    "复杂3D大作成本仅87美元"
+  ],
+  "category": "ai",
+  "tags": [
+    "GPT-6.3",
+    "Sonnet 5.6",
+    "基模",
+    "AI竞争",
+    "量子位"
+  ],
+  "entities": [
+    "GPT",
+    "Sonnet"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/515954.html",
+  "publishedAt": "2026-12-08T05:59:40.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0fcf083edf7b2a1a",
+  "status": "published"
+}

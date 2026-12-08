@@ -1,0 +1,32 @@
+{
+  "id": "4fb6729c889eaf64",
+  "slug": "4fb6729c889eaf64",
+  "titleZh": "算力调度数据中心算电热冷",
+  "titleOriginal": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+  "summary": "量子位报道光合智能物理AI引擎重构算力基础设施，聚焦算力调度的确定性问题。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "光合智能物理AI引擎重构算力基础设施",
+    "聚焦算力调度的确定性问题",
+    "算力狂奔背后的调度挑战"
+  ],
+  "category": "ai",
+  "tags": [
+    "算力调度",
+    "数据中心",
+    "算电热冷",
+    "物理AI",
+    "量子位"
+  ],
+  "entities": [],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/515936.html",
+  "publishedAt": "2026-12-08T02:58:28.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5029b9df4526545f",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "1f09fd23388c9d4a",
+  "slug": "8-k-lowes-companies-inc-0000060667-filer",
+  "titleZh": "洛氏公司 8-K 文件",
+  "titleOriginal": "8-K - LOWES COMPANIES INC (0000060667) (Filer)",
+  "summary": "洛氏公司于2026年12月7日提交8-K文件，涉及Item 5.02事项，包括董事或主要管理人员的离职、当选及任命，以及某些高管的补偿安排。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "洛氏公司提交8-K文件",
+    "涉及董事及高管变动",
+    "涉及高管补偿安排"
+  ],
+  "category": "policy",
+  "tags": [
+    "洛氏",
+    "公司治理",
+    "8-K文件",
+    "高管变动",
+    "补偿安排"
+  ],
+  "entities": [
+    "LOWES COMPANIES INC",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000134/0000060667-26-000134-index.htm",
+  "publishedAt": "2026-12-07T22:30:15.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "8bebf7dee66738a1",
+  "status": "published"
+}

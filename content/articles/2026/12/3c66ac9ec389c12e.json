@@ -1,0 +1,36 @@
+{
+  "id": "3c66ac9ec389c12e",
+  "slug": "omai-ai-vlx-decide",
+  "titleZh": "OmAI发布面向物理AI的VLX-Decide决策模型",
+  "titleOriginal": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+  "summary": "OmAI联汇正式发布全新端侧原生多模态模型VLX-Decide，构建面向物理AI的完整端侧通用大脑底座。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "发布VLX-Decide决策模型，面向物理AI",
+    "为端侧提供原生多模态模型，构建通用大脑底座",
+    "旨在构建完整端侧通用大脑底座"
+  ],
+  "category": "ai",
+  "tags": [
+    "OmAI",
+    "VLX-Decide",
+    "物理AI",
+    "端侧模型",
+    "多模态"
+  ],
+  "entities": [
+    "OmAI",
+    "AI",
+    "VLX Decide"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/515914.html",
+  "publishedAt": "2026-12-08T02:50:12.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 68,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1dc3b8f5fbc67b91",
+  "status": "published"
+}

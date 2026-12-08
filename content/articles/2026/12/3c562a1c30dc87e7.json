@@ -1,0 +1,36 @@
+{
+  "id": "3c562a1c30dc87e7",
+  "slug": "happywan-sota-libtv",
+  "titleZh": "阿里视频合体首作展示实测效果",
+  "titleOriginal": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+  "summary": "量子位报道HappyWan联合LibTV首发，实测准SOTA性能，45秒直出并支持70个全模态参考。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "HappyWan联合LibTV首发发布",
+    "实测准SOTA性能表现",
+    "45秒直出支持70个全模态参考"
+  ],
+  "category": "ai",
+  "tags": [
+    "HappyWan",
+    "LibTV",
+    "视频生成",
+    "SOTA",
+    "量子位"
+  ],
+  "entities": [
+    "HappyWan",
+    "SOTA",
+    "LibTV"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/515917.html",
+  "publishedAt": "2026-12-08T02:51:50.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 45,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "077c49d02ea4cc7a",
+  "status": "published"
+}

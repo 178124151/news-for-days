@@ -1,0 +1,35 @@
+{
+  "id": "1f91472c200f9a01",
+  "slug": "u-s-navy-reports-14-suicides-among-service-members-deployed-",
+  "titleZh": "美军报告：驱逐舰部署以来伊朗战争爆发自杀案例超战斗死亡",
+  "titleOriginal": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+  "summary": "美国海军报告显示，自伊朗战争爆发以来，驻扎在航空母舰上的现役军人自杀人数超过被敌方击杀人数。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "自伊朗战争爆发以来自杀人数超战斗死亡",
+    "驻扎在航空母舰上的现役军人",
+    "美国海军报告数据"
+  ],
+  "category": "finance",
+  "tags": [
+    "美军",
+    "自杀",
+    "航空母舰",
+    "伊朗战争",
+    "心理健康"
+  ],
+  "entities": [
+    "Navy",
+    "Iran"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+  "publishedAt": "2026-12-08T06:31:53.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "27d235d2831216e5",
+  "status": "published"
+}

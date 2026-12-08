@@ -1,0 +1,34 @@
+{
+  "id": "6f52ac64f0c728ac",
+  "slug": "cohere-updates-its-open-source-transcription-model-launches-",
+  "titleZh": "Cohere更新开源转录模型，发布nano版本",
+  "titleOriginal": "Cohere updates its open source transcription model, launches a nano version",
+  "summary": "Cohere更新开源转录模型，新增清洁语音模式，适用于语音转写。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Cohere更新开源转录模型",
+    "新增清洁语音模式",
+    "适用于语音转写"
+  ],
+  "category": "tech",
+  "tags": [
+    "Cohere",
+    "开源",
+    "转录模型",
+    "AI",
+    "nano版本"
+  ],
+  "entities": [
+    "Cohere"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+  "publishedAt": "2026-12-07T14:00:00.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 35,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "8c9a9c28761cce71",
+  "status": "published"
+}

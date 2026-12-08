@@ -1,0 +1,34 @@
+{
+  "id": "b0b0d8a03e09294c",
+  "slug": "momentic-builds-software-tests-that-adapt-as-products-change",
+  "titleZh": "Momentic构建自适应软件测试",
+  "titleOriginal": "Momentic builds software tests that adapt as products change",
+  "summary": "Momentic利用GPT-6.2 Sol和GPT-6 Luna等模型，测试工作流、Bug-bash应用、诊断故障等，以此释放工程师专注于构建产品。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Momentic使用GPT-6模型进行测试",
+    "覆盖工作流测试与故障诊断",
+    "释放工程师专注于构建"
+  ],
+  "category": "ai",
+  "tags": [
+    "Momentic",
+    "GPT-6",
+    "软件测试",
+    "自动化",
+    "工程效率"
+  ],
+  "entities": [
+    "Momentic"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/business/customer-stories/momentic",
+  "publishedAt": "2026-12-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e6cea0c4e72eea83",
+  "status": "published"
+}

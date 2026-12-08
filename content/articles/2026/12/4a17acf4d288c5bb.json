@@ -1,0 +1,35 @@
+{
+  "id": "4a17acf4d288c5bb",
+  "slug": "how-apple-x2019-s-stock-earned-the-title-of-x2018-super-x201",
+  "titleZh": "Apple获分析师称作组合\"超级\"重仓股",
+  "titleOriginal": "How Apple&#x2019;s stock earned the title of &#x2018;super&#x2019; staple within your portfolio, according to an analyst",
+  "summary": "分析师认为苹果因稳定的升级周期和股票回购，在大部分大型科技公司投资AI的同时脱颖而出。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "苹果因稳定升级周期受青睐",
+    "股票回购是分析师看好的原因",
+    "其他大型科技公司主要投资AI"
+  ],
+  "category": "finance",
+  "tags": [
+    "苹果",
+    "股票",
+    "分析师观点",
+    "科技投资",
+    "市场表现"
+  ],
+  "entities": [
+    "Apple",
+    "How Apple"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-08T00:38:00.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "450f0b3ac4176a49",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "6459b2c09a4f7a6f",
+  "slug": "instinct-and-doordash-team-up-for-agent-led-deliveries",
+  "titleZh": "Instinct与DoorDash合作推出AI代理送餐",
+  "titleOriginal": "Instinct and DoorDash team up for agent-led deliveries",
+  "summary": "Instinct与DoorDash合作，旨在通过AI代理实现外卖自动化点单，如点外卖买卷饼。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Instinct与DoorDash合作开发AI代理",
+    "目标实现食品配送自动化点单",
+    "或将带来外卖配送新自动化水平"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI",
+    "外卖",
+    "DoorDash",
+    "自动化",
+    "合作"
+  ],
+  "entities": [
+    "Instinct",
+    "DoorDash"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+  "publishedAt": "2026-12-07T23:21:34.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d9512410c2b91b4c",
+  "status": "published"
+}

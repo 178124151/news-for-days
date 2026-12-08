@@ -1,0 +1,37 @@
+{
+  "id": "cc0676b033594f75",
+  "slug": "join-google-and-kaggles-new-ai-evaluation-intensive",
+  "titleZh": "谷歌与Kaggle联合推出AI评估集训营",
+  "titleOriginal": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "summary": "谷歌在Kaggle平台推出为期5天的AI评估集训营，现已开放报名。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "谷歌与Kaggle合作推出课程",
+    "课程时长为5天",
+    "现已接受报名参加"
+  ],
+  "category": "ai",
+  "tags": [
+    "谷歌",
+    "Kaggle",
+    "AI培训",
+    "课程",
+    "报名"
+  ],
+  "entities": [
+    "Google",
+    "Join Google",
+    "Kaggle",
+    "AI Evaluation Intensive"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "publishedAt": "2026-12-07T18:00:00.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "75707e8c9beae994",
+  "status": "published"
+}

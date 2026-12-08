@@ -1,0 +1,37 @@
+{
+  "id": "317b3a8f44d3ee9b",
+  "slug": "a-comparison-of-jensen-huangs-and-tim-teters-congressional-t",
+  "titleZh": "黄仁勋与提姆·特斯特国会证词细节对比",
+  "titleOriginal": "A comparison of Jensen Huang's and Tim Teter's congressional testimonies, which had contradictory details about Megaspeed, export compliance roles, and more (Bloomberg)",
+  "summary": "Bloomberg报道，黄仁勋与提姆·特斯特先后在国会闭门作证，关于美光的细节存在矛盾。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "黄仁勋与提姆·特斯特作证存在细节矛盾",
+    "涉及美光及出口合规角色",
+    "各自在国会闭门作证"
+  ],
+  "category": "tech",
+  "tags": [
+    "黄仁勋",
+    "国会证词",
+    "美光",
+    "出口合规",
+    "科技政策"
+  ],
+  "entities": [
+    "Jensen Huang",
+    "Tim Teter",
+    "Megaspeed",
+    "Bloomberg"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261208/p9#a261208p9",
+  "publishedAt": "2026-12-08T07:30:01.000Z",
+  "fetchedAt": "2026-12-08T07:50:48.064Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "093d867e9da45d42",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "d0d7bfd6f4008606",
+  "slug": "kodak-revives-microfilm-for-long-term-records-preservation",
+  "titleZh": "Kodak复活微影片用于长期记录保存",
+  "titleOriginal": "Kodak Revives Microfilm for Long-Term Records Preservation",
+  "summary": "Kodak发布新闻稿，复活微影片用于长期记录保存。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Kodak复活微影片产品",
+    "用于长期记录保存",
+    "具体技术细节见官方说明"
+  ],
+  "category": "tech",
+  "tags": [
+    "Kodak",
+    "微影片",
+    "长期保存",
+    "记录保存",
+    "技术复兴"
+  ],
+  "entities": [
+    "Kodak Revives Microfilm",
+    "Long Term Records"
+  ],
+  "sourceId": "hackernews",
+  "sourceName": "Hacker News",
+  "sourceUrl": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+  "publishedAt": "2026-12-09T05:08:06.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "277fa30a155fcdc0",
+  "status": "published"
+}

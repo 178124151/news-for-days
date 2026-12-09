@@ -1,0 +1,34 @@
+{
+  "id": "daf79be0c3e83b41",
+  "slug": "8-k-jones-financial-companies-lllp-0000815917-filer",
+  "titleZh": "Jones Financial Companies 8-K filing",
+  "titleOriginal": "8-K - JONES FINANCIAL COMPANIES LLLP (0000815917) (Filer)",
+  "summary": "Jones Financial Companies LLLP于2026年12月8日提交8-K文件，涉及其他事项及财务报表和展品项目。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "于2026年12月8日提交8-K",
+    "涉及其他事项",
+    "包含财务报表和展品"
+  ],
+  "category": "policy",
+  "tags": [
+    "8-K filing",
+    "Jones Financial",
+    "SEC",
+    "财务报告"
+  ],
+  "entities": [
+    "JONES FINANCIAL COMPANIES",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/815917/000119312526491138/0001193125-26-491138-index.htm",
+  "publishedAt": "2026-12-08T22:30:15.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "85a3203089894410",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "d817fe3e9cdcf9dc",
+  "slug": "lululemon-is-staring-down-yet-another-reset-x2018-our-belove",
+  "titleZh": "Lululemon再面重置：‘我们的标志性产品变得陈旧’",
+  "titleOriginal": "Lululemon is staring down yet another reset: &#x2018;Our beloved icons became stale&#x2019;",
+  "summary": "该瑜伽服品牌削减全年预测，称网络五日购物期销售趋势软弱。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "削减全年业绩预测",
+    "网络五日购物期销售趋势软弱",
+    "标志性产品被认为陈旧"
+  ],
+  "category": "finance",
+  "tags": [
+    "零售",
+    "时尚品牌",
+    "业绩预测",
+    "消费趋势",
+    "库存管理"
+  ],
+  "entities": [
+    "Lululemon"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-09T01:03:00.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b47eef47673d129a",
+  "status": "published"
+}

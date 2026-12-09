@@ -1,0 +1,32 @@
+{
+  "id": "9f733c9b488f4e60",
+  "slug": "how-to-stop-money-anxiety-from-ruining-your-holidays",
+  "titleZh": "如何阻止金钱焦虑毁掉假期",
+  "titleOriginal": "How to stop money anxiety from ruining your holidays",
+  "summary": "即使个人财务状况有序，股市波动也可能影响假期心情。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "个人财务有序不等于免受市场影响",
+    "股市波动可能影响假期心情",
+    "建议关注情绪而非仅关注数据"
+  ],
+  "category": "finance",
+  "tags": [
+    "个人理财",
+    "假期消费",
+    "心理健康",
+    "市场波动",
+    "生活方式"
+  ],
+  "entities": [],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-09T04:08:00.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "cc0b2f2f0279329d",
+  "status": "published"
+}

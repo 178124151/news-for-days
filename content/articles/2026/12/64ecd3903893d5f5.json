@@ -1,0 +1,35 @@
+{
+  "id": "64ecd3903893d5f5",
+  "slug": "a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais",
+  "titleZh": "Mokhtar Bacha获3500万美元融资",
+  "titleOriginal": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+  "summary": "Mokhtar Bacha创立的 Formal 获得a16z、Thrive等机构3500万美元融资，旨在解决AI基本网络安全问题。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "获a16z、Thrive等机构3500万美元融资",
+    "旨在解决AI网络安全问题",
+    "创始人Mokhtar Bacha获投资方认可"
+  ],
+  "category": "tech",
+  "tags": [
+    "Formal",
+    "AI安全",
+    "网络安全",
+    "融资",
+    "a16z"
+  ],
+  "entities": [
+    "Thrive",
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+  "publishedAt": "2026-12-08T16:41:00.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "deb9be9b59ca53a6",
+  "status": "published"
+}

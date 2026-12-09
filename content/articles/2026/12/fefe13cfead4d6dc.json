@@ -1,0 +1,34 @@
+{
+  "id": "fefe13cfead4d6dc",
+  "slug": "8-k-celularity-inc-0001752828-filer",
+  "titleZh": "Celularity Inc 8-K filing",
+  "titleOriginal": "8-K - Celularity Inc (0001752828) (Filer)",
+  "summary": "Celularity Inc于2026年12月8日提交8-K文件，涉及董事或高管离任、当选及补偿安排等事项。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "于2026年12月8日提交8-K",
+    "涉及董事或高管变动",
+    "包含补偿安排信息"
+  ],
+  "category": "policy",
+  "tags": [
+    "8-K filing",
+    "Celularity Inc",
+    "SEC",
+    "高管变动"
+  ],
+  "entities": [
+    "Celularity Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1752828/000149315226055903/0001493152-26-055903-index.htm",
+  "publishedAt": "2026-12-08T22:29:11.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0880ea8ff634c85b",
+  "status": "published"
+}

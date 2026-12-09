@@ -1,0 +1,32 @@
+{
+  "id": "b3aff4871aeda766",
+  "slug": "2-2027",
+  "titleZh": "汉阳科技获近2亿元融资，扫雪机器人2027年商用化",
+  "titleOriginal": "消费级扫雪机器人获近2亿元融资，年营收数亿，商用款产品2027年上市｜硬氪首发",
+  "summary": "硬氪获悉，扫雪机器人公司汉阳科技完成近2亿元新一轮融资，投资方包括孚腾资本等。资金用于核心模组算法迭代、产品研发及产能扩建。公司计划2027年推出商用款产品，年营收达数亿元。",
+  "keyPoints": [
+    "完成近2亿元融资",
+    "聚焦核心模组与算法迭代",
+    "计划2027年推出商用款产品"
+  ],
+  "category": "tech",
+  "tags": [
+    "融资",
+    "扫雪机器人",
+    "汉阳科技",
+    "模块化架构",
+    "商用化"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/p/4102356522059265?f=rss",
+  "publishedAt": "2026-12-09T01:30:00.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 70,
+  "readMinutes": 7,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "986296c6aa6f0ed3",
+  "status": "published"
+}

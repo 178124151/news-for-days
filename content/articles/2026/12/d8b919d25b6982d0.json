@@ -1,0 +1,34 @@
+{
+  "id": "d8b919d25b6982d0",
+  "slug": "nano-banana-3-brings-precise-creative-control-to-your-images",
+  "titleZh": "Nano Banana 3 为图像带来精准创意控制",
+  "titleOriginal": "Nano Banana 3 brings precise creative control to your images",
+  "summary": "Google DeepMind 官方渠道发布 Nano Banana 3，该模型旨在为图像创作提供精准的创意控制功能。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Nano Banana 3 由 Google DeepMind 发布",
+    "专注于图像创作的精准创意控制",
+    "旨在提升图像生成的用户控制能力"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "DeepMind",
+    "图像模型",
+    "创意控制",
+    "Google"
+  ],
+  "entities": [
+    "Nano Banana"
+  ],
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "sourceUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+  "publishedAt": "2026-12-08T14:20:38.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 72,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1d628b83ec98f4e9",
+  "status": "published"
+}

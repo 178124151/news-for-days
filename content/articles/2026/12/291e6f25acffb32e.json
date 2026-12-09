@@ -1,0 +1,41 @@
+{
+  "id": "291e6f25acffb32e",
+  "slug": "flipkart-founder-sachin-bansals-bengaluru-based-fintech-navi",
+  "titleZh": "Flipkart创始人巴厘的Navi完成1亿美元B轮融资",
+  "titleOriginal": "Flipkart founder Sachin Bansal's Bengaluru-based fintech Navi raised a $100M Series B led by Elevation Capital and Prosus; it raised $100M from Prosus in August (Harsh Upadhyay/Entrackr)",
+  "summary": "Navi Limited完成1亿美元B轮融资，由Elevation Capital和Prosus领投。Prosus此前在8月已投资1亿美元。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Navi完成1亿美元B轮融资",
+    "Elevation Capital和Prosus领投",
+    "Prosus曾在8月投资1亿美元"
+  ],
+  "category": "tech",
+  "tags": [
+    "融资",
+    "金融科技",
+    "Elevation Capital",
+    "Prosus",
+    "Sachin Bansal"
+  ],
+  "entities": [
+    "Flipkart",
+    "Sachin Bansal",
+    "Bengaluru",
+    "Navi",
+    "Series B",
+    "Elevation Capital",
+    "Prosus",
+    "August"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261209/p2#a261209p2",
+  "publishedAt": "2026-12-09T05:50:01.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1510960e81dc62f6",
+  "status": "published"
+}

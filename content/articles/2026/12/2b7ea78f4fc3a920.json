@@ -1,0 +1,35 @@
+{
+  "id": "2b7ea78f4fc3a920",
+  "slug": "tesla-x2019-s-stock-could-fall-another-26-now-that-a-spacex-",
+  "titleZh": "特斯拉股价或因合并取消跌26%",
+  "titleOriginal": "Tesla&#x2019;s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+  "summary": "特斯拉自与SpaceX谈判终止后，市值已蒸发超1800亿美元。分析师称合并取消可能导致股价进一步下跌。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "特斯拉市值蒸发超1800亿美元",
+    "SpaceX合并谈判已终止",
+    "分析师预测股价可能进一步下跌"
+  ],
+  "category": "finance",
+  "tags": [
+    "特斯拉",
+    "股价",
+    "并购",
+    "市值",
+    "SpaceX"
+  ],
+  "entities": [
+    "Tesla",
+    "SpaceX"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-08T23:15:00.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5112ff623723c235",
+  "status": "published"
+}

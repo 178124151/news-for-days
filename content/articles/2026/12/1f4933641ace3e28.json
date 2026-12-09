@@ -1,0 +1,35 @@
+{
+  "id": "1f4933641ace3e28",
+  "slug": "anthropic-bans-use-of-claude-to-research-vulnerabilities-in-",
+  "titleZh": "Anthropic禁止Claude研究加密算法漏洞",
+  "titleOriginal": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+  "summary": "Anthropic推出防护措施，阻止Claude用户研究破解广泛使用的加密算法的方法。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Anthropic设置防护措施",
+    "阻止Claude用户研究加密漏洞",
+    "针对广泛使用的加密算法"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI安全",
+    "Anthropic",
+    "加密",
+    "Claude",
+    "算法"
+  ],
+  "entities": [
+    "Anthropic",
+    "Claude"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+  "publishedAt": "2026-12-08T19:45:07.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ae221dbeb50a3d89",
+  "status": "published"
+}

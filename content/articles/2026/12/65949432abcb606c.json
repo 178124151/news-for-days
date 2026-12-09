@@ -1,0 +1,36 @@
+{
+  "id": "65949432abcb606c",
+  "slug": "see-what-worked-in-2026-before-you-plan-2027-with-ask-adviso",
+  "titleZh": "Google Analytics 2026数据分析工具",
+  "titleOriginal": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "summary": "Google Analytics推出Ask Advisor功能，利用Gemini模型提供对话式洞察，帮助用户回顾2026年结果并诊断性能。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Ask Advisor功能上线",
+    "基于Gemini模型提供洞察",
+    "协助回顾2026年数据"
+  ],
+  "category": "ai",
+  "tags": [
+    "Google Analytics",
+    "AI分析",
+    "Gemini",
+    "数据洞察"
+  ],
+  "entities": [
+    "Google",
+    "See",
+    "Ask Advisor",
+    "Google Analytics"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "publishedAt": "2026-12-08T17:00:00.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "bd8920c27e212942",
+  "status": "published"
+}

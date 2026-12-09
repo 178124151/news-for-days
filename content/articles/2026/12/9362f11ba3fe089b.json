@@ -1,0 +1,36 @@
+{
+  "id": "9362f11ba3fe089b",
+  "slug": "jamie-dimon-david-solomon-to-attend-white-house-ai-security-",
+  "titleZh": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+  "titleOriginal": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+  "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+  "keyPoints": [
+    "CEOs from JPMorgan Chase, Goldman Sachs…",
+    "Jamie Dimon, David Solomon to attend Wh…",
+    "详见原文"
+  ],
+  "category": "finance",
+  "tags": [
+    "Jamie Dimon",
+    "David Solomon",
+    "金融",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Jamie Dimon",
+    "David Solomon",
+    "White House AI"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+  "publishedAt": "2026-12-09T06:03:11.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 69,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "4263eb39fb3ec6d0",
+  "status": "published"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "5028e3c1bedaf843",
+  "slug": "houthi-strike-on-riyadh-tower-injures-13-as-u-s-doubles-down",
+  "titleZh": "胡塞袭击利雅得塔ower 造成13人受伤 美国加大伊朗石油制裁",
+  "titleOriginal": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+  "summary": "胡塞武装发射弹道导弹袭击沙特利雅得标志性的王国中心大楼，造成13人受伤。此次袭击发生在美伊关系紧张背景下，美国随后宣布加大对伊朗石油的制裁力度。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "胡塞武装袭击沙特利雅得王国中心大楼",
+    "造成13人受伤，升级地区冲突",
+    "美国加大对伊朗石油制裁以回应袭击"
+  ],
+  "category": "finance",
+  "tags": [
+    "中东冲突",
+    "胡塞武装",
+    "沙特阿拉伯",
+    "石油制裁",
+    "地缘政治"
+  ],
+  "entities": [
+    "Houthi",
+    "Riyadh",
+    "Iran"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+  "publishedAt": "2026-12-09T06:24:15.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "9abb8699a4029db4",
+  "status": "published"
+}

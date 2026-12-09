@@ -1,0 +1,35 @@
+{
+  "id": "4816f202c85eefc0",
+  "slug": "specter3-embeddings-for-scientific-search-and-patent-retriev",
+  "titleZh": "SPECTER3：科学搜索与专利检索嵌入",
+  "titleOriginal": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "summary": "Hugging Face发布SPECTER3模型，专为科学搜索和专利检索任务设计，提升相关性和检索效率。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "SPECTER3模型发布",
+    "专为科学搜索和专利检索设计",
+    "提升检索相关性和效率"
+  ],
+  "category": "ai",
+  "tags": [
+    "SPECTER3",
+    "嵌入模型",
+    "科学搜索",
+    "专利检索",
+    "Hugging Face"
+  ],
+  "entities": [
+    "SPECTER3",
+    "Embeddings"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/allenai/specter3",
+  "publishedAt": "2026-12-08T20:06:21.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 55,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "586addf5dcfffca1",
+  "status": "published"
+}

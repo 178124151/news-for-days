@@ -1,0 +1,32 @@
+{
+  "id": "046863f3689ed072",
+  "slug": "95-20",
+  "titleZh": "全球智算网络跑出杭州黑马",
+  "titleOriginal": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+  "summary": "95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜，将中国智算实战经验带向全球。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "95后团队手握超20万卡智算实战",
+    "带智算网络全链路亮相迪拜",
+    "输出中国智算实战经验"
+  ],
+  "category": "ai",
+  "tags": [
+    "智算网络",
+    "算力",
+    "杭州团队",
+    "全球布局",
+    "迪拜"
+  ],
+  "entities": [],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/516051.html",
+  "publishedAt": "2026-12-08T15:42:49.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "fbb26d16bc6df47d",
+  "status": "published"
+}

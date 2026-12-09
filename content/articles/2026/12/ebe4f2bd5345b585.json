@@ -1,0 +1,34 @@
+{
+  "id": "ebe4f2bd5345b585",
+  "slug": "chinas-inflation-boost-is-losing-steam-as-economists-warn-of",
+  "titleZh": "中国通胀动能减弱 经济学家警告明年可能回归生产者通缩",
+  "titleOriginal": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+  "summary": "中国经济近期显现广泛放缓，制造业活动收缩，出口增长低于预期。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "中国经济近期显现广泛放缓",
+    "制造业活动收缩",
+    "出口增长低于预期"
+  ],
+  "category": "finance",
+  "tags": [
+    "通胀",
+    "经济放缓",
+    "制造业",
+    "出口",
+    "金融市场"
+  ],
+  "entities": [
+    "China"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+  "publishedAt": "2026-12-09T04:59:38.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "82e0d940c77f9c7e",
+  "status": "published"
+}

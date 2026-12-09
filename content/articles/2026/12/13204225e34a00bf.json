@@ -1,0 +1,35 @@
+{
+  "id": "13204225e34a00bf",
+  "slug": "israel-is-one-vote-away-from-a-post-netanyahu-era-heres-what",
+  "titleZh": "以色列或将进入后内塔尼亚胡时代 一票之遥",
+  "titleOriginal": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+  "summary": "CNBC Markets报道，以色列政治局势可能出现转变，反对派领袖加迪·艾森科特可能上台。若政府更迭，可能在国内实行财政收紧，同时在外交政策上可能转向减少军事行动，但其雄心可能面临政治现实的限制。",
+  "keyPoints": [
+    "以色列可能进入后内塔尼亚胡政治时代",
+    "新领袖艾森科特可能推行财政收紧和减少军事行动",
+    "政治现实可能限制其政策实施的可能性"
+  ],
+  "category": "finance",
+  "tags": [
+    "以色列政治",
+    "内塔尼亚胡",
+    "中东局势",
+    "政权更迭",
+    "Gadi Eisenkot"
+  ],
+  "entities": [
+    "Israel",
+    "Netanyahu"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+  "publishedAt": "2026-12-09T06:00:01.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c25db6f93c55045f",
+  "status": "published"
+}

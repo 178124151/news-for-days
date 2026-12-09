@@ -1,0 +1,36 @@
+{
+  "id": "dd8cfd0a4d0efedb",
+  "slug": "create-and-edit-images-in-search-with-nano-banana-3-our-best",
+  "titleZh": "Google AI 发布 Nano Banana 3 图像模型",
+  "titleOriginal": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "summary": "Google AI 博客宣布可在搜索中创建和编辑图像，Nano Banana 3 是其最新图像模型，提供精确的逐步编辑和透明背景功能。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Nano Banana 3 为 Google Search 提供图像创建和编辑…",
+    "支持精确的逐步编辑和透明背景处理",
+    "作为 Google AI 近期发布的最新图像模型"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "图像生成",
+    "Google",
+    "搜索功能",
+    "模型更新"
+  ],
+  "entities": [
+    "Create",
+    "Search",
+    "Nano Banana"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "publishedAt": "2026-12-08T17:00:00.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a037bd7a4a877eee",
+  "status": "published"
+}

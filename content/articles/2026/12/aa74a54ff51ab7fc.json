@@ -1,0 +1,35 @@
+{
+  "id": "aa74a54ff51ab7fc",
+  "slug": "googles-nano-banana-3-adds-layers-to-take-on-pro-image-editi",
+  "titleZh": "Google Nano Banana 3层进阶图像编辑",
+  "titleOriginal": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+  "summary": "Google Nano Banana 3模型增添层级，在区分对象、图层拆分及多轮编辑方面优于前代产品。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "模型增添层级功能",
+    "优于前代产品在物体区分",
+    "支持多轮编辑操作"
+  ],
+  "category": "tech",
+  "tags": [
+    "Google",
+    "Nano Banana 3",
+    "图像编辑",
+    "AI模型",
+    "技术"
+  ],
+  "entities": [
+    "Google",
+    "Nano Banana"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+  "publishedAt": "2026-12-08T17:00:00.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 50,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "803433acd99aedc9",
+  "status": "published"
+}

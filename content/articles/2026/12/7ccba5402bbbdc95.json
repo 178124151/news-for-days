@@ -1,0 +1,35 @@
+{
+  "id": "7ccba5402bbbdc95",
+  "slug": "apples-robot-homeview-may-launch-next-year",
+  "titleZh": "Apple可能明年发布机器人HomeView",
+  "titleOriginal": "Apple’s robot HomeView may launch next year",
+  "summary": "Bloomberg报道，Apple计划在2027年发布HomeView机器人版。该设备将配备可移动机械臂和可旋转底座，并具备AI助手功能，旨赋予其‘友好’特征。",
+  "keyPoints": [
+    "计划2027年发布机器人版",
+    "配备可移动机械臂和可旋转底座",
+    "具备AI助手功能并旨赋予‘友好’特征"
+  ],
+  "category": "tech",
+  "tags": [
+    "Apple",
+    "机器人",
+    "HomeView",
+    "AI助手",
+    "2027"
+  ],
+  "entities": [
+    "Apple",
+    "HomeView"
+  ],
+  "sourceId": "theverge",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+  "publishedAt": "2026-12-08T21:25:51.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e5a934a8c215ab55",
+  "status": "published"
+}

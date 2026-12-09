@@ -1,0 +1,35 @@
+{
+  "id": "e444b3884fb54fd4",
+  "slug": "a2-8000-ldh-2027-36",
+  "titleZh": "默达生物A2轮获超8000万元融资",
+  "titleOriginal": "「默达生物」A2轮获超8000万元融资，口服LDH抑制剂预计2027年启动临床｜36氪首发",
+  "summary": "默达生物完成超8000万元A2轮融资，由元禾原点、丹麓资本等投资。募集资金用于推进核心管线MP-5342的IND申报及临床开发，完善代谢酶靶点发现能力及扩充团队。公司累计获资超1.3亿元，核心管线MP-5342为口服LDH抑制剂，针对炎症性肠病。",
+  "keyPoints": [
+    "完成超8000万元A2轮融资，元禾原点等机构投资",
+    "核心管线MP-5342为口服LDH抑制剂，针对炎症性肠病",
+    "临床前数据显示在6种模型中优于现有标准疗法"
+  ],
+  "category": "tech",
+  "tags": [
+    "默达生物",
+    "融资",
+    "口服药",
+    "LDH抑制剂",
+    "炎症性肠病"
+  ],
+  "entities": [
+    "A2",
+    "LDH"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/p/4103482587498243?f=rss",
+  "publishedAt": "2026-12-09T00:30:00.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 75,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "427013d5e0d5eddc",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "01e526982661b0db",
+  "slug": "happywan",
+  "titleZh": "千问创作上线HappyWan",
+  "titleOriginal": "千问创作上线HappyWan，首次生成限时免费",
+  "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan，实现首次生成限时免费功能。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "上线阿里HappyWan视频生成大模型",
+    "实现首次生成限时免费功能",
+    "为千问创作带来新功能"
+  ],
+  "category": "ai",
+  "tags": [
+    "千问创作",
+    "HappyWan",
+    "视频生成",
+    "阿里",
+    "AI"
+  ],
+  "entities": [
+    "HappyWan"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/516091.html",
+  "publishedAt": "2026-12-09T02:36:50.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f5d4d204e861d838",
+  "status": "published"
+}

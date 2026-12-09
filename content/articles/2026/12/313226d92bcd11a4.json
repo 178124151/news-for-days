@@ -1,0 +1,32 @@
+{
+  "id": "313226d92bcd11a4",
+  "slug": "ai-15",
+  "titleZh": "打工人免费嘴替",
+  "titleOriginal": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+  "summary": "原文信息有限。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "材料信息不足",
+    "无法提取具体事实",
+    "仅保留标题信息"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI输入",
+    "网易AI",
+    "打字外包"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/516032.html",
+  "publishedAt": "2026-12-08T15:31:18.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2736bbd9d9ffefbf",
+  "status": "published"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "359c1bb7ad0d1dde",
+  "slug": "8-k-byline-bancorp-inc-0001702750-filer",
+  "titleZh": "拜尔斯银行集团 8-K 文件",
+  "titleOriginal": "8-K - BYLINE BANCORP, INC. (0001702750) (Filer)",
+  "summary": "SEC 8-K文件显示，该公司于2026年12月8日提交其他事件及财务报表项目。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "于2026年12月8日提交8-K文件",
+    "包含其他事件项目",
+    "包含财务报表及展示项目"
+  ],
+  "category": "policy",
+  "tags": [
+    "SEC文件",
+    "财务报告",
+    "公司治理",
+    "合规",
+    "银行业"
+  ],
+  "entities": [
+    "BYLINE BANCORP",
+    "INC",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1702750/000119312526491128/0001193125-26-491128-index.htm",
+  "publishedAt": "2026-12-08T22:25:14.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "fbd71216d89d9b8c",
+  "status": "published"
+}

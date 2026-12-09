@@ -1,0 +1,36 @@
+{
+  "id": "9ceb0ac837bc6bb3",
+  "slug": "canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slo",
+  "titleZh": "Canva launches Cora, a new AI assistant",
+  "titleOriginal": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+  "summary": "Canva在裁员和增长放缓后推出AI助手Cora，旨在吸引更多用户。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "推出AI助手Cora",
+    "旨在应对增长放缓",
+    "在裁员后推出新产品"
+  ],
+  "category": "tech",
+  "tags": [
+    "Canva",
+    "Cora",
+    "AI助手",
+    "科技",
+    "用户"
+  ],
+  "entities": [
+    "Canva",
+    "Cora",
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+  "publishedAt": "2026-12-08T18:00:00.000Z",
+  "fetchedAt": "2026-12-09T07:01:51.397Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "08d90c48c1e97942",
+  "status": "published"
+}

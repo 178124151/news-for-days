@@ -1,0 +1,37 @@
+{
+  "id": "1a290e7d1c9307c6",
+  "slug": "nvidia-finally-releases-reflex-2-to-reduce-latency-on-all-ge",
+  "titleZh": "Nvidia发布Reflex 2降低所有GeForce RTX GPU延迟",
+  "titleOriginal": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
+  "summary": "Nvidia发布Reflex 2技术，将延迟降低功能扩展至所有GeForce RTX GPU和RTX Spark设备。该技术原计划仅限RTX 50系列，现提前扩展至现有硬件，支持超200款游戏。",
+  "keyPoints": [
+    "Reflex 2技术现支持所有RTX GPU而非限制系列",
+    "延迟降低功能现已在《The Finals》等游戏中上线",
+    "扩展至现有硬件以提升广泛可用性"
+  ],
+  "category": "tech",
+  "tags": [
+    "Nvidia",
+    "显卡",
+    "游戏技术",
+    "降低延迟",
+    "RTX"
+  ],
+  "entities": [
+    "NVIDIA",
+    "Nvidia",
+    "Reflex",
+    "GeForce RTX GPUs"
+  ],
+  "sourceId": "theverge",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+  "publishedAt": "2026-12-10T10:00:00.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c0f483e628d99af1",
+  "status": "published"
+}

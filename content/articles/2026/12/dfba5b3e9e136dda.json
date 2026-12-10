@@ -1,0 +1,36 @@
+{
+  "id": "dfba5b3e9e136dda",
+  "slug": "historic-gilded-age-mansion-on-the-upper-east-side-once-owne",
+  "titleZh": "皮埃尔·卡尔蒂埃旧宅纽约上东区 6500 万美元挂牌",
+  "titleOriginal": "Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million",
+  "summary": "纽约上东区历史建筑，曾为传奇珠宝商皮埃尔·卡尔蒂埃所有，时隔 30 年首次上市，售价 6500 万美元。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "上东区历史豪宅首次上市",
+    "曾属传奇珠宝商皮埃尔·卡尔蒂埃",
+    "售价 6500 万美元"
+  ],
+  "category": "finance",
+  "tags": [
+    "房产",
+    "纽约",
+    "历史建筑",
+    "奢华",
+    "上市"
+  ],
+  "entities": [
+    "Historic Gilded Age",
+    "Upper East Side",
+    "Pierre Cartier"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/historic-gilded-age-mansion-on-the-upper-east-side-once-owned-by-pierre-cartier-is-on-the-market-for-65-million-7d2922f1?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-10T10:03:00.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ac9db383242c1a6f",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "655851028323ba41",
+  "slug": "princess-dianas-revenge-dress-fetches-7-2-million-topping-ma",
+  "titleZh": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's…",
+  "titleOriginal": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+  "summary": "Princess Diana’s black “revenge dress,” worn the night Prince Charles admitted to infidelity on TV, sold for a record $7.2 million at Sotheby's.",
+  "keyPoints": [
+    "Princess Diana’s black “revenge dress,”…",
+    "Princess Diana’s ‘revenge dress’ fetche…",
+    "详见原文"
+  ],
+  "category": "finance",
+  "tags": [
+    "Princess Diana",
+    "Marilyn Monroe",
+    "金融",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Princess Diana",
+    "Marilyn Monroe"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
+  "publishedAt": "2026-12-10T04:38:54.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 76,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "2196952068193cb9",
+  "status": "published"
+}

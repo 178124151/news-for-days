@@ -1,0 +1,37 @@
+{
+  "id": "b4ade276c04fd8a0",
+  "slug": "australia-esafety-commissioner-survey-more-children-aged-10-",
+  "titleZh": "澳大利亚儿童超前16岁社交媒体禁令后平台使用率上升",
+  "titleOriginal": "Australia eSafety Commissioner survey: more children aged 10 to 15 reported accessing eight of the 10 restricted platforms after the under-16 social media ban (Angus Whitley/Bloomberg)",
+  "summary": "澳大利亚电子安全专员调查显示，10至15岁儿童在超前16岁社交媒体禁令后，报告访问了10个限制平台中的8个。使用TikTok和Meta平台的儿童人数增加。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "澳调查显示禁令后儿童访问受限平台比例上升",
+    "TikTok和Meta平台使用人数显著增加",
+    "10至15岁群体受超前禁令影响明显"
+  ],
+  "category": "tech",
+  "tags": [
+    "社交媒体",
+    "澳大利亚",
+    "青少年网络安全",
+    "平台使用",
+    "监管政策"
+  ],
+  "entities": [
+    "Australia",
+    "Commissioner",
+    "Angus Whitley",
+    "Bloomberg"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261210/p1#a261210p1",
+  "publishedAt": "2026-12-10T05:10:09.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d3914d6dfce1b7f4",
+  "status": "published"
+}

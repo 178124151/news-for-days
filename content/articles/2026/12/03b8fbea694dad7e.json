@@ -1,0 +1,37 @@
+{
+  "id": "03b8fbea694dad7e",
+  "slug": "one-more-rate-hike-two-or-three-wall-street-economists-split",
+  "titleZh": "或加息一次，或两三次？华尔街经济学家在Kevin Warsh联邦储备主席记者会后分歧",
+  "titleOriginal": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh&#x2019;s Fed press conference.",
+  "summary": "华尔街经济学家对联邦储备主席Kevin Warsh的记者会反应分歧，认为或将再加息两三次。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "经济学家分歧",
+    "或将再加息两三次",
+    "联邦储备主席Kevin Warsh记者会"
+  ],
+  "category": "finance",
+  "tags": [
+    "加息",
+    "华尔街",
+    "联邦储备",
+    "Kevin Warsh",
+    "经济学家"
+  ],
+  "entities": [
+    "One",
+    "Wall Street",
+    "Kevin Warsh",
+    "Fed"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-10T10:09:00.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "11af8cd693110e06",
+  "status": "published"
+}

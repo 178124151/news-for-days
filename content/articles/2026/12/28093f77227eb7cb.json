@@ -1,0 +1,40 @@
+{
+  "id": "28093f77227eb7cb",
+  "slug": "what-you-can-build-in-24-hours-with-small-language-models-on",
+  "titleZh": "24小时内用小型语言模型构建项目",
+  "titleOriginal": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "summary": "介绍在Lenovo ThinkStation PGX（NVIDIA GB10）上使用小型语言模型24小时内可完成的构建项目。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "基于Lenovo ThinkStation PGX平台",
+    "使用NVIDIA GB10芯片运行小型模型",
+    "演示24小时内可完成的构建能力"
+  ],
+  "category": "ai",
+  "tags": [
+    "小型语言模型",
+    "硬件平台",
+    "构建项目",
+    "NVIDIA",
+    "Lenovo"
+  ],
+  "entities": [
+    "NVIDIA",
+    "Nvidia",
+    "What You Can",
+    "Hours",
+    "Small Language Models",
+    "Lenovo ThinkStation PGX",
+    "NVIDIA GB10"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "publishedAt": "2026-12-09T19:14:53.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 60,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f7f6ebc56123a76f",
+  "status": "published"
+}

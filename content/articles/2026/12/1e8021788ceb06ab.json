@@ -1,0 +1,39 @@
+{
+  "id": "1e8021788ceb06ab",
+  "slug": "as-google-launches-its-ai-agent-minis-metas-muse-comes-to-me",
+  "titleZh": "谷歌推出AI代理‘小型版’，Meta的Muse来到Messenger",
+  "titleOriginal": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+  "summary": "谷歌推出AI代理‘小型版’，Meta的Muse将在Messenger等熟悉的消息应用中提供服务，无需下载单独应用。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "谷歌推出AI代理‘小型版’",
+    "Meta的Muse将在Messenger提供服务",
+    "无需下载单独应用即可使用"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI代理",
+    "谷歌",
+    "Meta",
+    "Messenger",
+    "消息应用"
+  ],
+  "entities": [
+    "Google",
+    "Meta",
+    "As Google",
+    "AI",
+    "Muse",
+    "Messenger"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+  "publishedAt": "2026-12-09T17:50:19.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "04e5cb089d9ba7e0",
+  "status": "published"
+}

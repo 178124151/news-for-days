@@ -1,0 +1,31 @@
+{
+  "id": "131e5287d6842e7f",
+  "slug": "x2018-i-work-full-time-x2019-i-x2019-m-69-have-a-4-000-a-mon",
+  "titleZh": "我全职工作：我69岁，每月收入4000美元，债务146000美元。我该如何恢复？",
+  "titleOriginal": "&#x2018;I work full-time&#x2019;: I&#x2019;m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+  "summary": "材料信息有限。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "我全职工作：我69岁，每月收入4000美元，债务146000美元。我该如何恢复？",
+    "详见原文",
+    "详见原文"
+  ],
+  "category": "finance",
+  "tags": [
+    "金融",
+    "行业动态",
+    "每日速览",
+    "全球市场"
+  ],
+  "entities": [],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-10T10:16:00.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 0,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ebec9c0b73911897",
+  "status": "published"
+}

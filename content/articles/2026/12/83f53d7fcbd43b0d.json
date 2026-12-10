@@ -1,0 +1,37 @@
+{
+  "id": "83f53d7fcbd43b0d",
+  "slug": "qvac-transcribepsy2-more-accurate-multilingual-speech-recogn",
+  "titleZh": "QVAC TranscribePsy2：更精准多语言语音识别",
+  "titleOriginal": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+  "summary": "Hugging Face 发布 QVAC TranscribePsy2，提升多语言语音识别精度，支持从手机到 GPU 等多种设备部署。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "多语言语音识别精度提升",
+    "支持手机至 GPU 多设备部署",
+    "Hugging Face 发布新模型"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "语音识别",
+    "多语言",
+    "模型发布",
+    "硬件部署"
+  ],
+  "entities": [
+    "QVAC TranscribePsy2",
+    "More Accurate Multilingual",
+    "Phone",
+    "GPU"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
+  "publishedAt": "2026-12-10T09:18:08.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 60,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d38bc11b3410a229",
+  "status": "published"
+}

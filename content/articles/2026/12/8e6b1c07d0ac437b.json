@@ -1,0 +1,36 @@
+{
+  "id": "8e6b1c07d0ac437b",
+  "slug": "how-mazda-and-openai-are-rethinking-automotive-design-with-a",
+  "titleZh": "Mazda 与 OpenAI 重新思考汽车设计",
+  "titleOriginal": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "summary": "Mazda 与 OpenAI 合作探索 AI 代理在汽车设计中的应用，利用模拟测试碰撞部件并优化空气动力学性能，以指导未来研究方向。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Mazda 与 OpenAI 合作探索 AI 代理应用",
+    "利用模拟测试碰撞部件和空气动力学",
+    "旨在指导未来汽车设计研究方向"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "汽车设计",
+    "OpenAI",
+    "Mazda",
+    "模拟测试"
+  ],
+  "entities": [
+    "OpenAI",
+    "How Mazda",
+    "Astra"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "publishedAt": "2026-12-09T16:00:00.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "25236a5ee804d5f1",
+  "status": "published"
+}

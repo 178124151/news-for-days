@@ -1,0 +1,35 @@
+{
+  "id": "ec5308559700d16c",
+  "slug": "house-passes-bill-to-ban-chinese-vehicles-in-the-u-s-through",
+  "titleZh": "美国众议院通过法案禁用中国车辆至2042年",
+  "titleOriginal": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+  "summary": "美国众议院通过法案，通过至少至2042年 ban Chinese vehicles in the U.S.，旨在保护国家安全和防止中国不公平的商业行为。立法者和汽车高管支持该禁令。",
+  "keyPoints": [
+    "美国禁用中国车辆至少至2042年",
+    "以国家安全和公平竞争为由",
+    "立法和产业界共识较强"
+  ],
+  "category": "finance",
+  "tags": [
+    "贸易政策",
+    "国家安全",
+    "汽车产业",
+    "中美关系",
+    "立法"
+  ],
+  "entities": [
+    "House",
+    "Chinese"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+  "publishedAt": "2026-12-09T23:24:09.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "65e22b303b4cd7cd",
+  "status": "published"
+}

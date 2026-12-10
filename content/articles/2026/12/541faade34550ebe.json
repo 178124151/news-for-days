@@ -1,0 +1,36 @@
+{
+  "id": "541faade34550ebe",
+  "slug": "8-k-customers-bancorp-inc-0001488813-filer",
+  "titleZh": "Customers Bancorp 8-K 文件",
+  "titleOriginal": "8-K - Customers Bancorp, Inc. (0001488813) (Filer)",
+  "summary": "Customers Bancorp 于 2026-12-09 提交 8-K，包含其他事件及财务报表和展品项目。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "提交 8-K 文件",
+    "包含其他事件披露",
+    "涉及财务报表和展品"
+  ],
+  "category": "policy",
+  "tags": [
+    "政策",
+    "金融",
+    "SEC 文件",
+    "披露",
+    "财务报告"
+  ],
+  "entities": [
+    "Customers Bancorp",
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1488813/000148881326000110/0001488813-26-000110-index.htm",
+  "publishedAt": "2026-12-09T22:04:15.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "02a7d4729e0321c0",
+  "status": "published"
+}

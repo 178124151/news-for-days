@@ -1,0 +1,32 @@
+{
+  "id": "f0d474df4096c4fb",
+  "slug": "17-1-39",
+  "titleZh": "机构今日买入冰山冷热等17股，卖出中京电子1.39亿元",
+  "titleOriginal": "机构今日买入冰山冷热等17股，卖出中京电子1.39亿元",
+  "summary": "12月10日龙虎榜显示，29只个股出现机构身份，17只股票净买入，12只净卖出。前三净买入股票为冰山冷热、证通电子、海正生材；前三净卖出股票为中京电子、华天酒店、盛邦安全。",
+  "keyPoints": [
+    "17股获机构净买入",
+    "冰山冷热获净买入1.2亿元",
+    "中京电子获净卖出1.39亿元"
+  ],
+  "category": "tech",
+  "tags": [
+    "机构买卖",
+    "龙虎榜",
+    "冰山冷热",
+    "中京电子",
+    "证通电子"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4106275900179972?f=rss",
+  "publishedAt": "2026-12-10T10:39:51.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3b963073296eab2a",
+  "status": "published"
+}

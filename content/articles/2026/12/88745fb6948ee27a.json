@@ -1,0 +1,32 @@
+{
+  "id": "88745fb6948ee27a",
+  "slug": "88745fb6948ee27a",
+  "titleZh": "高德发布全空间智能无人体系运营平台",
+  "titleOriginal": "高德发布全空间智能无人体系运营平台",
+  "summary": "12月10日，高德在横琴粤澳深度合作区发布全空间智能无人体系运营平台，携手打造全国首个全空间无人体系智慧岛。无人机、无人车、无人船等装备将接入平台，实现需求接纳、任务调度统一管理。",
+  "keyPoints": [
+    "高德发布全空间智能无人体系运营平台",
+    "携手横琴打造全国首个全空间无人体系智慧岛",
+    "无人装备将接入平台实现统一管理调度"
+  ],
+  "category": "tech",
+  "tags": [
+    "高德",
+    "无人体系",
+    "智慧岛",
+    "横琴",
+    "运营平台"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4106260871644679?f=rss",
+  "publishedAt": "2026-12-10T10:24:33.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "fdf4e03e1212d0da",
+  "status": "published"
+}

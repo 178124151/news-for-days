@@ -1,0 +1,35 @@
+{
+  "id": "47c8fd24613712a4",
+  "slug": "hedge-funds-are-on-a-losing-streak-amid-ai-volatility-will-i",
+  "titleZh": "对冲基金连续三个月亏损，AI波动影响投资者信心",
+  "titleOriginal": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+  "summary": "11月对冲基金连续第三个月下跌，技术波动和AI交易的逆风导致多种策略受损。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "对冲基金连续三个月亏损",
+    "技术波动和AI交易逆风影响多种策略",
+    "投资者信心受到AI波动影响"
+  ],
+  "category": "finance",
+  "tags": [
+    "对冲基金",
+    "AI波动",
+    "技术策略",
+    "市场表现",
+    "投资者信心"
+  ],
+  "entities": [
+    "Hedge",
+    "AI"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+  "publishedAt": "2026-12-10T06:34:35.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0fb87c9736d25447",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ab54aee8fed58cfb",
+  "slug": "were-co-designing-an-ai-research-assistant-for-policymakers",
+  "titleZh": "Google 与政策制定者共同设计 AI 研究助理",
+  "titleOriginal": "We’re co-designing an AI research assistant for policymakers.",
+  "summary": "Google 正与政策制定者共同设计名为 Policy Compass 的 AI 助理，旨在帮助测试南非草案政策。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Google 共同设计 Policy Compass AI 助理",
+    "旨在帮助测试南非草案政策",
+    "服务于政策制定者需求"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "政策助理",
+    "Google",
+    "Policy Compass",
+    "南非"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+  "publishedAt": "2026-12-09T17:00:00.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f6e2014b8d3e90c8",
+  "status": "published"
+}

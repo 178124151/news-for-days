@@ -1,0 +1,35 @@
+{
+  "id": "6b7d96a03f76c4b3",
+  "slug": "show-hn-ultra-wideband-pt-1-how-it-works",
+  "titleZh": "Show HN: Ultra-wideband技术介绍",
+  "titleOriginal": "Show HN: Ultra-wideband pt. 1 – how it works",
+  "summary": "Hacker News上关于Ultra-wideband(UWB)技术的介绍帖，讨论该技术的工作原理。该帖获得34点赞和15条评论。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "介绍Ultra-wideband(UWB)技术工作原理",
+    "Hacker News社区讨论度适中",
+    "涉及魔术般的无线技术应用"
+  ],
+  "category": "tech",
+  "tags": [
+    "UWB",
+    "无线技术",
+    "硬件",
+    "Hacker News",
+    "介绍"
+  ],
+  "entities": [
+    "Show HN",
+    "Ultra"
+  ],
+  "sourceId": "hackernews",
+  "sourceName": "Hacker News",
+  "sourceUrl": "https://awill.co/uwb-pt1",
+  "publishedAt": "2026-12-10T05:26:16.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "eca4b0a33ecc2947",
+  "status": "published"
+}

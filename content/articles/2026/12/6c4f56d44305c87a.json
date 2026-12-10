@@ -1,0 +1,37 @@
+{
+  "id": "6c4f56d44305c87a",
+  "slug": "world-mechanics-an-ai-lab-and-public-benefit-corporation-foc",
+  "titleZh": "World Mechanics获3000万美元融资聚焦AI模型可解释性",
+  "titleOriginal": "World Mechanics, an AI lab and public benefit corporation focused on interpretability for physical AI models, launches with a $30M pre-seed led by a16z (Tim Fernholz/TechCrunch)",
+  "summary": "World Mechanics作为一家聚焦物理AI模型可解释性的AI实验室和公益公司，完成3000万美元种子轮融资，由a16z领投。该公司旨在解决深度学习模型内部机制透明度挑战。",
+  "keyPoints": [
+    "聚焦物理AI模型可解释性的新公司成立",
+    "完成3000万美元种子轮融资",
+    "解决深度学习模型透明度难题"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI",
+    "可解释性",
+    "融资",
+    "物理AI",
+    "a16z"
+  ],
+  "entities": [
+    "World Mechanics",
+    "AI",
+    "Tim Fernholz",
+    "TechCrunch"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261209/p62#a261209p62",
+  "publishedAt": "2026-12-10T04:15:00.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5799b273fe916a7a",
+  "status": "published"
+}

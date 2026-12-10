@@ -1,0 +1,36 @@
+{
+  "id": "e472e806ce2378d4",
+  "slug": "try-your-google-ai-ultra-plan-in-eligible-coding-agents",
+  "titleZh": "Google AI Ultra 计划在可编码代理中试用",
+  "titleOriginal": "Try your Google AI Ultra plan in eligible coding agents",
+  "summary": "Google AI Ultra 计划用户可在 Amp、fx 等编码代理中使用 Gemini 4 模型。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Google AI Ultra 计划现支持编码代理使用",
+    "可使用 Gemini 4 模型进行代理开发",
+    "支持 Amp、fx 等多个编码代理平台"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "编码代理",
+    "Gemini 4",
+    "Google AI Ultra",
+    "开发工具"
+  ],
+  "entities": [
+    "Google",
+    "Try",
+    "Google AI Ultra"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "publishedAt": "2026-12-09T22:30:00.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "cb629bcb487d66bf",
+  "status": "published"
+}

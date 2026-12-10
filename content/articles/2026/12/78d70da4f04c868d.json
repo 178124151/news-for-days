@@ -1,0 +1,34 @@
+{
+  "id": "78d70da4f04c868d",
+  "slug": "senate-stumbles-on-funding-proposal-as-shutdown-looms",
+  "titleZh": "参议院资金提案受阻，关门危机逼近",
+  "titleOriginal": "Senate stumbles on funding proposal, as shutdown looms",
+  "summary": "政府资金将于周五当天结束，国会正竞速通过延期以避免关门。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "政府资金将于周五结束",
+    "国会竞速通过延期",
+    "目的是避免关门"
+  ],
+  "category": "finance",
+  "tags": [
+    "政府资金",
+    "预算",
+    "关门",
+    "国会",
+    "延期"
+  ],
+  "entities": [
+    "Senate"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+  "publishedAt": "2026-12-10T00:08:43.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "290630b7fa32bc33",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "609f9e5f02005efe",
+  "slug": "world-mechanics-launches-with-30-million-to-peer-inside-the-",
+  "titleZh": "World Mechanics获3000万美元投资，深入剖析驱动机器人的AI",
+  "titleOriginal": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+  "summary": "一家新创公司计划深入神经网络，了解生成式AI如何理解物理世界。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "World Mechanics获3000万美元投资",
+    "计划深入神经网络研究生成式AI",
+    "研究AI如何理解物理世界"
+  ],
+  "category": "tech",
+  "tags": [
+    "World Mechanics",
+    "生成式AI",
+    "神经网络",
+    "机器人",
+    "投资"
+  ],
+  "entities": [
+    "World Mechanics",
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+  "publishedAt": "2026-12-09T21:17:22.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 50,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e526eb7f31104dbc",
+  "status": "published"
+}

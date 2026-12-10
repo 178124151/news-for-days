@@ -1,0 +1,35 @@
+{
+  "id": "13c569ed0f6a6877",
+  "slug": "skywork-ai-skyaudio",
+  "titleZh": "昆仑万维 Skywork AI 推出全球首个全音频一体化模型 SkyAudio",
+  "titleOriginal": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+  "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中，作为全球首个全音频一体化模型发布。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "SkyAudio 为全球首个全音频一体化模型",
+    "整合声音理解、生成与编辑功能",
+    "连接到具体创作流程中使用"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "音频模型",
+    "SkyAudio",
+    "昆仑万维",
+    "创作工具"
+  ],
+  "entities": [
+    "Skywork AI",
+    "SkyAudio"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/516116.html",
+  "publishedAt": "2026-12-09T08:26:20.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c66717e2c440ab86",
+  "status": "published"
+}

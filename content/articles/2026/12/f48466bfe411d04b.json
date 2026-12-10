@@ -1,0 +1,35 @@
+{
+  "id": "f48466bfe411d04b",
+  "slug": "former-product-chief-at-x-launches-trust-infrastructure-star",
+  "titleZh": "X前产品负责人创办信任基础设施初创公司Foil",
+  "titleOriginal": "Former product chief at X launches trust infrastructure startup called Foil",
+  "summary": "一家新创业公司寻求帮助企业区分好机器人和坏机器人，因为代理人越来越多地融入数字生活的流程。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "X前产品负责人创办信任基础设施初创公司Foil",
+    "帮助企业区分好坏机器人",
+    "代理人融入数字生活流程"
+  ],
+  "category": "tech",
+  "tags": [
+    "Foil",
+    "信任基础设施",
+    "机器人",
+    "X前员工",
+    "数字生活"
+  ],
+  "entities": [
+    "Former",
+    "Foil"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+  "publishedAt": "2026-12-09T22:26:39.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 45,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "9c9c1d14dcdb58e1",
+  "status": "published"
+}

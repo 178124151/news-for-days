@@ -1,0 +1,35 @@
+{
+  "id": "c70b91cd356ac7cf",
+  "slug": "federal-reserve-issues-fomc-statement",
+  "titleZh": "联邦储备局发布 FOMC 声明",
+  "titleOriginal": "Federal Reserve issues FOMC statement",
+  "summary": "联邦储备局发布 FOMC 声明。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "联邦储备局发布 FOMC 声明",
+    "声明内容涉及货币政策方向",
+    "市场关注利率和经济展望"
+  ],
+  "category": "policy",
+  "tags": [
+    "联邦储备局",
+    "FOMC",
+    "货币政策",
+    "利率",
+    "经济"
+  ],
+  "entities": [
+    "Federal Reserve",
+    "FOMC"
+  ],
+  "sourceId": "federalreserve",
+  "sourceName": "美联储",
+  "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "publishedAt": "2026-12-09T19:00:00.000Z",
+  "fetchedAt": "2026-12-10T10:42:13.135Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f2dcd1475e4220a3",
+  "status": "published"
+}

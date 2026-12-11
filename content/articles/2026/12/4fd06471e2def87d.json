@@ -1,0 +1,34 @@
+{
+  "id": "4fd06471e2def87d",
+  "slug": "agencies-issue-final-rules-to-modernize-the-regulatory-capit",
+  "titleZh": "监管机构发布最终规则现代化资本框架",
+  "titleOriginal": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+  "summary": "监管机构发布最终规则，旨在现代化监管资本框架并维护银行体系强度。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "发布最终规则现代化资本框架",
+    "旨在维护银行体系强度",
+    "规则涉及监管资本要求"
+  ],
+  "category": "policy",
+  "tags": [
+    "银行监管",
+    "资本框架",
+    "监管改革",
+    "系统性风险",
+    "合规"
+  ],
+  "entities": [
+    "Agencies"
+  ],
+  "sourceId": "federalreserve",
+  "sourceName": "美联储",
+  "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+  "publishedAt": "2026-12-10T16:45:00.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "29270b3a144950c6",
+  "status": "published"
+}

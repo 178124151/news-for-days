@@ -1,0 +1,32 @@
+{
+  "id": "75b7cb93e3710f62",
+  "slug": "the-passport-data-of-world-leaders-was-exposed-by-flaws-in-b",
+  "titleZh": "世界领导人护照数据因边境系统漏洞暴露",
+  "titleOriginal": "The passport data of world leaders was exposed by flaws in border systems",
+  "summary": "六国护照、签证及移民系统存在漏洞，可能让攻击者获取敏感旅行者数据，甚至影响签证审批。研究人员在Black Hat Europe会议上展示了这些源于缺失认证检查的安全风险。",
+  "keyPoints": [
+    "六国边境系统存在安全漏洞",
+    "可能暴露包括要人在内的旅行者数据",
+    "漏洞源于基本的认证疏漏"
+  ],
+  "category": "tech",
+  "tags": [
+    "网络安全",
+    "护照数据",
+    "边境系统",
+    "信息泄露",
+    "Black Hat"
+  ],
+  "entities": [],
+  "sourceId": "arstechnica",
+  "sourceName": "Ars Technica",
+  "sourceUrl": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+  "publishedAt": "2026-12-11T11:00:59.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 90,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "df3602ee640bf9f2",
+  "status": "published"
+}

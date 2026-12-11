@@ -1,0 +1,35 @@
+{
+  "id": "41662e5aecd5b067",
+  "slug": "investing-in-san-francisco",
+  "titleZh": "OpenAI承诺1亿美元贷款支持旧金山住房",
+  "titleOriginal": "Investing in San Francisco",
+  "summary": "OpenAI承诺最多1亿美元贷款支持住房加速基金，目标帮助旧金山停滞的住房项目开工建设。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "OpenAI承诺最多1亿美元贷款",
+    "支持旧金山住房加速基金",
+    "目标帮助停滞住房项目开工"
+  ],
+  "category": "ai",
+  "tags": [
+    "OpenAI",
+    "住房基金",
+    "旧金山",
+    "基础设施投资",
+    "科技社会责任"
+  ],
+  "entities": [
+    "Investing",
+    "San Francisco"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/investing-in-san-francisco-housing",
+  "publishedAt": "2026-12-10T15:00:00.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "45155c8944651f6d",
+  "status": "published"
+}

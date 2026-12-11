@@ -1,0 +1,35 @@
+{
+  "id": "f5c8969b1d130a7b",
+  "slug": "bill-gates-says-cyberattacks-will-be-happening-every-week-as",
+  "titleZh": "比尔·盖茨称网络攻击将每周频发",
+  "titleOriginal": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+  "summary": "微软联合创始人比尔·盖茨警告称，随着人工智能的普及，网络攻击将每周频发。此言论随科技行业领袖呼吁人工智能监管而发出。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "盖茨警告网络攻击将每周频发",
+    "警告基于人工智能普及趋势",
+    "呼吁科技行业领袖关注人工智能监管"
+  ],
+  "category": "finance",
+  "tags": [
+    "人工智能",
+    "网络安全",
+    "比尔·盖茨",
+    "科技监管",
+    "微软"
+  ],
+  "entities": [
+    "Bill Gates",
+    "AI"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+  "publishedAt": "2026-12-11T11:34:51.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "20d2e3f2dd3aaf5f",
+  "status": "published"
+}

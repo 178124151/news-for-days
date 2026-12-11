@@ -1,0 +1,40 @@
+{
+  "id": "ed49bea0b9806b8d",
+  "slug": "sources-salesforce-is-in-talks-to-acquire-israel-based-noma-",
+  "titleZh": "Salesforce 考虑收购以色列Noma Security",
+  "titleOriginal": "Sources: Salesforce is in talks to acquire Israel-based Noma Security, which develops a platform to protect enterprise AI systems and agents, for $1.6B-$1.7B (Meir Orbach/CTech)",
+  "summary": "据消息人士称，Salesforce 正在谈判收购以色列 Noma Security，后者开发平台保护企业 AI 系统和代理。交易估值在 16 亿美元至 17 亿美元之间。该公司由 Unit 8200 退伍军人创立，专注于保隤企业 AI 系统和自主代理。",
+  "keyPoints": [
+    "Salesforce 谈判收购以色列 Noma Security",
+    "交易估值区间 16-17 亿美元",
+    "公司专注保护企业 AI 系统和自主代理"
+  ],
+  "category": "tech",
+  "tags": [
+    "Salesforce",
+    "并购",
+    "AI 安全",
+    "以色列科技",
+    "企业平台"
+  ],
+  "entities": [
+    "Sources",
+    "Salesforce",
+    "Israel",
+    "Noma Security",
+    "AI",
+    "Meir Orbach",
+    "CTech"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261211/p6#a261211p6",
+  "publishedAt": "2026-12-11T11:25:01.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "10d0d5dbd1728a86",
+  "status": "published"
+}

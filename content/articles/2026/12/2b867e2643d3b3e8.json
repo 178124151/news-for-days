@@ -1,0 +1,32 @@
+{
+  "id": "2b867e2643d3b3e8",
+  "slug": "the-stock-market-is-sliding-on-a-x2018-buyers-x2019-strike-x",
+  "titleZh": "Tom Lee称股市因买家观望而下滑",
+  "titleOriginal": "The stock market is sliding on a &#x2018;buyers&#x2019; strike,&#x2019; and history says a 95% win rate could follow",
+  "summary": "富达策略 Tom Lee 表示，投资者因担忧 AI 融资、鹰派联邦储备委员会、网络攻击以及 2018 年类似情况而持观望态度。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "投资者因 AI 融资担忧而持观望",
+    "联邦储备委员会鹰派政策影响市场情绪",
+    "参考 2018 年历史模型可能出现 95% 胜率行情"
+  ],
+  "category": "finance",
+  "tags": [
+    "股市",
+    "AI 融资",
+    "联邦储备委员会",
+    "网络安全",
+    "历史走势"
+  ],
+  "entities": [],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-11T11:24:00.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "bf512b0df2ac463d",
+  "status": "published"
+}

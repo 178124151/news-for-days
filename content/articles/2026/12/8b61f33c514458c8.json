@@ -1,0 +1,34 @@
+{
+  "id": "8b61f33c514458c8",
+  "slug": "our-work-with-the-farm-bureau-to-support-u-s-farmers",
+  "titleZh": "Google 与美国农业局合作支持农户",
+  "titleOriginal": "Our work with the Farm Bureau to support U.S. farmers",
+  "summary": "Google AI Blog 材料信息有限。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "材料信息有限",
+    "涉及与农业局的合作",
+    "重点涉及支持农业相关项目"
+  ],
+  "category": "ai",
+  "tags": [
+    "Google",
+    "农业",
+    "合作",
+    "农业科技",
+    "创新"
+  ],
+  "entities": [
+    "Farm Bureau"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+  "publishedAt": "2026-12-10T16:00:00.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a0fd5eaa18ec3cf1",
+  "status": "published"
+}

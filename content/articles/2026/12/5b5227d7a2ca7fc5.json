@@ -1,0 +1,32 @@
+{
+  "id": "5b5227d7a2ca7fc5",
+  "slug": "it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign",
+  "titleZh": "在线 smear 运动发布出乎意料地容易",
+  "titleOriginal": "It shouldn’t be this easy to launch an online smear campaign",
+  "summary": "X平台上比特币支持者与Cloudflare的争议现实后果。有关部门应注意，原本不应如此容易制造恐慌和 smear 运动。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "X平台 smear 运动易发",
+    "比特币支持者与Cloudflare冲突",
+    "易于制造现实后果的恐慌"
+  ],
+  "category": "tech",
+  "tags": [
+    "X平台",
+    "网络舆论",
+    "比特币",
+    "Cloudflare",
+    "舆论操纵"
+  ],
+  "entities": [],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+  "publishedAt": "2026-12-10T23:08:36.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e7bf55040022dd8f",
+  "status": "published"
+}

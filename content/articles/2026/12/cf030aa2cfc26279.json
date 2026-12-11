@@ -1,0 +1,34 @@
+{
+  "id": "cf030aa2cfc26279",
+  "slug": "honoring-human-rights-defenders",
+  "titleZh": "OpenAI纪念人权捍卫者",
+  "titleOriginal": "Honoring human rights defenders",
+  "summary": "OpenAI在人权日分享资源，帮助使用AI的人权捍卫者。内容包括账户安全、数据管理及报告关注点的方法。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "OpenAI在人权日发布资源",
+    "重点帮助人权捍卫者使用AI",
+    "涉及账户安全与数据管理"
+  ],
+  "category": "ai",
+  "tags": [
+    "OpenAI",
+    "人权",
+    "AI资源",
+    "安全",
+    "数据管理"
+  ],
+  "entities": [
+    "Honoring"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders",
+  "publishedAt": "2026-12-10T14:00:00.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2f80964eaa2879a6",
+  "status": "published"
+}

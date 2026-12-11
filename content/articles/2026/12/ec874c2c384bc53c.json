@@ -1,0 +1,39 @@
+{
+  "id": "ec874c2c384bc53c",
+  "slug": "a-look-at-growing-data-center-protests-in-india-threatening-",
+  "titleZh": "印数据中心抗议升级 逾2000亿美元计划投资受威胁",
+  "titleOriginal": "A look at growing data center protests in India, threatening $200B+ in planned investments by the Ambani and Adani families, Google, Amazon, and others (Bloomberg)",
+  "summary": "印度数据中心抗议活动升级，可能威胁阿曼尼、阿达尼家族及谷歌、亚马逊等公司逾2000亿美元的计划投资。印度政府大力布局AI数据中心，引发当地抗议。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "数据中心抗议威胁2000亿美元投资",
+    "涉及阿曼尼、阿达尼及外资科技巨头",
+    "印度政府推动AI数据中心建设"
+  ],
+  "category": "tech",
+  "tags": [
+    "数据中心",
+    "印度投资",
+    "阿曼尼",
+    "阿达尼",
+    "AI基础设施"
+  ],
+  "entities": [
+    "Google",
+    "Amazon",
+    "India",
+    "Ambani",
+    "Adani",
+    "Bloomberg"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261211/p2#a261211p2",
+  "publishedAt": "2026-12-11T07:05:00.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "414be56b9fd574f8",
+  "status": "published"
+}

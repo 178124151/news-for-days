@@ -1,0 +1,35 @@
+{
+  "id": "262bf506e3e1dae9",
+  "slug": "additional-privacy-information-for-australian-users",
+  "titleZh": "澳大利亚用户额外隐私信息",
+  "titleOriginal": "Additional privacy information for Australian users",
+  "summary": "OpenAI说明其计算机程序可能使用个人信息来管理账户并为澳大利亚用户个性化服务。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "OpenAI说明个人信息用途",
+    "针对澳大利亚用户",
+    "涉及账户管理与个性化服务"
+  ],
+  "category": "ai",
+  "tags": [
+    "OpenAI",
+    "隐私",
+    "澳大利亚",
+    "账户管理",
+    "个性化服务"
+  ],
+  "entities": [
+    "Additional",
+    "Australian"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/policies/au-privacy-information",
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d209a38c1cce6b06",
+  "status": "published"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "68061496766985bd",
+  "slug": "the-uk-is-investigating-a-passport-data-breach-after-flaws-i",
+  "titleZh": "英国调查护照数据泄露",
+  "titleOriginal": "The UK is investigating a passport data breach after flaws in immigration systems across six countries exposed records linked to Sam Altman and millions more (Reuters)",
+  "summary": "英国正在调查护照数据泄露事件，此前六个国家移民系统存在漏洞，暴露了与 Sam Altman 及数百万更多记录的关联。英国周五表示正紧急调查英国公民数据潜在泄露。",
+  "keyPoints": [
+    "英国调查护照数据泄露事件",
+    "六个国家移民系统存在安全漏洞",
+    "暴露了与 Sam Altman 及数百万记录的关联"
+  ],
+  "category": "tech",
+  "tags": [
+    "数据泄露",
+    "护照安全",
+    "移民系统",
+    "英国政府",
+    "网络安全"
+  ],
+  "entities": [
+    "The UK",
+    "Sam Altman",
+    "Reuters"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261211/p5#a261211p5",
+  "publishedAt": "2026-12-11T11:15:00.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "69ed223aebb4ae4f",
+  "status": "published"
+}

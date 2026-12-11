@@ -1,0 +1,35 @@
+{
+  "id": "0ae40968e0bd4a6a",
+  "slug": "tis-the-season-for-cord-adding-why-are-some-tv-viewers-plugg",
+  "titleZh": "部分电视观众重新订阅有线电视",
+  "titleOriginal": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+  "summary": "美式橄榄球赛季进入第三季度，部分观众重新订阅有线电视，打破了历史上的断缆潮。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "橄榄球赛季是有线电视回归的关键时间节点",
+    "历史断缆趋势在本季度出现逆转",
+    "部分观众正重新回归有线电视平台"
+  ],
+  "category": "finance",
+  "tags": [
+    "有线电视",
+    "断缆潮",
+    "体育赛季",
+    "观众行为",
+    "媒体市场"
+  ],
+  "entities": [
+    "Tis",
+    "TV"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
+  "publishedAt": "2026-12-11T11:34:34.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1050078f074d3c46",
+  "status": "published"
+}

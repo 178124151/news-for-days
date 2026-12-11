@@ -1,0 +1,39 @@
+{
+  "id": "05344052d091230e",
+  "slug": "investors-hiding-out-in-walmart-apple-and-costco-could-be-wa",
+  "titleZh": "华尔街警告：隐藏在沃尔玛苹果库斯科的投资可能是衰退陷阱",
+  "titleOriginal": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+  "summary": "彭博社援引华尔街策略师称，经济衰退风险仍被市场低估。九只此前表现良好但自十月峰值以来大幅下跌的股票，面临可能出现分歧的风险。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "华尔街警告衰退风险仍被低估",
+    "九只自峰值以来大跌的股票面临分歧",
+    "华尔街策略师提醒市场风险"
+  ],
+  "category": "finance",
+  "tags": [
+    "华尔街",
+    "衰退风险",
+    "股票下跌",
+    "市场估值",
+    "策略师观点"
+  ],
+  "entities": [
+    "Apple",
+    "Investors",
+    "Walmart",
+    "Costco",
+    "Bank",
+    "America"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-11T09:32:00.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "38e18a7f1c115cf4",
+  "status": "published"
+}

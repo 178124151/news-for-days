@@ -1,0 +1,38 @@
+{
+  "id": "5232e4b68b587092",
+  "slug": "petabyte-scale-streaming-copy-from-amazon-s3-to-hugging-face",
+  "titleZh": "亚马逊S3至Hugging Face Buckets流式复制",
+  "titleOriginal": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "summary": "Hugging Face宣布支持从亚马逊S3进行海量数据流式复制，规模达千万级别，用于AI模型数据搬迁与共享。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "支持S3到Hugging Face流式复制",
+    "数据规模达千万级别",
+    "用于AI模型数据搬迁"
+  ],
+  "category": "ai",
+  "tags": [
+    "Hugging Face",
+    "亚马逊S3",
+    "数据流式复制",
+    "AI模型",
+    "数据搬迁"
+  ],
+  "entities": [
+    "Amazon",
+    "Hugging Face",
+    "Petabyte",
+    "Amazon S3",
+    "Hugging Face Buckets"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/hf-s3ream",
+  "publishedAt": "2026-12-11T00:00:00.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 70,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b3a34f3b1a0334ce",
+  "status": "published"
+}

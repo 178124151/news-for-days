@@ -1,0 +1,34 @@
+{
+  "id": "d84a02b6fe9592f3",
+  "slug": "search-live-adds-new-visual-responses-for-your-voice-convers",
+  "titleZh": "Google Search Live 增加语音对话视觉回复",
+  "titleOriginal": "Search Live adds new visual responses for your voice conversations.",
+  "summary": "Google Search Live 现已提供视觉回复以支持语音对话。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Search Live 新增视觉回复功能",
+    "旨在支持语音对话交互",
+    "具体细节待进一步了解"
+  ],
+  "category": "ai",
+  "tags": [
+    "Google",
+    "AI",
+    "语音交互",
+    "搜索功能",
+    "视觉回复"
+  ],
+  "entities": [
+    "Search Live"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "publishedAt": "2026-12-10T17:00:00.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3dba095d3b770532",
+  "status": "published"
+}

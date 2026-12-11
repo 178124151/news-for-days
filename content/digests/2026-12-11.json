@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-11",
+  "headlineIds": [
+    "75b7cb93e3710f62",
+    "914f0ea14e4ff404",
+    "ec874c2c384bc53c",
+    "7f1f3cd5f387a1b1",
+    "f5c8969b1d130a7b",
+    "2b867e2643d3b3e8"
+  ],
+  "sections": {
+    "ai": [
+      "1da7d8d014844a5c",
+      "5232e4b68b587092",
+      "a66c1182f9780ed0",
+      "cf030aa2cfc26279",
+      "d84a02b6fe9592f3",
+      "f2b8fd3b28cd3345",
+      "41662e5aecd5b067",
+      "262bf506e3e1dae9",
+      "8b61f33c514458c8"
+    ],
+    "tech": [
+      "ed49bea0b9806b8d",
+      "37f4943cea2e1c72",
+      "128e221befe7f4bc",
+      "68061496766985bd",
+      "bec9d0dd70ffc50a",
+      "5b5227d7a2ca7fc5"
+    ],
+    "finance": [
+      "05344052d091230e",
+      "0ae40968e0bd4a6a",
+      "44d6d0ad39b6a2f1",
+      "14d7ad12753d9d36"
+    ],
+    "policy": [
+      "4fd06471e2def87d",
+      "4cf4ecc2a0dcf53f",
+      "adec3056b757d205"
+    ]
+  },
+  "stats": {
+    "fetched": 285,
+    "published": 28,
+    "sources": 19,
+    "aiFallbacks": 0,
+    "durationMs": 47637
+  }
+}

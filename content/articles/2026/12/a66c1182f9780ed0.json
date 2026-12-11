@@ -1,0 +1,34 @@
+{
+  "id": "a66c1182f9780ed0",
+  "slug": "accurate-robust-transcription-for-real-world-audio",
+  "titleZh": "DeepMind 推出鲁棒音频转写技术",
+  "titleOriginal": "Accurate, robust transcription for real-world audio",
+  "summary": "Google DeepMind 发布准确、健壮的实世界音频转写技术。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "针对实世界音频优化转写",
+    "提升转写的准确性与健壮性",
+    "属于 DeepMind 最新技术成果"
+  ],
+  "category": "ai",
+  "tags": [
+    "DeepMind",
+    "音频转写",
+    "语音技术",
+    "机器学习",
+    "实世界音频"
+  ],
+  "entities": [
+    "Accurate"
+  ],
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "sourceUrl": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+  "publishedAt": "2026-12-10T17:06:40.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 70,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "509f41d2c4a803da",
+  "status": "published"
+}

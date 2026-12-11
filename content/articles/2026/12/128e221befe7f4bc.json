@@ -1,0 +1,33 @@
+{
+  "id": "128e221befe7f4bc",
+  "slug": "c919-1000",
+  "titleZh": "国产大飞机C919载客突破1000万人次",
+  "titleOriginal": "国产大飞机C919载客突破1000万人次",
+  "summary": "记者从中国商飞获悉，截至12月10日，国产大飞机C919安全承运旅客突破1000万人次。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "C919安全承运旅客突破1000万人次",
+    "里程标志国产大飞机商业化进程",
+    "数据截至2026年12月10日"
+  ],
+  "category": "tech",
+  "tags": [
+    "C919",
+    "国产大飞机",
+    "商业航运",
+    "航空制造"
+  ],
+  "entities": [
+    "C919"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4107684704765699?f=rss",
+  "publishedAt": "2026-12-11T10:32:57.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "dd11199ae0ac9cca",
+  "status": "published"
+}

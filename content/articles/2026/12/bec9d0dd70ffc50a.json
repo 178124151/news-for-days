@@ -1,0 +1,32 @@
+{
+  "id": "bec9d0dd70ffc50a",
+  "slug": "223",
+  "titleZh": "上交所：本周对223起异常交易行为采取自律监管措施",
+  "titleOriginal": "上交所：本周对223起拉抬打压、虚假申报等证券异常交易行为采取了自律监管措施",
+  "summary": "2026年12月7日至2026年12月11日，上交所对223起拉抬打压、虚假申报等证券异常交易行为采取自律监管措施，对41起上市公司重大事项进行专项核查，向证监会上报涉嫌违法违规案件线索1起。",
+  "keyPoints": [
+    "本周对223起证券异常交易行为采取监管措施",
+    "重点打击拉抬打压、虚假申报等行为",
+    "对41起上市公司重大事项进行专项核查"
+  ],
+  "category": "tech",
+  "tags": [
+    "上交所",
+    "证监会",
+    "市场监管",
+    "异常交易",
+    "自律监管"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4107682609612545?f=rss",
+  "publishedAt": "2026-12-11T10:30:49.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "09d8fe35b92608ab",
+  "status": "published"
+}

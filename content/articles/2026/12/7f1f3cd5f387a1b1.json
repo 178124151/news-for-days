@@ -1,0 +1,34 @@
+{
+  "id": "7f1f3cd5f387a1b1",
+  "slug": "indian-investors-pull-out-from-domestic-stock-market-as-fore",
+  "titleZh": "印度投资者撤离国内股市 外资回流创纪录",
+  "titleOriginal": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+  "summary": "印度本土投资者在印度主要交易所上市公司自由流通市值中占比超43%。近期外资出现纪录级回流，导致本土投资者撤离。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "印度本土投资者持有超43%自由流通市值",
+    "外资近期出现纪录级回流",
+    "本土投资者因外资回流而撤离"
+  ],
+  "category": "finance",
+  "tags": [
+    "印度股市",
+    "外资回流",
+    "本土投资者",
+    "市场配置",
+    "流通股"
+  ],
+  "entities": [
+    "Indian"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+  "publishedAt": "2026-12-11T07:02:01.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "9b38e6ce04ebff62",
+  "status": "published"
+}

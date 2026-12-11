@@ -1,0 +1,35 @@
+{
+  "id": "adec3056b757d205",
+  "slug": "8-k-ferrellgas-finance-corp-0000922360-filer",
+  "titleZh": "费瑞尔加斯财务公司8-K文件",
+  "titleOriginal": "8-K - FERRELLGAS FINANCE CORP (0000922360) (Filer)",
+  "summary": "费瑞尔加斯财务公司于2026年12月11日提交8-K文件，涉及业务运营和财务状况结果、监管FD披露及财务报表。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "于2026年12月11日提交8-K文件",
+    "涉及业务运营和财务状况结果",
+    "包含监管FD披露和财务报表"
+  ],
+  "category": "policy",
+  "tags": [
+    "费瑞尔加斯",
+    "8-K文件",
+    "财务披露",
+    "证券监管",
+    "业务运营"
+  ],
+  "entities": [
+    "FERRELLGAS FINANCE CORP",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/922360/000110465926136383/0001104659-26-136383-index.htm",
+  "publishedAt": "2026-12-11T11:30:13.000Z",
+  "fetchedAt": "2026-12-11T11:43:37.374Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6deccfcb39e84c19",
+  "status": "published"
+}

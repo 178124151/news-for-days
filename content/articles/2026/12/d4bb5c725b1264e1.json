@@ -1,0 +1,32 @@
+{
+  "id": "d4bb5c725b1264e1",
+  "slug": "d4bb5c725b1264e1",
+  "titleZh": "中信证券首席经济学家明明：未来或通过多种货币政策工具配合 降低社会融资成本",
+  "titleOriginal": "中信证券首席经济学家明明：未来或通过多种货币政策工具配合 降低社会融资成本",
+  "summary": "中信证券首席经济学家明明表示，明年在总体公共预算保持相对稳定的情况下，可以通过调结构提高效率。政策性金融工具明年可能有所增长，特别国债和地方专项债可进一步改善使用效率。综合运用降准降息等多种货币政策工具，保持流动性充裕。",
+  "keyPoints": [
+    "明年可通过调结构提高效率降低社会融资成本",
+    "政策性金融工具明年可能有所增长",
+    "综合运用多种货币政策工具保持流动性充裕"
+  ],
+  "category": "tech",
+  "tags": [
+    "货币政策",
+    "金融工具",
+    "经济展望",
+    "社会融资",
+    "财政政策"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4108673488471557?f=rss",
+  "publishedAt": "2026-12-12T04:45:44.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "bf00f0efc895125f",
+  "status": "published"
+}

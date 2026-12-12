@@ -1,0 +1,35 @@
+{
+  "id": "f399c028d5692fcd",
+  "slug": "8-k-brand-engagement-network-inc-0001838163-filer",
+  "titleZh": "Brand Engagement Network Inc. 8-K 文件",
+  "titleOriginal": "8-K - Brand Engagement Network Inc. (0001838163) (Filer)",
+  "summary": "公司于 2026-12-11 提交 8-K 文件，涉及退市或未满足持续上市规则及标准转移上市事项。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "提交 8-K 文件",
+    "涉及退市或未满足持续上市规则",
+    "转移上市事项"
+  ],
+  "category": "policy",
+  "tags": [
+    "8-K",
+    "退市",
+    "上市规则",
+    "SEC",
+    "公司治理"
+  ],
+  "entities": [
+    "Brand Engagement Network",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226056491/0001493152-26-056491-index.htm",
+  "publishedAt": "2026-12-11T22:30:52.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0c945bdd9f441f3a",
+  "status": "published"
+}

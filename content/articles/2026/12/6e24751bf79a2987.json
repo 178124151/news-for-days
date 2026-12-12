@@ -1,0 +1,35 @@
+{
+  "id": "6e24751bf79a2987",
+  "slug": "9-1-iphone-openai-2027-ipo-b",
+  "titleZh": "科技行业每日热点摘要",
+  "titleOriginal": "9点1氪丨苹果推出托管式分期购iPhone机制，逾期未还款手机将受限；OpenAI或于2027年初IPO；B站因电诈问题被约谈",
+  "summary": "多家媒体报道科技行业动态：苹果推出分期购机制；OpenAI或将于2027年初IPO；哔哩哔哩因诈骗问题被约谈；马斯克警告AI数据中心债务危机；Meta推出脑感知解码器等。",
+  "keyPoints": [
+    "苹果推出托管式分期购iPhone机制",
+    "OpenAI计划最早2027年初上市",
+    "哔哩哔哩被上海市通管局约谈涉诈问题"
+  ],
+  "category": "tech",
+  "tags": [
+    "苹果",
+    "OpenAI",
+    "IPO",
+    "哔哩哔哩",
+    "科技热点"
+  ],
+  "entities": [
+    "OpenAI",
+    "IPO"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/p/4108550207473416?f=rss",
+  "publishedAt": "2026-12-12T01:13:35.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 70,
+  "readMinutes": 9,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "49b3dc4852b88772",
+  "status": "published"
+}

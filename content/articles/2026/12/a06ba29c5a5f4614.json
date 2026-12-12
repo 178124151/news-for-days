@@ -1,0 +1,35 @@
+{
+  "id": "a06ba29c5a5f4614",
+  "slug": "minimax-mim",
+  "titleZh": "MiniMax内部模型MIM分级开放",
+  "titleOriginal": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+  "summary": "量子位报道称 MiniMax 内部模型 MIM 现向科研机构分级开放。官方表示部分前沿研究能力超出预期。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "MiniMax内部模型MIM向科研机构开放",
+    "采用分级开放方式提供服务",
+    "官方称部分能力超出预期"
+  ],
+  "category": "ai",
+  "tags": [
+    "国产AI",
+    "MiniMax",
+    "MIM模型",
+    "科研开放",
+    "能力超预期"
+  ],
+  "entities": [
+    "MiniMax",
+    "MIM"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/516558.html",
+  "publishedAt": "2026-12-11T10:59:39.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6414322ce5b49275",
+  "status": "published"
+}

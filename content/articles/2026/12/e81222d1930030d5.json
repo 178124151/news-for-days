@@ -1,0 +1,37 @@
+{
+  "id": "e81222d1930030d5",
+  "slug": "how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs",
+  "titleZh": "Mozilla用GPT-6 Cyber查找146 Firefox漏洞",
+  "titleOriginal": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "summary": "Mozilla报告称，在约三周的测试中，使用 GPT-6 Cyber 发现了 146 个 Firefox 漏洞。浏览器工程师对发现的漏洞进行评估并审查修复方案后，方可推送给用户。",
+  "keyPoints": [
+    "Mozilla使用GPT-6 Cyber测试发现146个Firefox漏洞",
+    "浏览器工程师需审查修复方案后方可推送",
+    "测试过程约持续三周"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI安全",
+    "浏览器漏洞",
+    "Mozilla",
+    "GPT-6 Cyber",
+    "测试评估"
+  ],
+  "entities": [
+    "GPT",
+    "How Mozilla",
+    "Cyber",
+    "Firefox"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "publishedAt": "2026-12-11T00:00:00.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c718367c7eed6d7c",
+  "status": "published"
+}

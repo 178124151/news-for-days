@@ -1,0 +1,35 @@
+{
+  "id": "b429fc40e3aaae6a",
+  "slug": "ceo-2026-ai",
+  "titleZh": "网易有道CEO周枫：2026 年终观察",
+  "titleOriginal": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+  "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》，探讨生产力 AI 的发展方向。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "网易有道CEO周枫发布个人观点",
+    "主题聚焦生产力 AI 的起点",
+    "通过公众号形式分享展望"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "生产力",
+    "有道",
+    "行业展望",
+    "科技观察"
+  ],
+  "entities": [
+    "CEO",
+    "AI"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/516554.html",
+  "publishedAt": "2026-12-11T08:36:54.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e3f4c2fa4038a82c",
+  "status": "published"
+}

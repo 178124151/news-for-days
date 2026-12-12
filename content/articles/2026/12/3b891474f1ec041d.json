@@ -1,0 +1,37 @@
+{
+  "id": "3b891474f1ec041d",
+  "slug": "swarms-solos-messageboards-and-artifactory-when-does-it-help",
+  "titleZh": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm…",
+  "titleOriginal": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "summary": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "keyPoints": [
+    "Swarms, Solos, Messageboards, and Artif…",
+    "Swarms, Solos, Messageboards, and Artif…",
+    "详见原文"
+  ],
+  "category": "ai",
+  "tags": [
+    "Swarms",
+    "Solos",
+    "AI",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Swarms",
+    "Solos",
+    "Messageboards",
+    "Artifactory"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/training-swarms-part-2",
+  "publishedAt": "2026-12-11T00:00:00.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 38,
+  "readMinutes": 2,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "22ff9862debb80ad",
+  "status": "published"
+}

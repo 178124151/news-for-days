@@ -1,0 +1,38 @@
+{
+  "id": "87594dab8f091762",
+  "slug": "a-look-at-skyvault-which-sources-say-softbank-sold-over-conc",
+  "titleZh": "软银因忧联系美光而出售SkyVault",
+  "titleOriginal": "A look at SkyVault, which sources say SoftBank sold over concerns about possible Megaspeed ties; Jensen Huang had talked up the data center startup to SoftBank (Wall Street Journal)",
+  "summary": "外媒报道，软银因担心与美光的潜在关联而出售数据中心初创公司SkyVault。Nvidia CEO黄仁勋曾向软银的孙子黄贞 selling介绍该公司。软银此前曾收购后又快速出售。",
+  "keyPoints": [
+    "软银因担忧与美光存在潜在关联而出售SkyVault",
+    "Nvidia CEO黄仁勋曾向软银介绍该数据中心创业公司",
+    "软银曾收购后因顾虑快速转手出售"
+  ],
+  "category": "tech",
+  "tags": [
+    "软银",
+    "SkyVault",
+    "美光",
+    "黄仁勋",
+    "数据中心"
+  ],
+  "entities": [
+    "SkyVault",
+    "SoftBank",
+    "Megaspeed",
+    "Jensen Huang",
+    "Wall Street Journal"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261212/p2#a261212p2",
+  "publishedAt": "2026-12-12T05:50:00.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b81fe13cd70755a4",
+  "status": "published"
+}

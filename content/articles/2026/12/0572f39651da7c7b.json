@@ -1,0 +1,36 @@
+{
+  "id": "0572f39651da7c7b",
+  "slug": "8-k-first-breach-inc-0001892704-filer",
+  "titleZh": "First Breach, Inc. 8-K 文件",
+  "titleOriginal": "8-K - First Breach, Inc. (0001892704) (Filer)",
+  "summary": "公司于 2026-12-11 提交 8-K 文件，涉及 Regulation FD 披露及财务报表和展品。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "提交 8-K 文件",
+    "涉及 Regulation FD 披露",
+    "财务报表和展品"
+  ],
+  "category": "policy",
+  "tags": [
+    "8-K",
+    "Regulation FD",
+    "财务披露",
+    "SEC",
+    "公司事件"
+  ],
+  "entities": [
+    "First Breach",
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1892704/000149315226056486/0001493152-26-056486-index.htm",
+  "publishedAt": "2026-12-11T22:29:40.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "da04e08250f3c0e6",
+  "status": "published"
+}

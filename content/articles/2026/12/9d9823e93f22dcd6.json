@@ -1,0 +1,35 @@
+{
+  "id": "9d9823e93f22dcd6",
+  "slug": "millennium-expands-access-to-openai-models-and-expertise",
+  "titleZh": "Millennium扩大对OpenAI模型的访问",
+  "titleOriginal": "Millennium expands access to OpenAI models and expertise",
+  "summary": "Millennium 宣布在多年协议下扩大对 ChatGPT 和 Codex 的访问权限。OpenAI 工程师将持续与该投资公司的团队合作。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Millennium多年协议扩大模型访问权",
+    "涵盖 ChatGPT 和 Codex 两款产品",
+    "OpenAI工程师将持续协助合作团队"
+  ],
+  "category": "ai",
+  "tags": [
+    "投资机构",
+    "ChatGPT",
+    "Codex",
+    "多年协议",
+    "工程师合作"
+  ],
+  "entities": [
+    "OpenAI",
+    "Millennium"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/millennium-expands-openai-access",
+  "publishedAt": "2026-12-08T05:00:00.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3bd2a15819f2b807",
+  "status": "published"
+}

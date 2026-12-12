@@ -1,0 +1,34 @@
+{
+  "id": "9b994ceb99f14b3a",
+  "slug": "from-sports-combos-to-election-contracts-heres-where-kalshis",
+  "titleZh": "Kalshi大额交易集中在体育合约",
+  "titleOriginal": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+  "summary": "CNBC分析发现Kalshi大额交易集中在体育合约，机构利用平台对冲特定事件风险。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "大额交易集中在体育合约",
+    "机构利用平台对冲事件风险",
+    "体育合约成为主要交易标的"
+  ],
+  "category": "finance",
+  "tags": [
+    "Kalshi",
+    "体育合约",
+    "机构交易",
+    "风险对冲",
+    "事件合约"
+  ],
+  "entities": [
+    "Kalshi"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+  "publishedAt": "2026-12-12T11:05:01.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c1e96f01dc4ff816",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "c4ed1b44b12fad8c",
+  "slug": "a-pro-business-mayor-is-shaking-up-frances-presidential-race",
+  "titleZh": "亲商市长冲击法国总统大选",
+  "titleOriginal": "A pro-business mayor is shaking up France’s presidential race",
+  "summary": "David Lisnard主张对法国国有企业进行大幅削减，被比作法国版的“马斯克斧”。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "主张对国有企业进行大幅削减",
+    "被比作法国版的马斯克斧",
+    "参选法国总统"
+  ],
+  "category": "finance",
+  "tags": [
+    "法国总统大选",
+    "David Lisnard",
+    "亲商",
+    "国企改革",
+    "政治变革"
+  ],
+  "entities": [
+    "France"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+  "publishedAt": "2026-12-12T11:17:34.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "4412f8a9b07e808d",
+  "status": "published"
+}

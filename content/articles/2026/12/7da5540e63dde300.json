@@ -1,0 +1,39 @@
+{
+  "id": "7da5540e63dde300",
+  "slug": "chainalysis-acquires-israel-based-a16z-backed-gen-labs-a-blo",
+  "titleZh": "Chainalysis 收购以色列 AI 代理支付初创公司 Gen Labs",
+  "titleOriginal": "Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech)",
+  "summary": "Chainalysis 收购以色列区块链基础设施初创公司 Gen Labs，后者聚焦 AI 代理支付。交易金额约为 1 亿美元股份，Gen Labs 此前曾获 a16z crypto 等投资方 3400 万美元融资。三位创始人将加入 Chainalysis。",
+  "keyPoints": [
+    "收购以色列 AI 代理支付初创公司 Gen Labs",
+    "交易金额约 1 亿美元股份",
+    "三位创始人将加入 Chainalysis"
+  ],
+  "category": "tech",
+  "tags": [
+    "区块链",
+    "AI 支付",
+    "收购",
+    "基础设施",
+    "Gen Labs"
+  ],
+  "entities": [
+    "Chainalysis",
+    "Israel",
+    "Gen Labs",
+    "AI",
+    "Meir Orbach",
+    "CTech"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261212/p8#a261212p8",
+  "publishedAt": "2026-12-12T07:15:01.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a712793a737bc01a",
+  "status": "published"
+}

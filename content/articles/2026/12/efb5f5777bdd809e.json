@@ -1,0 +1,32 @@
+{
+  "id": "efb5f5777bdd809e",
+  "slug": "19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-w",
+  "titleZh": "本周标普 500 下跌 至少上涨 5% 的 19 只股票",
+  "titleOriginal": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+  "summary": "本周标普 500 指数下跌期间，Meta 平台、Broadcom 和 Coinbase 等股票出现上涨。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Meta 平台、Broadcom 和 Coinbase 等股票本周上涨",
+    "整体市场呈现下跌趋势",
+    "部分个股逆势上涨"
+  ],
+  "category": "finance",
+  "tags": [
+    "股市",
+    "标普 500",
+    "Meta",
+    "Broadcom",
+    "Coinbase"
+  ],
+  "entities": [],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-11T22:33:00.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7b3b5dd535d84bc7",
+  "status": "published"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "c9ebf1b843cde116",
+  "slug": "filings-iconiq-has-secured-5-66b-in-new-funding-for-its-next",
+  "titleZh": "Iconiq募集5.66亿美元用于下一基金",
+  "titleOriginal": "Filings: Iconiq has secured $5.66B in new funding for its next flagship fund; the amount isn't finalized; Iconiq closed a $5.75B fund in 2024, its largest ever (Natasha Mascarenhas/Bloomberg)",
+  "summary": "Iconiq宣布已获5.66亿美元新融资用于下一基金，该金额尚未最终确认。该公司2024年曾闭幕5.75亿美元基金，创历史新高。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Iconiq获5.66亿美元新基金募集",
+    "募资金额尚未最终确认",
+    "2024年曾闭幕5.75亿美元最大基金"
+  ],
+  "category": "tech",
+  "tags": [
+    "Iconiq",
+    "基金募集",
+    "风险投资",
+    "资产管理"
+  ],
+  "entities": [
+    "Filings",
+    "Iconiq",
+    "Natasha Mascarenhas",
+    "Bloomberg"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261211/p42#a261211p42",
+  "publishedAt": "2026-12-12T02:35:01.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a67a3b28c1e9d490",
+  "status": "published"
+}

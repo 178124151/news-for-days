@@ -1,0 +1,33 @@
+{
+  "id": "b8d42881eb69e7d9",
+  "slug": "senate-passes-funding-bill-averting-government-shutdown-with",
+  "titleZh": "参议院通过临时预算案避免政府关门",
+  "titleOriginal": "Senate passes funding bill, averting government shutdown with hours to spare",
+  "summary": "参议院通过政府资金法案，将现有资金延续至2027年3月，避免政府关门。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "参议院通过临时资金法案",
+    "资金延续至2027年3月",
+    "避免了政府关门"
+  ],
+  "category": "finance",
+  "tags": [
+    "参议院",
+    "政府预算",
+    "临时法案",
+    "避免关门"
+  ],
+  "entities": [
+    "Senate"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+  "publishedAt": "2026-12-12T02:05:02.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2df293958e6df42f",
+  "status": "published"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "8142cddedda39fa3",
+  "slug": "astronaut-others-letters-to-arthur-c-clarke-need-your-help-d",
+  "titleZh": "帮助数字化阿瑟·克拉克来信",
+  "titleOriginal": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+  "summary": "史密森尼征集公众协助数字化宇航员艾伦·比恩与科幻作家阿瑟·克拉克的来信。克拉克保留了约95,000页材料，目标是在他110岁生日前完成归档，即2027年12月。",
+  "keyPoints": [
+    "史密森尼要求公众帮助数字化克拉克来信",
+    "涉及宇航员比恩与克拉克的大量书信往来",
+    "目标是在克拉克110岁生日前完成95000页的归档"
+  ],
+  "category": "tech",
+  "tags": [
+    "阿瑟·克拉克",
+    "史密森尼",
+    "数字化",
+    "太空历史",
+    "公众参与"
+  ],
+  "entities": [
+    "Astronaut",
+    "Arthur C",
+    "Clarke"
+  ],
+  "sourceId": "arstechnica",
+  "sourceName": "Ars Technica",
+  "sourceUrl": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+  "publishedAt": "2026-12-12T11:00:57.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 40,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2bfe97d176710a59",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "9d56fda89cd5575c",
+  "slug": "openai-24-gpt-6-3",
+  "titleZh": "OpenAI时隔24天发布GPT-6.3，奥特曼为上一代模型致歉",
+  "titleOriginal": "OpenAI时隔24天发布GPT-6.3，奥特曼为上一代模型致歉",
+  "summary": "OpenAI发布GPT-6.3 Astra，CEO山姆·奥特曼在社交平台X上请求原谅上一款模型表现。距离上次发布GPT-6.2仅过去24天，OpenAI否认因GPT-6.2市场反响平淡而赶紧推出新模型。",
+  "keyPoints": [
+    "发布GPT-6.3 Astra模型",
+    "奥特曼在社交平台请求原谅上一代模型",
+    "两代模型发布间隔仅24天"
+  ],
+  "category": "tech",
+  "tags": [
+    "OpenAI",
+    "大模型",
+    "AI技术",
+    "产品发布",
+    "市场竞争"
+  ],
+  "entities": [
+    "OpenAI",
+    "GPT"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4108754519312129?f=rss",
+  "publishedAt": "2026-12-12T05:46:11.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6957cce84f89486d",
+  "status": "published"
+}

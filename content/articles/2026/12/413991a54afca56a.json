@@ -1,0 +1,34 @@
+{
+  "id": "413991a54afca56a",
+  "slug": "the-open-data-behind-nemotron-models",
+  "titleZh": "The Open Data Behind Nemotron Models",
+  "titleOriginal": "The Open Data Behind Nemotron Models",
+  "summary": "The Open Data Behind Nemotron Models。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "The Open Data Behind Nemotron Models",
+    "The Open Data Behind Nemotron Models",
+    "详见原文"
+  ],
+  "category": "ai",
+  "tags": [
+    "The Open Data",
+    "模型",
+    "AI",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "The Open Data"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "publishedAt": "2026-12-10T19:15:09.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 38,
+  "readMinutes": 2,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "902e6a80553923e6",
+  "status": "published"
+}

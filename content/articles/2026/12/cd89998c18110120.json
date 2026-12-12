@@ -1,0 +1,35 @@
+{
+  "id": "cd89998c18110120",
+  "slug": "nvidia-is-changing-the-way-it-supplies-its-new-chips-here-x2",
+  "titleZh": "Nvidia 调整新芯片供应方式",
+  "titleOriginal": "Nvidia is changing the way it supplies its new chips. Here&#x2019;s what that could mean for revenue.",
+  "summary": "Nvidia 旨在遏制芯片转卖，分析师预计将对 2028 财年造成适度影响。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Nvidia 旨在遏制芯片转卖",
+    "分析师预计将对 2028 财年造成适度影响",
+    "供应链管理策略调整"
+  ],
+  "category": "finance",
+  "tags": [
+    "Nvidia",
+    "芯片供应",
+    "转卖",
+    "财年业绩",
+    "合规"
+  ],
+  "entities": [
+    "NVIDIA",
+    "Nvidia"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-11T22:27:00.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5de6dcd7abb5f4e6",
+  "status": "published"
+}

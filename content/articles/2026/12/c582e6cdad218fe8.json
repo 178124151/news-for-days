@@ -1,0 +1,35 @@
+{
+  "id": "c582e6cdad218fe8",
+  "slug": "alphafold-deepmind",
+  "titleZh": "谷歌发布新版AlphaFold模型",
+  "titleOriginal": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+  "summary": "量子位报道，谷歌新版AlphaFold模型发布，但与DeepMind保持独立运作。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "谷歌发布新版AlphaFold模型",
+    "与DeepMind保持各自独立",
+    "两款语音模型同时发布"
+  ],
+  "category": "ai",
+  "tags": [
+    "AlphaFold",
+    "谷歌",
+    "DeepMind",
+    "AI模型",
+    "生物科技"
+  ],
+  "entities": [
+    "DeepMind",
+    "AlphaFold"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/516661.html",
+  "publishedAt": "2026-12-11T14:12:47.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 45,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "06491db18293bd1d",
+  "status": "published"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "6724f6cb42e105d5",
+  "slug": "huawei-expects-its-2026-business-scale-to-exceed-a-record-15",
+  "titleZh": "华为预计 2026 年业务规模超 1500 亿元，Ascend AI 芯片出货量突破 100 万",
+  "titleOriginal": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations (Bloomberg)",
+  "summary": "华为预计 2026 年业务规模将超过约 1500 亿元人民币。公司表示其 Ascend AI 芯片出货量已突破 100 万台，超出市场预期。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "预计 2026 年业务规模将超过 1500 亿元",
+    "Ascend AI 芯片出货量突破 100 万台",
+    "业绩超出市场预期"
+  ],
+  "category": "tech",
+  "tags": [
+    "华为",
+    "AI 芯片",
+    "业务规模",
+    "产业趋势",
+    "技术突破"
+  ],
+  "entities": [
+    "Huawei",
+    "Ascend AI",
+    "Bloomberg"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261212/p3#a261212p3",
+  "publishedAt": "2026-12-12T06:20:01.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 90,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ee6b3427091cc48b",
+  "status": "published"
+}

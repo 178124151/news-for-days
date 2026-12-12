@@ -1,0 +1,35 @@
+{
+  "id": "613f25e71deca921",
+  "slug": "netflix-x2019-s-world-cup-deal-shows-it-x2019-s-getting-seri",
+  "titleZh": "Netflix 世界杯转播权交易显示体育布局严肃",
+  "titleOriginal": "Netflix&#x2019;s World Cup deal shows it&#x2019;s getting serious about sports, but analysts question the payoff",
+  "summary": "Netflix 至少支付 35 亿美元获取美国男子世界杯转播权。分析师质疑该投入的回报是否合理。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Netflix 至少支付 35 亿美元获取美国男子世界杯转播权",
+    "分析师质疑该投入的回报是否合理",
+    "体育内容布局成为 Netflix 重要方向"
+  ],
+  "category": "finance",
+  "tags": [
+    "Netflix",
+    "体育转播",
+    "世界杯",
+    "内容投资",
+    "媒体竞争"
+  ],
+  "entities": [
+    "Netflix",
+    "World Cup"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-12T01:02:00.000Z",
+  "fetchedAt": "2026-12-12T11:58:53.611Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e686c34f7000d96c",
+  "status": "published"
+}

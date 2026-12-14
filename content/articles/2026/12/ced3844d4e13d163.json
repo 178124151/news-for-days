@@ -1,0 +1,35 @@
+{
+  "id": "ced3844d4e13d163",
+  "slug": "8-k-a-brand-engagement-network-inc-0001838163-filer",
+  "titleZh": "8-K/A - Brand Engagement Network Inc.（0…",
+  "titleOriginal": "8-K/A - Brand Engagement Network Inc. (0001838163) (Filer)",
+  "summary": "提交日期：2026年12月11日 账户编号：0001493152-26-056487 大小：289 KB 项目3.01：退市或未能满足持续上市规则或标准的通知；上市地位的变更",
+  "keyPoints": [
+    "8-K/A - Brand Engagement Network Inc.（0…",
+    "提交日期：2026年12月11日 账户编号：0001493152-26-056…",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "Brand Engagement Network",
+    "Filer",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Brand Engagement Network",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226056487/0001493152-26-056487-index.htm",
+  "publishedAt": "2026-12-11T22:29:44.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 35,
+  "readMinutes": 1,
+  "aiProvider": "translate",
+  "aiModel": "mymemory-free",
+  "contentHash": "0559392743cb4929",
+  "status": "published"
+}

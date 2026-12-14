@@ -1,0 +1,36 @@
+{
+  "id": "afeb86281c5509d8",
+  "slug": "gpt-6-3-astra-24-fable-5-2",
+  "titleZh": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+  "titleOriginal": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+  "summary": "奥特曼：OpenAI彻底回来了。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "奥特曼：OpenAI彻底回来了",
+    "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考",
+    "详见原文"
+  ],
+  "category": "ai",
+  "tags": [
+    "GPT",
+    "Astra",
+    "产品发布",
+    "AI",
+    "行业动态"
+  ],
+  "entities": [
+    "GPT",
+    "Astra",
+    "Fable"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/516739.html",
+  "publishedAt": "2026-12-13T03:52:06.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 50,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "d7e058f4f5a59c5f",
+  "status": "published"
+}

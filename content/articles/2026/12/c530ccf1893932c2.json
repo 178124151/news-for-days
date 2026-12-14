@@ -1,0 +1,36 @@
+{
+  "id": "c530ccf1893932c2",
+  "slug": "introducing-gpt-6-3-astra",
+  "titleZh": "隆重推出 GPT‑6.3 Astra",
+  "titleOriginal": "Introducing GPT‑6.3 Astra",
+  "summary": "我们隆重推出GPT‑6.3 Astra，这是我们专为最艰巨的工作打造的全新旗舰模型。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "隆重推出 GPT‑6.3 Astra",
+    "我们隆重推出GPT‑6.3 Astra",
+    "详见原文"
+  ],
+  "category": "ai",
+  "tags": [
+    "GPT",
+    "Introducing GPT",
+    "产品发布",
+    "AI",
+    "行业动态"
+  ],
+  "entities": [
+    "GPT",
+    "Introducing GPT",
+    "Astra"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "publishedAt": "2026-12-11T19:00:00.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 48,
+  "readMinutes": 1,
+  "aiProvider": "translate",
+  "aiModel": "mymemory-free",
+  "contentHash": "b48b8b8a6882c838",
+  "status": "published"
+}

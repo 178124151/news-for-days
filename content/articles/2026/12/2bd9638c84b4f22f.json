@@ -1,0 +1,36 @@
+{
+  "id": "2bd9638c84b4f22f",
+  "slug": "last-minute-revelation-in-lisa-cook-hearing-theres-no-doj-ca",
+  "titleZh": "Lisa Cook听证会最后时刻揭秘：无DOJ案件",
+  "titleOriginal": "Last minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+  "summary": "司法部原计划在Lisa Cook听证会上追诉，但最终未对她提起案件。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "司法部原计划对Lisa Cook提起诉讼",
+    "但最终决定不追究案件",
+    "在听证会前夕作出最后揭秘"
+  ],
+  "category": "finance",
+  "tags": [
+    "Lisa Cook",
+    "司法部",
+    "听证会",
+    "法律",
+    "案件"
+  ],
+  "entities": [
+    "DOJ",
+    "Last",
+    "Lisa Cook"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+  "publishedAt": "2026-12-14T10:00:01.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "fe44c6e8cfa0efed",
+  "status": "published"
+}

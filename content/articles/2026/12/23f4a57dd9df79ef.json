@@ -1,0 +1,34 @@
+{
+  "id": "23f4a57dd9df79ef",
+  "slug": "36-ai-b",
+  "titleZh": "36氪首发丨AI+细胞外囊泡技术平台亿航生物完成B轮融资首关",
+  "titleOriginal": "36氪首发丨AI+细胞外囊泡技术平台「亿航生物」完成B轮融资首关，亳州生命健康产业基金、天图美业领航基金等机构投资",
+  "summary": "AI+细胞外囊泡技术平台亿航生物完成B轮融资首关，由产业资本和知名机构共同投资。融资将用于核心技术平台研发、产能建设、临床管线推进及植物细胞外囊泡领域拓展。公司聚焦创新医疗和中药现代化双轮驱动。",
+  "keyPoints": [
+    "完成B轮融资首关，产业资本和知名机构共同投资",
+    "融资用于核心技术平台研发、产能建设及临床管线推进",
+    "聚焦创新医疗和中药现代化双轮驱动格局"
+  ],
+  "category": "tech",
+  "tags": [
+    "亿航生物",
+    "细胞外囊泡",
+    "AI技术",
+    "B轮融资",
+    "中药现代化"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/p/4111748525409799?f=rss",
+  "publishedAt": "2026-12-14T07:47:12.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 70,
+  "readMinutes": 9,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "16f7d92dabae39d3",
+  "status": "published"
+}

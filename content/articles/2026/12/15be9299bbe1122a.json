@@ -1,0 +1,32 @@
+{
+  "id": "15be9299bbe1122a",
+  "slug": "15be9299bbe1122a",
+  "titleZh": "中央财办：优化政策协同营造股市稳定良好环境",
+  "titleOriginal": "中央财办：优化货币、财税、国资、金融监管等相关政策与维护资本市场稳定的协同联动，合力营造股市稳定的良好环境",
+  "summary": "中央财办详解2026年中央经济工作会议精神，强调完善资本市场稳市机制，促进平稳健康发展。要坚持逆周期调节和改革攻坚，增强市场韧性。加力发挥国家队稳市作用，用好结构性货币政策工具，及时阻断外部风险冲击。深化投融资综合改革，加强全链条监管。",
+  "keyPoints": [
+    "完善资本市场稳市机制，促进平稳健康发展",
+    "加力发挥国家队稳市作用，用好结构性货币政策工具",
+    "深化投融资综合改革，加强全链条监管"
+  ],
+  "category": "tech",
+  "tags": [
+    "中央财办",
+    "资本市场稳定",
+    "逆周期调节",
+    "结构性货币政策",
+    "全链条监管"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4111856920561152?f=rss",
+  "publishedAt": "2026-12-14T09:17:09.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "95550556af483770",
+  "status": "published"
+}

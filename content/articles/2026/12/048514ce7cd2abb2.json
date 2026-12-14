@@ -1,0 +1,32 @@
+{
+  "id": "048514ce7cd2abb2",
+  "slug": "36-048514",
+  "titleZh": "清华团队实时理解生理情绪基座模型获亿元融资",
+  "titleOriginal": "36氪首发丨清华团队做实时理解生理与情绪的基座模型，获蚂蚁和英诺领投超亿元融资",
+  "summary": "北京微面科技完成超亿元天使轮融资，蚂蚁集团和英诺天使基金领投。公司研发FacePhys基座模型，通过摄像头非接触式实时感知心率、呼吸、情绪及注意力状态等120余项生理指标，已通过CNAS检测误差在医疗标准范围内。",
+  "keyPoints": [
+    "微面科技获蚂蚁英诺亿元天使轮融资",
+    "FacePhys模型实时非接触感知120余项生理指标",
+    "检测误差均在医疗标准范围内"
+  ],
+  "category": "tech",
+  "tags": [
+    "微面科技",
+    "AI",
+    "生理检测",
+    "融资",
+    "FacePhys"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/p/4111461511071235?f=rss",
+  "publishedAt": "2026-12-14T02:36:30.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 88,
+  "readMinutes": 6,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0df5643fb98e78e6",
+  "status": "published"
+}

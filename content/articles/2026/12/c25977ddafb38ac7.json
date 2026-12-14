@@ -1,0 +1,35 @@
+{
+  "id": "c25977ddafb38ac7",
+  "slug": "uk-says-russia-almost-certainly-behind-energy-cyberattack",
+  "titleZh": "英国指责俄罗斯几乎肯定背后能源网络攻击",
+  "titleOriginal": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+  "summary": "英国政府称一次网络攻击对能源供应影响有限，但‘敌意意图清楚’。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "英国指责俄罗斯背后网络攻击",
+    "能源供应未受威胁",
+    "政府强调敌意意图明确"
+  ],
+  "category": "finance",
+  "tags": [
+    "网络攻击",
+    "英国",
+    "俄罗斯",
+    "能源",
+    "安全"
+  ],
+  "entities": [
+    "UK",
+    "Russia"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+  "publishedAt": "2026-12-14T09:53:41.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "59bad9841b953d38",
+  "status": "published"
+}

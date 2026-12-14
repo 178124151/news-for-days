@@ -1,0 +1,39 @@
+{
+  "id": "4ec917afe2497751",
+  "slug": "atlanta-based-slip-robotics-which-makes-robots-that-load-and",
+  "titleZh": "Atlanta-based Slip Robotics完成6000万美元C轮融资",
+  "titleOriginal": "Atlanta-based Slip Robotics, which makes robots that load and unload trailers, raised a $60M Series C led by Event Horizon, bringing its total funding to ~$105M (Colin Campbell/Axios)",
+  "summary": "Atlanta-based Slip Robotics完成6000万美元C轮融资，由Event Horizon领投，总融资额达1.05亿美元。公司生产装卸拖车机器人，用于物流和供应链自动化。",
+  "keyPoints": [
+    "完成6000万美元C轮融资，总融资额达1.05亿美元",
+    "由Event Horizon领投",
+    "生产装卸拖车机器人，用于物流和供应链自动化"
+  ],
+  "category": "tech",
+  "tags": [
+    "Slip Robotics",
+    "物流机器人",
+    "C轮融资",
+    "Event Horizon",
+    "供应链自动化"
+  ],
+  "entities": [
+    "Atlanta",
+    "Slip Robotics",
+    "Series C",
+    "Event Horizon",
+    "Colin Campbell",
+    "Axios"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261214/p3#a261214p3",
+  "publishedAt": "2026-12-14T05:50:01.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "61a39dab1671e813",
+  "status": "published"
+}

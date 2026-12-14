@@ -1,0 +1,34 @@
+{
+  "id": "19160af9e800082f",
+  "slug": "in-2027-apple-could-launch-smart-glasses-and-so-many-iphones",
+  "titleZh": "2027年苹果或发布智能眼镜和大量iPhone",
+  "titleOriginal": "In 2027, Apple could launch smart glasses and so many iPhones",
+  "summary": "Apple将iPhone发布20周年之际推出多款新产品。材料仅提及2027年可能发布智能眼镜和大量iPhone，未提供具体技术规格或市场影响分析。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Apple将iPhone发布20周年之际推出多款新产品",
+    "2027年可能发布智能眼镜",
+    "将推出大量iPhone新产品"
+  ],
+  "category": "tech",
+  "tags": [
+    "Apple",
+    "智能眼镜",
+    "iPhone",
+    "产品发布",
+    "20周年"
+  ],
+  "entities": [
+    "Apple"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+  "publishedAt": "2026-12-13T21:51:05.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7cb33399154e30bc",
+  "status": "published"
+}

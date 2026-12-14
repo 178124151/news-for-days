@@ -1,0 +1,35 @@
+{
+  "id": "94f3d172d0eb2f39",
+  "slug": "8-k-everli-global-holdings-inc-0002016221-filer",
+  "titleZh": "8-K - Everli Global Holdings Inc.（00020…",
+  "titleOriginal": "8-K - Everli Global Holdings Inc. (0002016221) (Filer)",
+  "summary": "提交日期：2026年12月11日 账户编号：0001213900-26-129013 大小：609 KB 项目1.01：签订重大最终协议 项目2.03：登记人产生直接财务义务或表外安排项下的义务 项目3.02：未登记的权益证券销售 项目9.01：财务报表和附表",
+  "keyPoints": [
+    "8-K - Everli Global Holdings Inc.（00020…",
+    "提交日期：2026年12月11日 账户编号：0001213900-26-129…",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "Everli Global Holdings",
+    "Filer",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Everli Global Holdings",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2016221/000121390026129013/0001213900-26-129013-index.htm",
+  "publishedAt": "2026-12-11T22:28:48.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 35,
+  "readMinutes": 1,
+  "aiProvider": "translate",
+  "aiModel": "mymemory-free",
+  "contentHash": "e2c02e035932a5ae",
+  "status": "published"
+}

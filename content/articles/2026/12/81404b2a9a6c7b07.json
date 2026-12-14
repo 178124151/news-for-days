@@ -1,0 +1,32 @@
+{
+  "id": "81404b2a9a6c7b07",
+  "slug": "60",
+  "titleZh": "韩国央行60年来首次购买本土精炼黄金",
+  "titleOriginal": "韩国央行60年来首次购买本土精炼黄金",
+  "summary": "韩国央行周一购买350公斤本土生产黄金，使黄金储备总量达104.75吨。这是1967年以来首次实物购买本土生产黄金，购买价格按交易时国际金价确定。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "韩国央行自1967年以来首次实物购买本土生产黄金",
+    "黄金储备总量达104.75吨",
+    "购买价格按交易时国际金价确定"
+  ],
+  "category": "tech",
+  "tags": [
+    "韩国央行",
+    "黄金储备",
+    "国际金价",
+    "实物购买",
+    "本土生产"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4111872622135047?f=rss",
+  "publishedAt": "2026-12-14T09:33:07.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b8e236d0df216160",
+  "status": "published"
+}

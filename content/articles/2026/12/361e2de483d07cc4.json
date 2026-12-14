@@ -1,0 +1,38 @@
+{
+  "id": "361e2de483d07cc4",
+  "slug": "open-standardized-reporting-for-the-eu-ai-offices-harmful-ma",
+  "titleZh": "欧盟人工智能办公室有害操纵评估的开放式标准化报告",
+  "titleOriginal": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+  "summary": "欧盟人工智能办公室有害操纵评估的开放式标准化报告。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "欧盟人工智能办公室有害操纵评估的开放式标准化报告",
+    "详见原文",
+    "欧盟人工智能办公室有害操纵评估的开放式标准化报告"
+  ],
+  "category": "ai",
+  "tags": [
+    "EU",
+    "Open",
+    "AI",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "EU",
+    "Open",
+    "Standardized Reporting",
+    "EU AI Office",
+    "Harmful Manipulation Evaluations"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "publishedAt": "2026-12-10T00:00:00.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 38,
+  "readMinutes": 2,
+  "aiProvider": "translate",
+  "aiModel": "mymemory-free",
+  "contentHash": "e179fdd4edf512ea",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "8c635084e30a4774",
+  "slug": "a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-mark",
+  "titleZh": "纳斯达克 100 指数的一种罕见形态自 1990 年以来只在四次熊市中出现过—…",
+  "titleOriginal": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 &#x2014; and now even Apple is showing signs of breakdown",
+  "summary": "纳斯达克 100 指数过去也出现过这种情况——而每次都预示着抛售，发生概率为 100%。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "纳斯达克 100 指数的一种罕见形态自 1990 年以来只在四次熊市中出现过—…",
+    "纳斯达克 100 指数过去也出现过这种情况——而每次都预示着抛售",
+    "详见原文"
+  ],
+  "category": "finance",
+  "tags": [
+    "Apple",
+    "Nasdaq",
+    "金融",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Apple",
+    "Nasdaq"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-14T10:04:00.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 67,
+  "readMinutes": 1,
+  "aiProvider": "pollinations",
+  "aiModel": "gpt-oss-20b（翻译）",
+  "contentHash": "ddbaa0829b1bf908",
+  "status": "published"
+}

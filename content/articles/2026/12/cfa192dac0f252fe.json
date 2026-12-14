@@ -1,0 +1,34 @@
+{
+  "id": "cfa192dac0f252fe",
+  "slug": "phonon-tts-now-speaks-15-languages",
+  "titleZh": "Phonon TTS 现在支持 15 种语言",
+  "titleOriginal": "Phonon TTS now speaks 15 languages",
+  "summary": "Phonon TTS 现在支持 15 种语言。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Phonon TTS 现在支持 15 种语言",
+    "详见原文",
+    "Phonon TTS 现在支持 15 种语言"
+  ],
+  "category": "ai",
+  "tags": [
+    "Phonon TTS",
+    "AI",
+    "行业动态",
+    "每日速览",
+    "全球市场"
+  ],
+  "entities": [
+    "Phonon TTS"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/phonon-15-languages",
+  "publishedAt": "2026-12-10T00:00:00.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 38,
+  "readMinutes": 2,
+  "aiProvider": "translate",
+  "aiModel": "mymemory-free",
+  "contentHash": "09ce04e4ff521265",
+  "status": "published"
+}

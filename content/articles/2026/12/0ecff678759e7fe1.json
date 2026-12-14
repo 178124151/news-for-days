@@ -1,0 +1,34 @@
+{
+  "id": "0ecff678759e7fe1",
+  "slug": "u-s-treasurys-edge-higher-as-investors-weigh-further-rates-h",
+  "titleZh": "美国国债小幅上扬投资者权衡进一步加息",
+  "titleOriginal": "U.S. Treasurys edge higher as investors weigh further rates hikes",
+  "summary": "投资者权衡进一步加息预期，美国国债价格小幅上扬。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "投资者权衡进一步加息预期",
+    "美国国债价格小幅上扬",
+    "市场关注利率走向"
+  ],
+  "category": "finance",
+  "tags": [
+    "国债",
+    "加息",
+    "投资者",
+    "利率",
+    "市场"
+  ],
+  "entities": [
+    "Treasurys"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
+  "publishedAt": "2026-12-14T10:07:37.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 50,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5374e1517c2ceb5d",
+  "status": "published"
+}

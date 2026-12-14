@@ -1,0 +1,35 @@
+{
+  "id": "13e3a86aec75fbac",
+  "slug": "boeing-unveils-order-for-up-to-20-jets-on-the-eve-of-u-s-vie",
+  "titleZh": "波音在美越贸易协定前公布订单",
+  "titleOriginal": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+  "summary": "越南航空公司Sun PhuQuoc在美越贸易协定签署前订购最多20架波音777-9客机。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Sun PhuQuoc订购最多20架波音777-9",
+    "交易在美越贸易协定签署前完成",
+    "属于客机采购订单"
+  ],
+  "category": "finance",
+  "tags": [
+    "波音",
+    "客机",
+    "越南",
+    "贸易",
+    "订单"
+  ],
+  "entities": [
+    "Boeing",
+    "Vietnam"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+  "publishedAt": "2026-12-14T03:13:05.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "956e447389dfcda3",
+  "status": "published"
+}

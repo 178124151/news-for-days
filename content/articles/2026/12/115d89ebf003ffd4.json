@@ -1,0 +1,35 @@
+{
+  "id": "115d89ebf003ffd4",
+  "slug": "be-sure-to-clean-up-your-spf-records-when-moving-hosts",
+  "titleZh": "Be sure to clean up your SPF records when moving hosts",
+  "titleOriginal": "Be sure to clean up your SPF records when moving hosts",
+  "summary": "Article URL: https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/ Comments URL: https://news.ycombinator.com/item?id=50883376 Points: 82 # Comments: 23",
+  "keyPoints": [
+    "Article URL: https://darrelherbst.com/p…",
+    "id=50883376 Points: 82 # Comments: 23",
+    "Be sure to clean up your SPF records wh…"
+  ],
+  "category": "tech",
+  "tags": [
+    "Be",
+    "SPF",
+    "科技",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Be",
+    "SPF"
+  ],
+  "sourceId": "hackernews",
+  "sourceName": "Hacker News",
+  "sourceUrl": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+  "publishedAt": "2026-12-14T00:33:06.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 67,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "99a3f690b1feb894",
+  "status": "published"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "8071d4d71bbe4e7a",
+  "slug": "federal-reserve-board-and-federal-open-market-committee-rele",
+  "titleZh": "美联储理事会和联邦公开市场委员会发布12月8日至9日FOMC会议的经济预测",
+  "titleOriginal": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+  "summary": "美联储理事会和联邦公开市场委员会发布12月8日至9日FOMC会议的经济预测。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "美联储理事会和联邦公开市场委员会发布12月8日至9日FOMC会议的经济预测",
+    "详见原文",
+    "美联储理事会和联邦公开市场委员会发布12月8日至9日FOMC会议的经济预测"
+  ],
+  "category": "policy",
+  "tags": [
+    "Federal Reserve",
+    "Federal Reserve Board",
+    "产品发布",
+    "政策",
+    "行业动态"
+  ],
+  "entities": [
+    "Federal Reserve",
+    "Federal Reserve Board",
+    "Federal Open Market",
+    "December",
+    "FOMC"
+  ],
+  "sourceId": "federalreserve",
+  "sourceName": "美联储",
+  "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+  "publishedAt": "2026-12-09T19:00:00.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 43,
+  "readMinutes": 1,
+  "aiProvider": "translate",
+  "aiModel": "mymemory-free",
+  "contentHash": "50459777cd8f0ba9",
+  "status": "published"
+}

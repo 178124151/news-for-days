@@ -1,0 +1,37 @@
+{
+  "id": "fe18d173c6795a79",
+  "slug": "a-look-at-how-police-use-revelens-ai-to-trace-shell-casings-",
+  "titleZh": "警方如何使用 Revelen 的 AI 在几分钟内追踪弹壳：Revelen 称…",
+  "titleOriginal": "A look at how police use Revelen's AI to trace shell casings in minutes; Revelen says experts verify matches, but critics warn of \"rubber stamping\" results (Aishvarya Kavi/New York Times)",
+  "summary": "Aishvarya Kavi／《纽约时报》：警方如何使用 Revelen 的 AI 在几分钟内追踪弹壳：Revelen 称专家会核实匹配结果，但批评者警告称，结果可能会被“走过场式确认”——一些地方机构正在使用人工智能程序，快速追踪犯罪现场的子弹……",
+  "keyPoints": [
+    "警方如何使用 Revelen 的 AI 在几分钟内追踪弹壳：Revelen 称…",
+    "Aishvarya Kavi／《纽约时报》：警方如何使用 Revelen 的 …",
+    "详见原文"
+  ],
+  "category": "tech",
+  "tags": [
+    "Revelen",
+    "AI",
+    "科技",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Revelen",
+    "AI",
+    "Aishvarya Kavi",
+    "New York Times"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261214/p11#a261214p11",
+  "publishedAt": "2026-12-14T09:25:01.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 67,
+  "readMinutes": 1,
+  "aiProvider": "pollinations",
+  "aiModel": "gpt-oss-20b（翻译）",
+  "contentHash": "91dca0724c72687d",
+  "status": "published"
+}

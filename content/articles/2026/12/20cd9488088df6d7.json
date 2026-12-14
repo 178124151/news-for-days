@@ -1,0 +1,40 @@
+{
+  "id": "20cd9488088df6d7",
+  "slug": "south-korea-a-top-market-for-paid-ai-plans-to-roll-out-free-",
+  "titleZh": "韩国是付费 AI 的重要市场，计划推出免费的国家支持型 AI 服务",
+  "titleOriginal": "South Korea, a top market for paid AI, plans to roll out free, state-backed AI services with SK Telecom, KT, and Kakao, using Kakao and LG AI models (Reuters)",
+  "summary": "路透社：韩国是付费 AI 的重要市场，计划推出免费的国家支持型 AI 服务，由 SK Telecom、KT 和 Kakao 提供，采用 Kakao 和 LG 的 AI 模型——韩国公布了免费政府支持型人工智能服务的详情，该服务将于周二起开放使用……",
+  "keyPoints": [
+    "韩国是付费 AI 的重要市场，计划推出免费的国家支持型 AI 服务",
+    "路透社：韩国是付费 AI 的重要市场，计划推出免费的国家支持型 AI 服务",
+    "详见原文"
+  ],
+  "category": "tech",
+  "tags": [
+    "South Korea",
+    "AI",
+    "模型",
+    "科技",
+    "行业动态"
+  ],
+  "entities": [
+    "South Korea",
+    "AI",
+    "SK Telecom",
+    "KT",
+    "Kakao",
+    "LG AI",
+    "Reuters"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261214/p12#a261214p12",
+  "publishedAt": "2026-12-14T09:35:01.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 67,
+  "readMinutes": 1,
+  "aiProvider": "pollinations",
+  "aiModel": "gpt-oss-20b（翻译）",
+  "contentHash": "8be7bdcc8e4ece99",
+  "status": "published"
+}

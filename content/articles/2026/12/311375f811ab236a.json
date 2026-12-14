@@ -1,0 +1,34 @@
+{
+  "id": "311375f811ab236a",
+  "slug": "2026-ai-311375",
+  "titleZh": "2026年度AI十大趋势发布｜量子位智库",
+  "titleOriginal": "2026年度AI十大趋势发布｜量子位智库",
+  "summary": "如何组织智能成为关键命题。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "如何组织智能成为关键命题",
+    "2026年度AI十大趋势发布｜量子位智库",
+    "详见原文"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "产品发布",
+    "行业动态",
+    "每日速览",
+    "全球市场"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/516918.html",
+  "publishedAt": "2026-12-13T14:40:54.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "c03dc3dd2e553dc0",
+  "status": "published"
+}

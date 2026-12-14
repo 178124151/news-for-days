@@ -1,0 +1,34 @@
+{
+  "id": "91319c2701a68c79",
+  "slug": "meet2027",
+  "titleZh": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+  "titleOriginal": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+  "summary": "量子计算将以“双指数规律”增长。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "量子计算将以“双指数规律”增长",
+    "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@ME…",
+    "详见原文"
+  ],
+  "category": "ai",
+  "tags": [
+    "MEET2027",
+    "芯片",
+    "AI",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "MEET2027"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/516805.html",
+  "publishedAt": "2026-12-13T14:35:32.000Z",
+  "fetchedAt": "2026-12-14T10:09:38.165Z",
+  "importance": 48,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "2ae58fe6ab54d680",
+  "status": "published"
+}

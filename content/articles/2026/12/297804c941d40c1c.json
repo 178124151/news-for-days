@@ -1,0 +1,35 @@
+{
+  "id": "297804c941d40c1c",
+  "slug": "ai-use-is-accelerating-so-is-the-gap-between-companies",
+  "titleZh": "AI使用加速 企业间差距扩大",
+  "titleOriginal": "AI use is accelerating. So is the gap between companies.",
+  "summary": "2026年企业AI使用量，智能体遍布各行业。前沿企业如何使用AI以及如何为2027年的代理型企业做准备。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "企业AI使用量",
+    "行业间差距扩大",
+    "关注2027年代理型企业趋势"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "企业应用",
+    "技术趋势",
+    "智能体",
+    "数字化转型"
+  ],
+  "entities": [
+    "AI",
+    "So"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/enterprise-ai-in-2027",
+  "publishedAt": "2026-12-15T06:00:00.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e541db198ffbb7c1",
+  "status": "published"
+}

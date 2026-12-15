@@ -1,0 +1,35 @@
+{
+  "id": "e1903824426bf3a0",
+  "slug": "gpu-dcu-4g",
+  "titleZh": "海光发布国产高端GPU深算四号",
+  "titleOriginal": "海光发布国产高端GPU深算四号（DCU-4G）",
+  "summary": "海光信息在光合组织2026人工智能创新大会上发布新一代加速芯片深算四号（DCU-4G），面向大模型训练、高通量推理及多智能体协作，新增MXFP4和NVFP4计算能力，AI计算性能实现大幅提升。",
+  "keyPoints": [
+    "海光发布国产高端GPU深算四号（DCU-4G）",
+    "面向大模型训练、高通量推理及多智能体协作",
+    "新增MXFP4和NVFP4计算能力，AI性能大幅提升"
+  ],
+  "category": "tech",
+  "tags": [
+    "海光",
+    "GPU",
+    "国产芯片",
+    "人工智能",
+    "深算四号"
+  ],
+  "entities": [
+    "GPU",
+    "DCU"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4113409743291913?f=rss",
+  "publishedAt": "2026-12-15T11:36:46.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "74a9a0945e2602fd",
+  "status": "published"
+}

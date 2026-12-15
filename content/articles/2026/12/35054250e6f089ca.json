@@ -1,0 +1,34 @@
+{
+  "id": "35054250e6f089ca",
+  "slug": "pfizer-issues-soft-2027-forecast-expecting-5-billion-hit-fro",
+  "titleZh": "辉瑞发布软2027年预期 因专利到期预计50亿美元损失",
+  "titleOriginal": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+  "summary": "辉瑞预计2027年将因某老产品专利失效而面临约50亿美元的年同比收入下降。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "预计50亿美元收入损失",
+    "因专利到期导致",
+    "影响2027年业绩"
+  ],
+  "category": "finance",
+  "tags": [
+    "辉瑞",
+    "专利",
+    "收入",
+    "药物",
+    "财报预测"
+  ],
+  "entities": [
+    "Pfizer"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+  "publishedAt": "2026-12-15T15:45:20.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "4e5b55e056895073",
+  "status": "published"
+}

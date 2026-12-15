@@ -1,0 +1,35 @@
+{
+  "id": "b0322f4778df8572",
+  "slug": "ash-drives-a-real-robot-arm-from-an-8-gb-jetson-with-skills-",
+  "titleZh": "Ash驱动8GB Jetson真实机械臂 通过仿真学习技能",
+  "titleOriginal": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "summary": "Ash利用8GB显存的Jetson驱动真实机械臂，技能来源于仿真训练。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Jetson驱动真实机械臂",
+    "技能来源仿真学习",
+    "8GB显存配置"
+  ],
+  "category": "ai",
+  "tags": [
+    "机器人",
+    "Jetson",
+    "仿真",
+    "技能学习",
+    "AI硬件"
+  ],
+  "entities": [
+    "Ash",
+    "GB Jetson"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "publishedAt": "2026-12-15T15:47:52.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 60,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7aaba74e184178ac",
+  "status": "published"
+}

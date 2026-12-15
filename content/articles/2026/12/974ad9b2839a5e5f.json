@@ -1,0 +1,36 @@
+{
+  "id": "974ad9b2839a5e5f",
+  "slug": "openai-and-norad-bring-more-holiday-magic-to-norad-tracks-sa",
+  "titleZh": "OpenAI 与 NORAD 联手节日活动",
+  "titleOriginal": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+  "summary": "OpenAI 与 NORAD 合作推出节日工作坊，提供化装 elf、设计玩具或创作节日故事等活动。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "OpenAI 与 NORAD 合作",
+    "提供三种节日活动",
+    "旨在带来节日氛围"
+  ],
+  "category": "ai",
+  "tags": [
+    "OpenAI",
+    "NORAD",
+    "节日",
+    "活动",
+    "合作"
+  ],
+  "entities": [
+    "OpenAI",
+    "NORAD",
+    "NORAD Tracks Santa"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/norad-tracks-santa-2026",
+  "publishedAt": "2026-12-14T20:00:00.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f4104e57b7e0238e",
+  "status": "published"
+}

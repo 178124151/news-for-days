@@ -1,0 +1,35 @@
+{
+  "id": "9f3f19f765fb599f",
+  "slug": "8-k-first-bancorp-nc-0000811589-filer",
+  "titleZh": "FIRST BANCORP 8-K 文件",
+  "titleOriginal": "8-K - FIRST BANCORP /NC/ (0000811589) (Filer)",
+  "summary": "FIRST BANCORP 于 2026-12-15 提交 8-K 文件，涉及其他事项和财务报表展示。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "提交 8-K 文件",
+    "涉及其他事项",
+    "包含财务报表"
+  ],
+  "category": "policy",
+  "tags": [
+    "FIRST BANCORP",
+    "8-K",
+    "SEC",
+    "财务报告"
+  ],
+  "entities": [
+    "FIRST BANCORP",
+    "NC",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/811589/000081158926000167/0000811589-26-000167-index.htm",
+  "publishedAt": "2026-12-15T14:06:45.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3345aa8888b729d6",
+  "status": "published"
+}

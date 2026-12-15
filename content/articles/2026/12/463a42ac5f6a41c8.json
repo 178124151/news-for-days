@@ -1,0 +1,37 @@
+{
+  "id": "463a42ac5f6a41c8",
+  "slug": "nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-fo",
+  "titleZh": "Nvidia 给亚马逊额外 364 天支付芯片费用",
+  "titleOriginal": "Nvidia reportedly gives Amazon extra time to pay billions for chips &#x2014; testing the AI boom",
+  "summary": "据报道，Nvidia 给予亚马逊 364 天的时间支付其图形处理单元的货款，以检测 AI 波动。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Nvidia 延长亚马逊支付期限",
+    "付款期限为 364 天",
+    "旨在测试 AI 市场的持续性"
+  ],
+  "category": "finance",
+  "tags": [
+    "Nvidia",
+    "亚马逊",
+    "芯片",
+    "支付",
+    "AI 市场"
+  ],
+  "entities": [
+    "NVIDIA",
+    "Amazon",
+    "Nvidia",
+    "AI"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-15T15:22:00.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "07a5262387a8f0ed",
+  "status": "published"
+}

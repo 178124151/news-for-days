@@ -1,0 +1,32 @@
+{
+  "id": "07658956d3a44794",
+  "slug": "is-insurance-the-answer",
+  "titleZh": "保险能否解决前沿 AI 风险",
+  "titleOriginal": "Is insurance the answer?",
+  "summary": "OpenAI 资深研究员 Dean Ball 探讨保险公司如何利用独立评估为前沿 AI 代理在研究实验室中失控的风险定价。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Dean Ball 探讨保险定价前沿 AI 风险",
+    "利用独立评估代理失控概率",
+    "聚焦研究实验室内的 AI 代理安全"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI 安全",
+    "保险定价",
+    "风险评估",
+    "前沿 AI",
+    "实验室安全"
+  ],
+  "entities": [],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/is-insurance-the-answer",
+  "publishedAt": "2026-12-14T18:00:00.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5c6553e62ad168c4",
+  "status": "published"
+}

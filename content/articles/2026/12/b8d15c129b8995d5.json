@@ -1,0 +1,37 @@
+{
+  "id": "b8d15c129b8995d5",
+  "slug": "phonon-gets-smaller-open-sourcing-three-text-to-speech-model",
+  "titleZh": "Phonon 模型开源缩小至 22 MB",
+  "titleOriginal": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+  "summary": "Hugging Face 发布三款 Text-to-Speech 模型，总大小从 12 MB 降至 22 MB，体积虽增但仍属轻量级开源方案。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "开源三款 Text-to-Speech 模型",
+    "模型总大小从 12 MB 降至 22 MB",
+    "属于轻量级开源方案"
+  ],
+  "category": "ai",
+  "tags": [
+    "Text-to-Speech",
+    "模型压缩",
+    "开源",
+    "Hugging Face",
+    "轻量级"
+  ],
+  "entities": [
+    "Phonon",
+    "Text",
+    "Speech",
+    "MB"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/phonon-small",
+  "publishedAt": "2026-12-15T00:00:00.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 40,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2ac77fb44458ab5e",
+  "status": "published"
+}

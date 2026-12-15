@@ -1,0 +1,37 @@
+{
+  "id": "03eeab7e7fee3785",
+  "slug": "sources-sequoia-is-raising-billions-of-dollars-for-a-stripe-",
+  "titleZh": "Sequoia 筹集数十亿美元 Stripe 专注续基",
+  "titleOriginal": "Sources: Sequoia is raising billions of dollars for a Stripe-focused continuation fund valuing Stripe at ~$159B to let investors increase or decrease exposure (Axios)",
+  "summary": "据媒体报道，Sequoia Capital 正募集数十亿美元的新基金，专注于 Stripe，估值约 1590 亿美元，旨在让投资者增减持仓。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Sequoia 正募集数十亿美元新基金",
+    "基金聚焦 Stripe 公司",
+    "Stripe 估值约 1590 亿美元"
+  ],
+  "category": "tech",
+  "tags": [
+    "风险投资",
+    "Sequoia",
+    "Stripe",
+    "续基",
+    "估值"
+  ],
+  "entities": [
+    "Sources",
+    "Sequoia",
+    "Stripe",
+    "Axios"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261215/p16#a261215p16",
+  "publishedAt": "2026-12-15T11:55:01.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7e4d6de3c92368d5",
+  "status": "published"
+}

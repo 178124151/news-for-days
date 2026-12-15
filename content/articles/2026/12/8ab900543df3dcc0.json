@@ -1,0 +1,34 @@
+{
+  "id": "8ab900543df3dcc0",
+  "slug": "how-scientists-really-use-ai-according-to-new-data",
+  "titleZh": "科学家真实使用 AI 情况",
+  "titleOriginal": "How scientists really use AI, according to new data",
+  "summary": "Google、Google DeepMind 与 MIT FutureTech 研究显示，科学家利用 AI 节省时间并回答新问题。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "科学家利用 AI 节省时间",
+    "帮助回答新问题",
+    "基于新数据研究"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "科研",
+    "Google",
+    "DeepMind",
+    "MIT"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "publishedAt": "2026-12-15T15:00:00.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "af879c0023b62a64",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "b4630c6f8c34f2dd",
+  "slug": "apple-expands-the-app-stores-business-model-by-letting-devs-",
+  "titleZh": "Apple扩展App Store业务模型",
+  "titleOriginal": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+  "summary": "Apple宣布允许开发者提供群组订阅，旨在通过扩展触达 beyond individual consumers来加速App Store收入增长。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Apple允许开发者提供群组订阅",
+    "旨在通过扩展触达 beyond individual consumers",
+    "加速App Store收入增长"
+  ],
+  "category": "tech",
+  "tags": [
+    "Apple",
+    "App Store",
+    "群组订阅",
+    "业务模型",
+    "收入增长"
+  ],
+  "entities": [
+    "Apple",
+    "App Store"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+  "publishedAt": "2026-12-15T16:07:47.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "338cc7c4990d79a5",
+  "status": "published"
+}

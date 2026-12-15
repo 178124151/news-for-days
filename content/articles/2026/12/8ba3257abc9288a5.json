@@ -1,0 +1,50 @@
+{
+  "id": "8ba3257abc9288a5",
+  "slug": "8-k-federal-home-loan-bank-of-pittsburgh-0001330399-filer",
+  "titleZh": "联邦住房贷款银行匹兹堡分行 8-K 文件",
+  "titleOriginal": "8-K - Federal Home Loan Bank of Pittsburgh (0001330399) (Filer)",
+  "summary": "2026年12月15日提交，涉及直接财务义务或离表账项安排创建及财务报表展项。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "提交时间为2026年12月15日",
+    "涉及直接财务义务创建",
+    "包含财务报表及展项信息"
+  ],
+  "category": "policy",
+  "tags": [
+    "监管文件",
+    "银行",
+    "SEC",
+    "财务报告"
+  ],
+  "entities": [
+    "Federal Home Loan",
+    "Pittsburgh",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1330399/000133039926000180/0001330399-26-000180-index.htm",
+  "publishedAt": "2026-12-15T15:41:11.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 30,
+  "clusterId": "c8ba3257abc9288a5",
+  "alsoCoveredBy": [
+    {
+      "sourceName": "SEC EDGAR 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1331757/000133175726000223/0001331757-26-000223-index.htm"
+    },
+    {
+      "sourceName": "SEC EDGAR 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1325878/000132587826000255/0001325878-26-000255-index.htm"
+    },
+    {
+      "sourceName": "SEC EDGAR 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1331754/000133175426000249/0001331754-26-000249-index.htm"
+    }
+  ],
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "dffc5e96458383ad",
+  "status": "published"
+}

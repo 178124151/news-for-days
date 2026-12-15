@@ -1,0 +1,35 @@
+{
+  "id": "a2255400ebcd43f7",
+  "slug": "wholesale-prices-fell-0-1-in-november-but-core-excluding-foo",
+  "titleZh": "批发价格11月下降0.1% 核心通胀上升0.4%",
+  "titleOriginal": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+  "summary": "批发通胀11月略有下降，但核心通胀（剔除食品和能源）上升。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "批发价格环比下降0.1%",
+    "核心通胀率环比上升0.4%",
+    "在一定程度上缓解消费者压力"
+  ],
+  "category": "finance",
+  "tags": [
+    "通胀",
+    "批发价格",
+    "经济数据",
+    "消费者",
+    "核心通胀"
+  ],
+  "entities": [
+    "Wholesale",
+    "November"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+  "publishedAt": "2026-12-15T15:45:12.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2e0275e3f0bec199",
+  "status": "published"
+}

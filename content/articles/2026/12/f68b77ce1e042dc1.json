@@ -1,0 +1,35 @@
+{
+  "id": "f68b77ce1e042dc1",
+  "slug": "8-k-hometrust-bancshares-inc-0001538263-filer",
+  "titleZh": "HomeTrust Bancshares 8-K 文件",
+  "titleOriginal": "8-K - HomeTrust Bancshares, Inc. (0001538263) (Filer)",
+  "summary": "HomeTrust Bancshares 于 2026-12-15 提交 8-K 文件，涉及员工福利计划交易暂停及财务报表。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "提交 8-K 文件",
+    "暂停员工福利计划交易",
+    "包含财务报表"
+  ],
+  "category": "policy",
+  "tags": [
+    "HomeTrust Bancshares",
+    "8-K",
+    "员工福利",
+    "交易暂停"
+  ],
+  "entities": [
+    "HomeTrust Bancshares",
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1538263/000153826326000125/0001538263-26-000125-index.htm",
+  "publishedAt": "2026-12-15T13:45:12.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7f017025f55a0a5d",
+  "status": "published"
+}

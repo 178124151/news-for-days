@@ -1,0 +1,32 @@
+{
+  "id": "fd56a944e146c899",
+  "slug": "arctic-saw-record-greening-worsening-ocean-acidification-in-",
+  "titleZh": "2026年北极绿化加剧海洋酸化",
+  "titleOriginal": "Arctic saw record greening, worsening ocean acidification in 2026",
+  "summary": "2026年北极报告卡显示，北极变暖速度是全球平均的三倍，导致海洋酸化扩大、 tundra 绿化及冰层消失等问题。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "北极变暖速度为全球三倍",
+    "海洋酸化范围扩大",
+    "tundra 绿化及冰层消失"
+  ],
+  "category": "tech",
+  "tags": [
+    "北极",
+    "气候变化",
+    "环境报告"
+  ],
+  "entities": [
+    "Arctic"
+  ],
+  "sourceId": "arstechnica",
+  "sourceName": "Ars Technica",
+  "sourceUrl": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+  "publishedAt": "2026-12-15T15:33:28.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 85,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "89a29a26515e85ee",
+  "status": "published"
+}

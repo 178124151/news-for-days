@@ -1,0 +1,35 @@
+{
+  "id": "fef6a93b0fd63939",
+  "slug": "sentilink-which-helps-14-of-the-15-largest-us-banks-flag-ide",
+  "titleZh": "SentiLink估值突破10亿美元",
+  "titleOriginal": "SentiLink, which helps 14 of the 15 largest US banks flag identity theft and other fraud, hit a $1B valuation in a $70M secondary sale, up from $430M in 2021 (Jeff Kauflin/Forbes)",
+  "summary": "SentiLink在7000万美元二级交易中估值达10亿美元，较2021年的4.3亿美元上升，服务15家最大美国银行，年化收入突破1亿美元。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "估值从4.3亿美元升至10亿美元",
+    "服务15家最大美国银行",
+    "年化收入突破1亿美元"
+  ],
+  "category": "tech",
+  "tags": [
+    "金融科技",
+    "身份盗窃",
+    "估值"
+  ],
+  "entities": [
+    "SentiLink",
+    "US",
+    "Jeff Kauflin",
+    "Forbes"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261215/p30#a261215p30",
+  "publishedAt": "2026-12-15T16:05:02.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7da5ad516e5bf04a",
+  "status": "published"
+}

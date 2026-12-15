@@ -1,0 +1,34 @@
+{
+  "id": "5bc8321950a4dcfa",
+  "slug": "layoff-and-buyout-packages-are-shrinking-how-workers-can-neg",
+  "titleZh": "裁员和买断包正在缩小：工人如何谈判更好条款",
+  "titleOriginal": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
+  "summary": "公司增加买断使用并减少遣散费，工人需了解谈判现实及可能无法获得的内容。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "公司买断使用增加",
+    "遣散费正在减少",
+    "工人需了解谈判上限"
+  ],
+  "category": "finance",
+  "tags": [
+    "裁员",
+    "买断",
+    "工人权益",
+    "谈判",
+    "职场"
+  ],
+  "entities": [
+    "Layoff"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
+  "publishedAt": "2026-12-15T15:52:18.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d682f6520c725ca5",
+  "status": "published"
+}

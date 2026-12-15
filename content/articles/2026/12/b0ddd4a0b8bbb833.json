@@ -1,0 +1,33 @@
+{
+  "id": "b0ddd4a0b8bbb833",
+  "slug": "3-things-we-learned-from-60-million-ai-interactions",
+  "titleZh": "AI 互动 6000 万数据洞察",
+  "titleOriginal": "3 things we learned from 60 million AI interactions",
+  "summary": "AI 现触及近 80% 职业，但 90% 对话发生在工作之外。最新 ATLAS 数据显示其他趋势。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "AI 触及近 80% 职业",
+    "90% 对话非工作场景",
+    "基于 6000 万互动数据"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "ATLAS 数据",
+    "职场",
+    "互动分析"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "publishedAt": "2026-12-15T14:00:00.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "fca3d1cd5eaeabcc",
+  "status": "published"
+}

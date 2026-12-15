@@ -1,0 +1,32 @@
+{
+  "id": "b43f2003d2beb4cb",
+  "slug": "australian-central-bank-sells-almost-half-its-gold-reserves-",
+  "titleZh": "澳大利亚央行大幅削减黄金持仓",
+  "titleOriginal": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+  "summary": "澳大利亚央行出售近一半黄金储备，标志近30年来首次黄金减持行动，受美元走强影响。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "出售近一半黄金储备",
+    "标志近30年首次大规模减持",
+    "受美元走强影响"
+  ],
+  "category": "finance",
+  "tags": [
+    "央行",
+    "黄金",
+    "外汇储备"
+  ],
+  "entities": [
+    "Australian"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+  "publishedAt": "2026-12-15T12:45:08.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "925bbef3997b58d9",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "a83e276b86e03943",
+  "slug": "building-robust-and-domain-adapted-tabular-foundation-models",
+  "titleZh": "构建鲁棒且领域自适应的表格基础模型",
+  "titleOriginal": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "summary": "文章介绍了构建鲁棒且领域自适应的表格基础模型的研究工作。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "研究聚焦表格基础模型的鲁棒性",
+    "强调领域自适应能力",
+    "旨在提升表格数据处理性能"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "模型",
+    "数据科学",
+    "机器学习",
+    "研究"
+  ],
+  "entities": [
+    "Building Robust",
+    "Domain Adapted Tabular"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "publishedAt": "2026-12-15T15:13:08.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 70,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6a2620cc7e30205c",
+  "status": "published"
+}

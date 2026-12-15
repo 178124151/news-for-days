@@ -1,0 +1,35 @@
+{
+  "id": "1cc9a1dcd4b58586",
+  "slug": "why-oracle-x2019-s-earnings-beat-could-bring-good-news-for-t",
+  "titleZh": "Oracle 业绩超预期，AI 交易或迎好消息",
+  "titleOriginal": "Why Oracle&#x2019;s earnings beat could bring good news for the AI trade",
+  "summary": "Oracle 第二季度财报显示公司正在快速建设和部署数据中心，这被视为 AI 相关业务的积极信号。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Oracle 业绩超出预期",
+    "公司加速建设数据中心",
+    "利好 AI 相关交易"
+  ],
+  "category": "finance",
+  "tags": [
+    "Oracle",
+    "财报",
+    "数据中心",
+    "AI",
+    "业绩"
+  ],
+  "entities": [
+    "Why Oracle",
+    "AI"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-15T15:23:00.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 78,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "481ae7d5ec4420f6",
+  "status": "published"
+}

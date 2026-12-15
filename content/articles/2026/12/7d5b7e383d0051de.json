@@ -1,0 +1,30 @@
+{
+  "id": "7d5b7e383d0051de",
+  "slug": "the-satellite-launch-market-is-broken-how-might-we-fix-it",
+  "titleZh": "卫星发射市场的困境与对策",
+  "titleOriginal": "The satellite launch market is broken—how might we fix it?",
+  "summary": "美国面临发射危机，SpaceX自2028年起停止销售商业Falcon 9发射，Starship车型未广泛提供发射服务，导致卫星运营商担忧发射问题。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "SpaceX停止销售Falcon 9商业发射",
+    "卫星运营商面临发射担忧",
+    "发射市场缺乏接替者"
+  ],
+  "category": "tech",
+  "tags": [
+    "航天",
+    "发射市场",
+    "SpaceX"
+  ],
+  "entities": [],
+  "sourceId": "arstechnica",
+  "sourceName": "Ars Technica",
+  "sourceUrl": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+  "publishedAt": "2026-12-15T14:55:42.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "28049379bb102a89",
+  "status": "published"
+}

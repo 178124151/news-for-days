@@ -1,0 +1,32 @@
+{
+  "id": "cde3c138d5cf98fa",
+  "slug": "cde3c138d5cf98fa",
+  "titleZh": "百曜科技完成连续两轮融资",
+  "titleOriginal": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+  "summary": "2026年12月14日，百曜科技宣布完成连续两轮融资，启动‘登月计划’攻克虚拟细胞三座大山。材料信息有限。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "完成连续两轮融资",
+    "启动‘登月计划’",
+    "攻克虚拟细胞三座大山"
+  ],
+  "category": "ai",
+  "tags": [
+    "百曜科技",
+    "融资",
+    "虚拟细胞",
+    "登月计划",
+    "AI 生物"
+  ],
+  "entities": [],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/517193.html",
+  "publishedAt": "2026-12-14T07:27:50.000Z",
+  "fetchedAt": "2026-12-15T16:11:58.859Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "49b9d258a0dcc26d",
+  "status": "published"
+}

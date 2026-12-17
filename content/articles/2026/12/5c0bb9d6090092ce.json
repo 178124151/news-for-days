@@ -1,0 +1,35 @@
+{
+  "id": "5c0bb9d6090092ce",
+  "slug": "dr-oz-missed-ethics-deadline-sold-hospital-bonds-on-day-of-f",
+  "titleZh": "Dr. Oz 违约伦理截止日期，于联邦资金宣布当天售出医院债券",
+  "titleOriginal": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+  "summary": "Dr. Oz 作为特朗普政府打击联邦医疗保健项目欺诈浪费滥用的主要人物，错过了伦理截止日期，并在联邦资金宣布当天售出医院债券。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "错过伦理截止日期",
+    "于联邦资金宣布当天售出医院债券",
+    "涉及特朗普政府医疗打击行动"
+  ],
+  "category": "finance",
+  "tags": [
+    "Dr. Oz",
+    "伦理争议",
+    "联邦医疗",
+    "债券交易",
+    "政治人物"
+  ],
+  "entities": [
+    "Dr",
+    "Oz"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+  "publishedAt": "2026-12-17T01:39:29.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "99c8e95e7471a7f1",
+  "status": "published"
+}

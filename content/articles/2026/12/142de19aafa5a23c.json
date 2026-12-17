@@ -1,0 +1,35 @@
+{
+  "id": "142de19aafa5a23c",
+  "slug": "europes-major-central-banks-poised-to-follow-the-fed-with-ye",
+  "titleZh": "欧洲主要央行或将跟随美联储年底加息",
+  "titleOriginal": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+  "summary": "市场预计英国央行和欧洲央行将在周四加息25个基点，关键利率将分别升至4.25%和2.75%。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "英国央行和欧洲央行预计将加息",
+    "关键利率将分别升至4.25%和2.75%",
+    "市场预计年内将进一步加息"
+  ],
+  "category": "finance",
+  "tags": [
+    "央行",
+    "利率",
+    "欧洲",
+    "货币政策",
+    "美联储"
+  ],
+  "entities": [
+    "Europe",
+    "Fed"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+  "publishedAt": "2026-12-17T00:01:01.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1b9a33a75eddb3c9",
+  "status": "published"
+}

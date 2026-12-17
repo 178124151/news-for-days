@@ -1,0 +1,32 @@
+{
+  "id": "53c6ee58f157227a",
+  "slug": "this-compact-45w-power-bank-with-two-built-in-cables-is-down",
+  "titleZh": "45W双线充电宝降至30美元",
+  "titleOriginal": "This compact 45W power bank with two built-in cables is down to $30",
+  "summary": "Baseus PicoGo AR11 10000mAh 45W充电宝在亚马逊促销，使用码K9D6WWD后售价29.29美元，为历史最低价。产品配备两条内置USB-C线，支持多种长度调节。",
+  "keyPoints": [
+    "Baseus PicoGo AR11充电宝促销价29.29美元",
+    "配备两条内置可调节USB-C线",
+    "10000mAh容量，支持45W快充"
+  ],
+  "category": "tech",
+  "tags": [
+    "数码配件",
+    "充电宝",
+    "促销",
+    "Amazon",
+    "Baseus"
+  ],
+  "entities": [],
+  "sourceId": "theverge",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+  "publishedAt": "2026-12-16T20:30:00.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 30,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ae7ed67201444734",
+  "status": "published"
+}

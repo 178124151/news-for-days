@@ -1,0 +1,39 @@
+{
+  "id": "e7202b1c607d9f0d",
+  "slug": "meta-launches-muse-video-2-which-can-generate-clips-of-up-to",
+  "titleZh": "Meta发布Muse Video 2和Muse Image 2",
+  "titleOriginal": "Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API (Meta Newsroom)",
+  "summary": "Meta发布Muse Video 2，可生成最长30秒带同步音频的视频片段，并发布Muse Image 2。两款模型现已在Muse平台及Meta Model API中提供。",
+  "keyPoints": [
+    "Muse Video 2可生成最长30秒带音频的视频片段",
+    "Muse Image 2为图像创新模型",
+    "两款模型通过Meta Model API提供服务"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI生成",
+    "视频技术",
+    "Meta平台",
+    "模型发布",
+    "API接口"
+  ],
+  "entities": [
+    "Meta",
+    "Muse Video",
+    "Muse Image",
+    "Muse",
+    "Meta Model API",
+    "Meta Newsroom"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261216/p67#a261216p67",
+  "publishedAt": "2026-12-16T22:50:02.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "49d0def9af7163a4",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "c1097af6ccd6cbae",
+  "slug": "cognition-acquires-zellic-its-second-cyber-acquisition-in-as",
+  "titleZh": "Cognition收购Zellic，完成两个月内第二次收购",
+  "titleOriginal": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+  "summary": "AI编码代理Devin的开发商Cognition收购网络安全初创公司Zellic，以拓展其网络安全产品线。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Cognition收购网络安全初创公司Zellic",
+    "为其AI编码代理Devin拓展安全业务",
+    "两个月内完成第二次收购"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI",
+    "网络安全",
+    "收购",
+    "科技创业",
+    "Devin"
+  ],
+  "entities": [
+    "Cognition",
+    "Zellic"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+  "publishedAt": "2026-12-16T18:00:00.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "9a2605c89e11d079",
+  "status": "published"
+}

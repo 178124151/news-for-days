@@ -1,0 +1,38 @@
+{
+  "id": "923b4a4fb159cb2c",
+  "slug": "anthropic-launches-a-beta-letting-developers-add-claude-as-a",
+  "titleZh": "Anthropic发布Claude插件登录 beta",
+  "titleOriginal": "Anthropic launches a beta letting developers add Claude as a sign-in option for plugins, apps, and websites; Airtable, Vercel, Zapier, and others support it (Claude)",
+  "summary": "Anthropic发布beta版，让开发者可将Claude作为插件、应用和网站的登录选项。Airtable、Vercel、Zapier等平台已支持该功能。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Claude可作为插件登录选项",
+    "支持Airtable、Vercel、Zapier等平台",
+    "开发者可将Claude集成至应用"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI登录",
+    "Anthropic Claude",
+    "插件生态",
+    "开发者工具",
+    "身份验证"
+  ],
+  "entities": [
+    "Anthropic",
+    "Claude",
+    "Airtable",
+    "Vercel",
+    "Zapier"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261216/p60#a261216p60",
+  "publishedAt": "2026-12-16T19:35:00.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2a92e2a94dc9cc09",
+  "status": "published"
+}

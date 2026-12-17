@@ -1,0 +1,32 @@
+{
+  "id": "b9e09e746230010f",
+  "slug": "how-deutsche-telekom-turns-conversation-into-connection",
+  "titleZh": "德意志电信将对话转化连接",
+  "titleOriginal": "How Deutsche Telekom turns conversation into connection",
+  "summary": "德意志电信利用OpenAI模型和Codex构建实时AI翻译功能，用于电话通话，打破语言障碍并加速创新。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "使用OpenAI模型和Codex",
+    "实时AI翻译电话",
+    "突破语言障碍"
+  ],
+  "category": "ai",
+  "tags": [
+    "德意志电信",
+    "OpenAI",
+    "AI翻译"
+  ],
+  "entities": [
+    "How Deutsche Telekom"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "publishedAt": "2026-12-16T00:00:00.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "4946580218b3b9e5",
+  "status": "published"
+}

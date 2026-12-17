@@ -1,0 +1,34 @@
+{
+  "id": "bd379683dfc7f8bd",
+  "slug": "nano-banana-3",
+  "titleZh": "花钱实测完谷歌Nano Banana 3拆图层",
+  "titleOriginal": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+  "summary": "实测发现国产方案在拆图层方面更具竞争力，国产更能打。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "国产方案在拆图层方面更具竞争力",
+    "国产更能打",
+    "实测结果显示国产优势"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "拆图层",
+    "国产",
+    "竞争力",
+    "实测"
+  ],
+  "entities": [
+    "Nano Banana"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/517585.html",
+  "publishedAt": "2026-12-16T10:42:32.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e44659e756be69cd",
+  "status": "published"
+}

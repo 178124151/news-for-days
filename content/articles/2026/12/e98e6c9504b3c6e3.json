@@ -1,0 +1,35 @@
+{
+  "id": "e98e6c9504b3c6e3",
+  "slug": "8-k-autozone-inc-0000866787-filer",
+  "titleZh": "AUTOZONE INC 8-K 文件",
+  "titleOriginal": "8-K - AUTOZONE INC (0000866787) (Filer)",
+  "summary": "AutoZone 提交8-K文件，涉及董事/高管变动、补偿安排及其他事项。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "提交8-K文件",
+    "涉及董事/高管变动",
+    "包含补偿安排及其他事项"
+  ],
+  "category": "policy",
+  "tags": [
+    "8-K文件",
+    "AutoZone",
+    "公司治理",
+    "高管变动",
+    "SEC"
+  ],
+  "entities": [
+    "AUTOZONE INC",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/866787/000117184326008122/0001171843-26-008122-index.htm",
+  "publishedAt": "2026-12-16T22:30:16.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "bed01577620fa65c",
+  "status": "published"
+}

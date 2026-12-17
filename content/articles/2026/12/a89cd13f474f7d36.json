@@ -1,0 +1,35 @@
+{
+  "id": "a89cd13f474f7d36",
+  "slug": "8-k-cytosorbents-corp-0001175151-filer",
+  "titleZh": "Cytosorbents Corp 8-K文件其他事项",
+  "titleOriginal": "8-K - Cytosorbents Corp (0001175151) (Filer)",
+  "summary": "SEC 8-K文件显示，Cytosorbents Corp 于2026年12月16日提交项目8.01相关事项，涉及其他事件披露。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Cytosorbents Corp 于2026年12月16日提交8-K文件",
+    "涉及其他事件披露(Item 8.01)",
+    "文件大小187 KB，AccNo: 0001104659-26-137941"
+  ],
+  "category": "policy",
+  "tags": [
+    "医疗器械",
+    "SEC披露",
+    "2026年12月",
+    "公司事件",
+    "8-K文件"
+  ],
+  "entities": [
+    "Cytosorbents Corp",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926137941/0001104659-26-137941-index.htm",
+  "publishedAt": "2026-12-16T22:26:28.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 25,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "49698e6f930e9813",
+  "status": "published"
+}

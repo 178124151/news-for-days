@@ -1,0 +1,35 @@
+{
+  "id": "c13b34202b99a12f",
+  "slug": "x2018-we-were-basically-flying-blind-x2019-x2014-schwab-cust",
+  "titleZh": "Schab 桌面平台热门平台停摆",
+  "titleOriginal": "&#x2018;We were basically flying blind&#x2019; &#x2014; Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+  "summary": "Schwab 热门交易平台Thinkorswim 遭遇停摆，期权交易者难以管理仓位。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Schwab Thinkorswim 平台停摆",
+    "期权交易者难以管理仓位",
+    "用户反映基本处于盲目状态"
+  ],
+  "category": "finance",
+  "tags": [
+    "交易平台",
+    "停摆",
+    "期权交易",
+    "Schwab",
+    "用户体验"
+  ],
+  "entities": [
+    "Schwab",
+    "Thinkorswim"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-16T23:27:00.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "47ffb2f06f001cef",
+  "status": "published"
+}

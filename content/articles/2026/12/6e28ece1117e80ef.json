@@ -1,0 +1,35 @@
+{
+  "id": "6e28ece1117e80ef",
+  "slug": "ai-moss-live-1-1",
+  "titleZh": "模思智能发布MOSS-Live 1.1全双工实时交互系统",
+  "titleOriginal": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+  "summary": "模思智能发布MOSS-Live 1.1版本，系统实现全双工实时交互，标志着AI迈向持续在线交互新阶段。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "模思智能发布MOSS-Live 1.1版本",
+    "系统实现全双工实时交互功能",
+    "标志AI向持续在线交互发展"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI对话",
+    "实时交互",
+    "模思智能",
+    "MOSS-Live",
+    "技术迭代"
+  ],
+  "entities": [
+    "AI",
+    "MOSS Live"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/517531.html",
+  "publishedAt": "2026-12-16T07:33:27.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "01fc5aa8ea299a39",
+  "status": "published"
+}

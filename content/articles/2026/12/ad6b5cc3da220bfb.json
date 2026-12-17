@@ -1,0 +1,30 @@
+{
+  "id": "ad6b5cc3da220bfb",
+  "slug": "i-retired-at-45-with-5-million-and-no-debt-why-can-i-only-ju",
+  "titleZh": "信息有限",
+  "titleOriginal": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+  "summary": "原文信息有限。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "材料信息不足",
+    "无法提取具体事实",
+    "需要补充原文内容"
+  ],
+  "category": "finance",
+  "tags": [
+    "金融",
+    "生活方式",
+    "信息不足"
+  ],
+  "entities": [],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-17T01:30:00.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e8508491112051cc",
+  "status": "published"
+}

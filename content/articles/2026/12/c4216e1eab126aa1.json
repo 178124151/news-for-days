@@ -1,0 +1,35 @@
+{
+  "id": "c4216e1eab126aa1",
+  "slug": "google-launches-titanium-its-first-dedicated-frontier-cyber-",
+  "titleZh": "Google 发布首款专用前沿网络安全模型",
+  "titleOriginal": "Google launches Titanium, its first dedicated frontier cyber model",
+  "summary": "Google 发布首款专用前沿网络安全模型 Titanium，该模型具备显著能力，曾协助研究人员在关键系统中发现零日漏洞。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "发布首款专用前沿网络安全模型",
+    "具备显著安全能力",
+    "曾协助发现关键系统零日漏洞"
+  ],
+  "category": "tech",
+  "tags": [
+    "Google",
+    "网络安全",
+    "AI模型",
+    "前沿技术",
+    "零日漏洞"
+  ],
+  "entities": [
+    "Google",
+    "Titanium"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "publishedAt": "2026-12-16T22:01:11.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "13b0da98e5039a7d",
+  "status": "published"
+}

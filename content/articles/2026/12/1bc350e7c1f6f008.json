@@ -1,0 +1,32 @@
+{
+  "id": "1bc350e7c1f6f008",
+  "slug": "seedance-2-6",
+  "titleZh": "李连杰已用Seedance 2.6",
+  "titleOriginal": "李连杰，已经在用Seedance 2.6了！",
+  "summary": "李连杰表示已使用Seedance 2.6，该系统基于5年前的芯片运行。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "李连杰使用Seedance 2.6",
+    "系统基于5年前芯片",
+    "运行状态正常"
+  ],
+  "category": "ai",
+  "tags": [
+    "李连杰",
+    "Seedance",
+    "人工智能"
+  ],
+  "entities": [
+    "Seedance"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/517567.html",
+  "publishedAt": "2026-12-16T10:43:47.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "602a6b19f1a58f27",
+  "status": "published"
+}

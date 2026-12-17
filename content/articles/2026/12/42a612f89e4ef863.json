@@ -1,0 +1,35 @@
+{
+  "id": "42a612f89e4ef863",
+  "slug": "senate-passes-bill-banning-chinese-automakers-in-u-s-through",
+  "titleZh": "美国参议院通过法案限制中国汽车",
+  "titleOriginal": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+  "summary": "美国参议院通过法案，限制与中国及其他敌对外国关联的连接车辆和技术，期限至至少2042年。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "参议院通过限制中国关联车辆技术的法案",
+    "法案期限至至少2042年",
+    "针对连接车辆和外国技术的限制"
+  ],
+  "category": "finance",
+  "tags": [
+    "汽车",
+    "科技",
+    "贸易",
+    "美国政治",
+    "中国"
+  ],
+  "entities": [
+    "Senate",
+    "Chinese"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+  "publishedAt": "2026-12-17T00:52:38.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6f5bbc34501aee2d",
+  "status": "published"
+}

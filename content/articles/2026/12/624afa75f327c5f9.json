@@ -1,0 +1,36 @@
+{
+  "id": "624afa75f327c5f9",
+  "slug": "advancing-frontier-cyber-defense-with-gemini-titanium",
+  "titleZh": "推进前沿网络防御",
+  "titleOriginal": "Advancing frontier cyber defense with Gemini Titanium",
+  "summary": "Gemini Titanium 是前沿网络安全模型，具备 state-of-the-art 性能。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Gemini Titanium 网络安全模型",
+    "具备 state-of-the-art 性能",
+    "用于前沿网络防御"
+  ],
+  "category": "ai",
+  "tags": [
+    "网络安全",
+    "Gemini",
+    "AI模型",
+    "网络防御",
+    "前沿技术"
+  ],
+  "entities": [
+    "Gemini",
+    "Advancing",
+    "Gemini Titanium"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "publishedAt": "2026-12-16T16:00:00.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ea51bedffaf790a9",
+  "status": "published"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "426d0015ac991523",
+  "slug": "pushing-the-frontier-of-natural-conversations-with-gemini-li",
+  "titleZh": "Gemini Live 1与Duplex 1自然对话前沿",
+  "titleOriginal": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "summary": "Google DeepMind发布关于Gemini Live 1和Gemini Live Duplex 1的自然对话研究，推进人机交互前沿。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "推进自然对话技术前沿",
+    "涉及Gemini Live 1和Duplex 1两款模型",
+    "聚焦人机交互能力提升"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI研究",
+    "DeepMind",
+    "自然对话",
+    "语音交互",
+    "模型研究"
+  ],
+  "entities": [
+    "Gemini",
+    "Pushing",
+    "Gemini Live",
+    "Gemini Live Duplex"
+  ],
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+  "publishedAt": "2026-12-16T20:03:38.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 70,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "22dd245f2acf4fb3",
+  "status": "published"
+}

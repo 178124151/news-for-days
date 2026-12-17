@@ -1,0 +1,35 @@
+{
+  "id": "b274f631b75044d1",
+  "slug": "hugging-face-memo-series",
+  "titleZh": "Hugging Face Memo Series发布",
+  "titleOriginal": "Hugging Face Memo Series",
+  "summary": "Hugging Face发布Memo Series系列内容，涉及AI社区相关文档或讨论。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Hugging Face发布Memo Series系列",
+    "内容涉及AI社区文档或讨论",
+    "属于社区内容发布"
+  ],
+  "category": "ai",
+  "tags": [
+    "Hugging Face",
+    "AI社区",
+    "Memo Series",
+    "内容发布",
+    "开源"
+  ],
+  "entities": [
+    "Hugging Face",
+    "Hugging Face Memo"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "publishedAt": "2026-12-16T12:20:44.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 40,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "4483a138fd3d7af9",
+  "status": "published"
+}

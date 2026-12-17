@@ -1,0 +1,33 @@
+{
+  "id": "620dd4cd8a62a45f",
+  "slug": "how-brex-is-testing-daybreak-to-speed-up-security-reviews",
+  "titleZh": "Brex测试Daybreak加速安全审查",
+  "titleOriginal": "How Brex is testing Daybreak to speed up security reviews",
+  "summary": "Brex正在应用测试Daybreak于应用安全领域。其信任负责人分享了工程师在早期审查中关于优先处理警报的经验。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Brex测试Daybreak",
+    "用于应用安全",
+    "优先处理警报经验"
+  ],
+  "category": "ai",
+  "tags": [
+    "Brex",
+    "Daybreak",
+    "安全审查"
+  ],
+  "entities": [
+    "How Brex",
+    "Daybreak"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "publishedAt": "2026-12-16T00:00:00.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b04f64e9267b7e98",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "73aa1557b9c6e742",
+  "slug": "uc-berkeley-professor-launches-platform-to-help-academics-pr",
+  "titleZh": "伯克利教授推平台助学术出版抵御 AI 窥探",
+  "titleOriginal": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+  "summary": "伯克利天文学教授 Josh Bloom 推出 AI 友好平台，旨在帮助学术界更快发布论文，并保护作品不被 AI 实验室窥探。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "推出 AI 友好学术出版平台",
+    "帮助学者更快发布论文",
+    "保护作品不被 AI 实验室窥探"
+  ],
+  "category": "tech",
+  "tags": [
+    "学术出版",
+    "AI 平台",
+    "伯克利",
+    "学术保护",
+    "科技伦理"
+  ],
+  "entities": [
+    "UC Berkeley",
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+  "publishedAt": "2026-12-16T20:40:08.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "592f61b15b690060",
+  "status": "published"
+}

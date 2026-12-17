@@ -1,0 +1,38 @@
+{
+  "id": "c4e33d40b4f8ac05",
+  "slug": "google-launches-gemini-live-duplex-1-its-first-full-duplex-m",
+  "titleZh": "Google发布Gemini Live Duplex 1和Gemini Live 1",
+  "titleOriginal": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)",
+  "summary": "Google发布全双工模型Gemini Live Duplex 1，可同时听、看、说；并升级发布Gemini Live 1，基于低延迟音视觉对话基础设施。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Gemini Live Duplex 1为首个全双工语音模型",
+    "可实现同时听、看、说的交互",
+    "Gemini Live 1基于低延迟音视觉对话技术"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI语音",
+    "Google Gemini",
+    "全双工模型",
+    "对话技术",
+    "实时交互"
+  ],
+  "entities": [
+    "Google",
+    "Gemini",
+    "Gemini Live Duplex",
+    "Gemini Live",
+    "Live"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261216/p62#a261216p62",
+  "publishedAt": "2026-12-16T20:35:02.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e455164f5810d083",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "f889bbcf3a0fc4ad",
+  "slug": "8-k-hps-net-lease-income-reit-0002107762-filer",
+  "titleZh": "HPS Net Lease Income REIT 无注册股权发行",
+  "titleOriginal": "8-K - HPS Net Lease Income REIT (0002107762) (Filer)",
+  "summary": "SEC 8-K文件显示，HPS Net Lease Income REIT 于2026年12月16日提交项目3.02和8.01相关事项，涉及无注册股权发行及其他事项。",
+  "keyPoints": [
+    "HPS Net Lease Income REIT 于2026年12月16日提…",
+    "涉及无注册股权发行事项(Item 3.02)",
+    "包含其他事件披露(Item 8.01)"
+  ],
+  "category": "policy",
+  "tags": [
+    "REIT",
+    "股权发行",
+    "SEC披露",
+    "2026年12月",
+    "公司事件"
+  ],
+  "entities": [
+    "HPS Net Lease",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2107762/000119312526499604/0001193125-26-499604-index.htm",
+  "publishedAt": "2026-12-16T22:28:23.000Z",
+  "fetchedAt": "2026-12-17T02:43:06.219Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b1794a5b1ffa30d4",
+  "status": "published"
+}

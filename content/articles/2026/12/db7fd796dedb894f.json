@@ -1,0 +1,38 @@
+{
+  "id": "db7fd796dedb894f",
+  "slug": "thinking-machines-launches-a-free-us-preview-of-inkling-inte",
+  "titleZh": "Thinking Machines发布免费美国预览版Inkling Interaction AI模型",
+  "titleOriginal": "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents (Thinking Machines Lab)",
+  "summary": "Thinking Machines Lab推出Inkling Interaction AI模型免费美国预览版，该模型可实时监听、观看并对话，并能运行工具和代理。",
+  "keyPoints": [
+    "模型具备实时监听、观看和对话能力",
+    "可运行工具和代理功能",
+    "提供免费美国预览版体验"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI模型",
+    "实时交互",
+    "语音对话",
+    "工具集成",
+    "免费预览"
+  ],
+  "entities": [
+    "Thinking Machines",
+    "US",
+    "Inkling Interaction",
+    "AI",
+    "Thinking Machines Lab"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261217/p64#a261217p64",
+  "publishedAt": "2026-12-18T00:25:03.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 72,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c818d9508d119ef6",
+  "status": "published"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "9c77a1b5e0b62915",
+  "slug": "what-artists-taught-us-about-creative-tools-in-2026",
+  "titleZh": "2026年创意工具启示",
+  "titleOriginal": "What artists taught us about creative tools in 2026",
+  "summary": "2026年，电影制作人、音乐人、设计师和策展人展示了对创意工具的需求，总结了4个要点。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "多领域创作者展示工具需求",
+    "总结了2026年的4个关键取舍",
+    "涉及电影、音乐、设计等领域"
+  ],
+  "category": "ai",
+  "tags": [
+    "创意工具",
+    "2026",
+    "艺术",
+    "设计趋势",
+    "AI应用"
+  ],
+  "entities": [],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+  "publishedAt": "2026-12-17T14:00:00.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 50,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "934f0108f7d8bdbd",
+  "status": "published"
+}

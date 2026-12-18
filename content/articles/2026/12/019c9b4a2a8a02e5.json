@@ -1,0 +1,35 @@
+{
+  "id": "019c9b4a2a8a02e5",
+  "slug": "indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetit",
+  "titleZh": "印度深科技野心与VC风险偏好冲突",
+  "titleOriginal": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+  "summary": "2026年印度深科技初创公司获首轮融资数量下降53%，铜头公司募资困难凸显风险偏好与野心的落差。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "印度深科技首轮融资下降53%",
+    "铜头公司募资遇困",
+    "VC风险偏好与深科技野心不匹配"
+  ],
+  "category": "tech",
+  "tags": [
+    "深科技",
+    "印度创业",
+    "融资",
+    "VC",
+    "风险偏好"
+  ],
+  "entities": [
+    "India",
+    "VCs"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+  "publishedAt": "2026-12-18T01:02:00.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e0aab7240ff7b583",
+  "status": "published"
+}

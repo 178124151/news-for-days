@@ -1,0 +1,35 @@
+{
+  "id": "ee706ac258555a12",
+  "slug": "granite-switch-4-1-2-augmenting-frontier-models-with-granite",
+  "titleZh": "Hugging Face发布Granite Switch 4.1.2",
+  "titleOriginal": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "summary": "Hugging Face发布Granite Switch 4.1.2，旨在增强前沿模型能力。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "版本号4.1.2",
+    "旨在增强前沿模型",
+    "发布于Hugging Face"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI模型",
+    "Hugging Face",
+    "Granite Switch",
+    "前沿模型",
+    "发布"
+  ],
+  "entities": [
+    "Granite Switch",
+    "Augmenting Frontier Models"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "publishedAt": "2026-12-17T17:52:43.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 65,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d2e9d0c5cc7bb443",
+  "status": "published"
+}

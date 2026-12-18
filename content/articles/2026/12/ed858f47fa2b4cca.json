@@ -1,0 +1,36 @@
+{
+  "id": "ed858f47fa2b4cca",
+  "slug": "fda-approves-novos-next-generation-obesity-injection-glemway",
+  "titleZh": "FDA批准诺华下一代肥胖注射剂",
+  "titleOriginal": "FDA approves Novo's next-generation obesity injection, Glemway",
+  "summary": "FDA批准了诺华下一代肥胖注射剂Glemway，这是首个结合GLP-1与靶向瘦素通路的产品。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "FDA批准诺华下一代肥胖注射剂",
+    "首个结合GLP-1与靶向瘦素通路的产品",
+    "创新疗法拓展肥胖治疗选择"
+  ],
+  "category": "finance",
+  "tags": [
+    "FDA",
+    "药物审批",
+    "肥胖治疗",
+    "创新药",
+    "诺华"
+  ],
+  "entities": [
+    "FDA",
+    "Novo",
+    "Glemway"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+  "publishedAt": "2026-12-17T23:15:12.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d4b09bb2f82c856a",
+  "status": "published"
+}

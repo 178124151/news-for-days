@@ -1,0 +1,35 @@
+{
+  "id": "f904ee67c3edb2f9",
+  "slug": "federal-reserve-board-invites-comment-on-proposal-to-update-",
+  "titleZh": "联邦储备委员会邀请意见更新银行监管中的20多个固定美元门槛",
+  "titleOriginal": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+  "summary": "联邦储备委员会提议更新其银行监管中20多个固定美元门槛，以反映经济变化并邀请公众评论。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "联邦储备委员会提议更新20多个固定美元门槛",
+    "目的是反映经济变化",
+    "目前正邀请公众提交意见"
+  ],
+  "category": "policy",
+  "tags": [
+    "联邦储备委员会",
+    "银行监管",
+    "门槛更新",
+    "经济政策",
+    "监管改革"
+  ],
+  "entities": [
+    "Federal Reserve",
+    "Federal Reserve Board"
+  ],
+  "sourceId": "federalreserve",
+  "sourceName": "美联储",
+  "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+  "publishedAt": "2026-12-17T20:30:00.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ce2d9738245b23d3",
+  "status": "published"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "a7034b6ff6ad115a",
+  "slug": "sources-several-us-megabanks-suspect-china-and-other-state-a",
+  "titleZh": "多家美国大型银行怀疑中国等国家行为体背后 AI 驱动的银行网络攻击",
+  "titleOriginal": "Sources: several US megabanks suspect China and other state actors are behind many of the AI-fueled cyberattacks on banks, likely seeking financial system intel (Gina Heeb/Wall Street Journal)",
+  "summary": "据《华尔街日报》报道，多家美国大型银行怀疑中国和其他国家行为体背后的许多 AI 驱动网络攻击，可能旨在获取金融系统情报。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "美国大型银行怀疑国家行为体背后 AI 驱动网络攻击",
+    "攻击者可能寻求获取金融系统情报",
+    "事件涉及中国及其他国家行为体"
+  ],
+  "category": "tech",
+  "tags": [
+    "网络安全",
+    "AI 攻击",
+    "金融系统",
+    "国家行为体",
+    "华尔街日报"
+  ],
+  "entities": [
+    "Sources",
+    "US",
+    "China",
+    "AI",
+    "Gina Heeb",
+    "Wall Street Journal"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261217/p65#a261217p65",
+  "publishedAt": "2026-12-18T01:15:01.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ab24e292038d5779",
+  "status": "published"
+}

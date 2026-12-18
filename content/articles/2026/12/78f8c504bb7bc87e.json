@@ -1,0 +1,36 @@
+{
+  "id": "78f8c504bb7bc87e",
+  "slug": "try-the-new-google-finance-app-on-ios-for-real-time-market-d",
+  "titleZh": "Google Finance iOS版上线",
+  "titleOriginal": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+  "summary": "Google Finance iOS应用上线，提供实时市场数据和AI洞察，用户可追踪投资组合。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "iOS版Google Finance应用发布",
+    "提供实时市场数据功能",
+    "集成AI洞察功能"
+  ],
+  "category": "ai",
+  "tags": [
+    "金融科技",
+    "iOS应用",
+    "实时数据",
+    "AI洞察",
+    "投资组合"
+  ],
+  "entities": [
+    "Google",
+    "Try",
+    "Google Finance"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "publishedAt": "2026-12-17T17:00:00.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3a3a387770e04cca",
+  "status": "published"
+}

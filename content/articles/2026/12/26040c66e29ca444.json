@@ -1,0 +1,35 @@
+{
+  "id": "26040c66e29ca444",
+  "slug": "adding-segmentation-and-text-free-pointing-to-vllm-for-molmo",
+  "titleZh": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "titleOriginal": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "summary": "Adding segmentation and text-free pointing to vLLM for Molmo 3。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Adding segmentation and text-free point…",
+    "Adding segmentation and text-free point…",
+    "详见原文"
+  ],
+  "category": "ai",
+  "tags": [
+    "Adding",
+    "Molmo",
+    "模型",
+    "AI",
+    "行业动态"
+  ],
+  "entities": [
+    "Adding",
+    "Molmo"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "publishedAt": "2026-12-17T19:24:18.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 61,
+  "readMinutes": 2,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "8d9f827cdcaed561",
+  "status": "published"
+}

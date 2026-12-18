@@ -1,0 +1,36 @@
+{
+  "id": "1a9f5f49a5abf1fc",
+  "slug": "readwise-books-launches-its-all-in-one-alternative-to-kindle",
+  "titleZh": "Readwise Books发布全能替代Kindle和Goodreads应用",
+  "titleOriginal": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+  "summary": "该应用让阅读爱好者可跨电子书、有声书和实体书追踪阅读情况，并提供详细阅读统计和AI工具。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "支持跨电子书、有声书和实体书阅读追踪",
+    "提供详细阅读统计功能",
+    "集成AI工具辅助阅读体验"
+  ],
+  "category": "tech",
+  "tags": [
+    "阅读追踪",
+    "AI工具",
+    "电子书",
+    "有声书",
+    "阅读统计"
+  ],
+  "entities": [
+    "Readwise Books",
+    "Kindle",
+    "Goodreads"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+  "publishedAt": "2026-12-17T16:57:03.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "167f33ca88bd5005",
+  "status": "published"
+}

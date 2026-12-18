@@ -1,0 +1,38 @@
+{
+  "id": "b0eda9d74d97e5d2",
+  "slug": "federal-reserve-board-announces-termination-of-enforcement-a-b0eda9",
+  "titleZh": "联邦储备局终止对人民-马里昂银行的执法行动",
+  "titleOriginal": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+  "summary": "联邦储备局宣布终止对人民-马里昂银行公司和人民银行的执法行动。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "联邦储备局终止执法行动",
+    "涉及人民-马里昂银行公司和人民银行",
+    "属于监管政策类事件"
+  ],
+  "category": "policy",
+  "tags": [
+    "联邦储备局",
+    "执法行动",
+    "人民银行",
+    "监管",
+    "合规"
+  ],
+  "entities": [
+    "Federal Reserve",
+    "Federal Reserve Board",
+    "Peoples Marion Bancorp",
+    "Inc",
+    "The Peoples Bank"
+  ],
+  "sourceId": "federalreserve",
+  "sourceName": "美联储",
+  "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+  "publishedAt": "2026-12-17T16:00:00.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "00f3f5aa2d078eea",
+  "status": "published"
+}

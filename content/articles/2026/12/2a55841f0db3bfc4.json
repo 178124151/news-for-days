@@ -1,0 +1,35 @@
+{
+  "id": "2a55841f0db3bfc4",
+  "slug": "airob-brio",
+  "titleZh": "AIROB消费级四足机器人Brio首次亮相",
+  "titleOriginal": "AIROB消费级四足机器人Brio首次公开亮相",
+  "summary": "赛力斯旗下物理AI品牌AIROB发布消费级四足机器人Brio，首次公开亮相。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "赛力斯旗下品牌AIROB发布产品",
+    "为消费级四足机器人",
+    "首次公开亮相展示"
+  ],
+  "category": "ai",
+  "tags": [
+    "机器人",
+    "AI",
+    "四足机器人",
+    "消费级",
+    "赛力斯"
+  ],
+  "entities": [
+    "AIROB",
+    "Brio"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/517780.html",
+  "publishedAt": "2026-12-17T09:49:46.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "211678f7aa12caf5",
+  "status": "published"
+}

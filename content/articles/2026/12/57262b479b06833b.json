@@ -1,0 +1,35 @@
+{
+  "id": "57262b479b06833b",
+  "slug": "japan-core-inflation-surges-to-highest-in-a-year-as-markets-",
+  "titleZh": "日本核心通胀升至一年最高 市场备受关注",
+  "titleOriginal": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+  "summary": "日本核心通胀升至一年最高水平，市场正准备应对日本央行政策决定。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "日本核心通胀升至一年最高水平",
+    "市场正准备应对日本央行政策决定",
+    "核心通胀指标保持不变"
+  ],
+  "category": "finance",
+  "tags": [
+    "日本",
+    "通胀",
+    "央行",
+    "金融市场",
+    "经济数据"
+  ],
+  "entities": [
+    "Japan",
+    "BOJ"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+  "publishedAt": "2026-12-18T00:00:10.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "fd59995ba9554ac9",
+  "status": "published"
+}

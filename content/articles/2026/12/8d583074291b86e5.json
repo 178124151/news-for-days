@@ -1,0 +1,34 @@
+{
+  "id": "8d583074291b86e5",
+  "slug": "micron-x2019-s-days-of-blowout-earnings-forecasts-may-be-in-",
+  "titleZh": "Micron展望勉强超预期 存储芯片惊喜消退",
+  "titleOriginal": "Micron&#x2019;s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+  "summary": "Micron展望勉强超预期，但市场对其存储芯片业务的惊喜预期已逐渐消退，股价承压。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "展望勉强超预期",
+    "存储芯片惊喜预期消退",
+    "股价面临压力"
+  ],
+  "category": "finance",
+  "tags": [
+    "Micron",
+    "存储芯片",
+    "财报",
+    "半导体",
+    "股价"
+  ],
+  "entities": [
+    "Micron"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-18T01:07:00.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d226c617599cc0c3",
+  "status": "published"
+}

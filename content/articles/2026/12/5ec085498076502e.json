@@ -1,0 +1,34 @@
+{
+  "id": "5ec085498076502e",
+  "slug": "pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-a",
+  "titleZh": "Pocket 称已售出60万装置 备 launches 工作自动化代理",
+  "titleOriginal": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+  "summary": "Pocket 表示已售出60万装置，目前年化营收达2亿美元，较今年早些时候的1亿美元增长。软件占其营收30%至40%。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Pocket 已售出60万装置",
+    "年化营收达2亿美元，较今年早些时候增长",
+    "软件占营收30%至40%"
+  ],
+  "category": "tech",
+  "tags": [
+    "Pocket",
+    "设备销售",
+    "营收增长",
+    "工作自动化",
+    "科技产品"
+  ],
+  "entities": [
+    "Pocket"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+  "publishedAt": "2026-12-17T17:00:00.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0c509e0514ba1a35",
+  "status": "published"
+}

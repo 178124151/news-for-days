@@ -1,0 +1,35 @@
+{
+  "id": "98d75e389b2fc59a",
+  "slug": "deel-faces-backlash-over-a-new-service-that-negotiates-staff",
+  "titleZh": "Deel因新服务引发争议，涉及员工离职谈判及最高7.5万美元成本",
+  "titleOriginal": "Deel faces backlash over a new service that negotiates staff exits and covers up to $75K per worker in settlement and legal costs for employer-of-record clients (CTech)",
+  "summary": "Deel面临舆论反对，该公司推出新服务可谈判员工离职事宜，并最高覆盖每位员工7.5万美元的和解及法律费用。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "提供员工离职谈判服务",
+    "最高覆盖每位员工7.5万美元成本",
+    "针对雇主记录平台客户"
+  ],
+  "category": "tech",
+  "tags": [
+    "HR服务",
+    "员工离职",
+    "法律费用",
+    "雇主记录",
+    "舆论争议"
+  ],
+  "entities": [
+    "Deel",
+    "CTech"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261217/p57#a261217p57",
+  "publishedAt": "2026-12-17T20:45:01.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "8aa79973c0b2881d",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "b5e2fe53f7c239c4",
+  "slug": "nike-x2019-s-earnings-test-wall-street-x2019-s-patience-with",
+  "titleZh": "耐克财报考验华尔街耐心",
+  "titleOriginal": "Nike&#x2019;s earnings test Wall Street&#x2019;s patience with a turnaround that&#x2019;s taking years to manifest",
+  "summary": "耐克财报显示营收再次下滑，特别是大中华区业绩疲软，考验华尔街对其转型的耐心。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "营收再次下滑",
+    "大中华区业绩疲软",
+    "转型进程受考验"
+  ],
+  "category": "finance",
+  "tags": [
+    "耐克",
+    "财报",
+    "转型",
+    "大中华区",
+    "零售"
+  ],
+  "entities": [
+    "Nike",
+    "Wall Street"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-18T01:08:00.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c75f1bf8610cf19d",
+  "status": "published"
+}

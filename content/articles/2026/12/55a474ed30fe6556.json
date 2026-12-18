@@ -1,0 +1,36 @@
+{
+  "id": "55a474ed30fe6556",
+  "slug": "anthropic-announces-new-voice-features-days-after-openais-bu",
+  "titleZh": "Anthropic推出语音新功能",
+  "titleOriginal": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+  "summary": "Anthropic推出\"quick write\"功能，用户可语音输入而非打字，适用于几乎任何电脑应用或网站，并更新语音模式。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "推出quick write语音输入功能",
+    "支持几乎所有应用和网站语音输入",
+    "更新语音模式以增强交互"
+  ],
+  "category": "finance",
+  "tags": [
+    "Anthropic",
+    "语音功能",
+    "AI交互",
+    "quick write",
+    "技术更新"
+  ],
+  "entities": [
+    "OpenAI",
+    "Anthropic",
+    "Skydive"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+  "publishedAt": "2026-12-17T18:01:52.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "dfdfffde0a0c2fc6",
+  "status": "published"
+}

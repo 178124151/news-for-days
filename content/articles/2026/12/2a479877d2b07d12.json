@@ -1,0 +1,35 @@
+{
+  "id": "2a479877d2b07d12",
+  "slug": "thinking-machines-launches-its-real-time-ai-model-in-limited",
+  "titleZh": "Thinking Machines 发布实时 AI 模型有限预览",
+  "titleOriginal": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+  "summary": "Murati领衔的Thinking Machines在经历一段坎坷后，发布了其承诺已久的实时 AI 模型。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Thinking Machines 发布实时 AI 模型",
+    "该模型在有限预览阶段发布",
+    "公司经历一段坎坷后取得小胜"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI",
+    "Thinking Machines",
+    "模型发布",
+    "实时技术",
+    "科技创新"
+  ],
+  "entities": [
+    "Thinking Machines",
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "publishedAt": "2026-12-18T01:32:25.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "11fb32742d66d5c8",
+  "status": "published"
+}

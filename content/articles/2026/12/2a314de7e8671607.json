@@ -1,0 +1,39 @@
+{
+  "id": "2a314de7e8671607",
+  "slug": "fine-tuning-nvidia-nemotron-3-5-decision-for-model-handoff-i",
+  "titleZh": "Nemotron 3.5模型微调决策",
+  "titleOriginal": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+  "summary": "关于Nemotron 3.5模型的微调决策，旨在优化代理模型的模型交接流程。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Nemotron 3.5模型微调",
+    "优化代理模型交接",
+    "模型性能提升"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "大模型",
+    "Nemotron",
+    "微调",
+    "模型交接"
+  ],
+  "entities": [
+    "NVIDIA",
+    "Nvidia",
+    "Fine Tuning NVIDIA",
+    "Decision",
+    "Model Handoff",
+    "Agents"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+  "publishedAt": "2026-12-17T22:51:03.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 40,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "526ef3b9b89cb4da",
+  "status": "published"
+}

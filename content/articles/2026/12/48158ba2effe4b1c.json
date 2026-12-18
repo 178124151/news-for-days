@@ -1,0 +1,35 @@
+{
+  "id": "48158ba2effe4b1c",
+  "slug": "micron-beats-on-earnings-as-revenue-more-than-quadruples-sto",
+  "titleZh": "Micron财报超预期，股价仍下跌",
+  "titleOriginal": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+  "summary": "Micron财报收入超过四倍，受AI需求驱动及内存价格上涨，但股价仍出现下跌。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "收入更 than quadruples",
+    "受AI需求和价格上涨驱动",
+    "股价下跌与财报超预期背离"
+  ],
+  "category": "finance",
+  "tags": [
+    "Micron",
+    "财报",
+    "AI需求",
+    "内存芯片",
+    "股价"
+  ],
+  "entities": [
+    "Micron",
+    "Stock"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+  "publishedAt": "2026-12-17T23:21:06.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b4214383beddce3e",
+  "status": "published"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "d045a01abae3e708",
+  "slug": "omai-ottoplex-f1",
+  "titleZh": "OmAI联汇发布OttoPlex御行F1智飞盒子",
+  "titleOriginal": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+  "summary": "OmAI联汇正式发布OttoPlex御行F1智飞盒子，构筑无人机具身智能通用大脑软硬一体布局。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "发布OttoPlex御行F1智飞盒子",
+    "构筑无人机具身智能布局",
+    "软硬一体方案"
+  ],
+  "category": "ai",
+  "tags": [
+    "无人机",
+    "具身智能",
+    "OttoPlex",
+    "软硬一体",
+    "OmAI联汇"
+  ],
+  "entities": [
+    "OmAI",
+    "OttoPlex",
+    "F1"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/517693.html",
+  "publishedAt": "2026-12-17T06:04:03.000Z",
+  "fetchedAt": "2026-12-18T01:40:11.209Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b4732e86892ccbf6",
+  "status": "published"
+}

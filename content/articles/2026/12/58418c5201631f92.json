@@ -1,0 +1,34 @@
+{
+  "id": "58418c5201631f92",
+  "slug": "anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valua",
+  "titleZh": "Anthropic 股价飙升估值突破万亿美元",
+  "titleOriginal": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+  "summary": "Anthropic 股价上涨，估值突破万亿美元大关。仅有七家美国公司曾达到该市值门槛。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Anthropic 股价上涨估值突破万亿美元",
+    "仅七家美国公司曾达成该市值门槛",
+    "公司估值达历史罕见水平"
+  ],
+  "category": "finance",
+  "tags": [
+    "科技股",
+    "估值",
+    "AI公司",
+    "市值",
+    "股价"
+  ],
+  "entities": [
+    "Anthropic"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-18T23:12:00.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 95,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7cec49b48f70e59a",
+  "status": "published"
+}

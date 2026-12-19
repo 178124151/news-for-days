@@ -1,0 +1,35 @@
+{
+  "id": "ed7d3b5a1592c5b8",
+  "slug": "u-s-soldier-convicted-of-wire-fraud-in-polymarket-bets-case-",
+  "titleZh": "美国士兵在波利市场交易案中被定罪",
+  "titleOriginal": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+  "summary": "CNBC Markets 报道，Gannon Ken Van Dyke 被判定犯有线诈欺罪。他同时被宣告四项与马杜罗突袭交易相关的指控不成立。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "士兵被定罪犯有线诈欺罪",
+    "四项马杜罗突袭交易指控被驳回",
+    "案件涉及波利市场交易"
+  ],
+  "category": "finance",
+  "tags": [
+    "金融",
+    "法律",
+    "波利市场",
+    "美国",
+    "欺诈"
+  ],
+  "entities": [
+    "Polymarket",
+    "Maduro"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+  "publishedAt": "2026-12-18T23:35:23.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6949794a4852acdf",
+  "status": "published"
+}

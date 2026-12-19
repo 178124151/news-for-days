@@ -1,0 +1,35 @@
+{
+  "id": "c21f9c8936e5b3e0",
+  "slug": "8-k-copart-inc-0000900075-filer",
+  "titleZh": "COPART INC 8-K文件披露",
+  "titleOriginal": "8-K - COPART INC (0000900075) (Filer)",
+  "summary": "COPART INC 于2026年12月18日提交8-K文件，涉及进入重大协议、直接财务义务及监管披露等事项。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "COPART INC提交2026年12月18日8-K文件",
+    "涉及进入重大协议及财务义务",
+    "包含监管FD披露和财务报表"
+  ],
+  "category": "policy",
+  "tags": [
+    "COPART",
+    "8-K文件",
+    "公司披露",
+    "监管合规",
+    "财务报告"
+  ],
+  "entities": [
+    "COPART INC",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/900075/000119312526503454/0001193125-26-503454-index.htm",
+  "publishedAt": "2026-12-18T22:29:59.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2abe6c0587404902",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "9d7818ef44e2d4d5",
+  "slug": "meta-rsi",
+  "titleZh": "两位Meta华人大牛仿真RSI创业",
+  "titleOriginal": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+  "summary": "两位Meta华人大牛仿真RSI创业，其中一位创业的机器人《献给爱丽丝》获得超过万点赞。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "两位Meta华人大牛仿真RSI创业",
+    "创业的机器人《献给爱丽丝》获得超过万点赞",
+    "涉及仿真RSI领域创业"
+  ],
+  "category": "ai",
+  "tags": [
+    "Meta",
+    "华人创业",
+    "机器人",
+    "仿真RSI",
+    "AI艺术"
+  ],
+  "entities": [
+    "Meta",
+    "RSI"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/517873.html",
+  "publishedAt": "2026-12-18T09:38:37.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 55,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1843cf924b97d522",
+  "status": "published"
+}

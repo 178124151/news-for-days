@@ -1,0 +1,35 @@
+{
+  "id": "88243b2551bd3a7b",
+  "slug": "how-we-built-intelligent-ui-in-chatgpt",
+  "titleZh": "OpenAI构建ChatGPT智能UI",
+  "titleOriginal": "How we built Intelligent UI in ChatGPT",
+  "summary": "OpenAI介绍如何使用新的响应格式、服务器端编译器、客户端运行时和平台原生渲染器构建ChatGPT的智能UI。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "OpenAI介绍智能UI构建方法",
+    "涉及新响应格式和编译器",
+    "使用平台原生渲染器"
+  ],
+  "category": "ai",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "UI设计",
+    "技术实现",
+    "AI产品"
+  ],
+  "entities": [
+    "ChatGPT",
+    "Intelligent UI"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui",
+  "publishedAt": "2026-12-18T08:00:00.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7f764122372e672b",
+  "status": "published"
+}

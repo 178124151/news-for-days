@@ -1,0 +1,34 @@
+{
+  "id": "bf5d3a091468d4db",
+  "slug": "agent",
+  "titleZh": "对话陈安妮：搞破产了都要做仿生Agent",
+  "titleOriginal": "对话陈安妮：搞破产了都要做仿生Agent",
+  "summary": "对话陈安妮：搞破产了都要做仿生Agent。材料信息有限。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Livo要做仿生大脑",
+    "涉及仿生Agent创业",
+    "创业背景涉及破产"
+  ],
+  "category": "ai",
+  "tags": [
+    "仿生Agent",
+    "创业",
+    "AI大脑",
+    "陈安妮",
+    "科技创新"
+  ],
+  "entities": [
+    "Agent"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/517876.html",
+  "publishedAt": "2026-12-18T09:38:27.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "43c4747966cd7a07",
+  "status": "published"
+}

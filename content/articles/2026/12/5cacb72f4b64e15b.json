@@ -1,0 +1,34 @@
+{
+  "id": "5cacb72f4b64e15b",
+  "slug": "jim-cramers-guide-to-investing-two-lessons-every-investor-sh",
+  "titleZh": "吉姆·克莱默投资指南：每位投资者应学习两课",
+  "titleOriginal": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+  "summary": "CNBC Markets 报道，Jim Cramer 分享了数十年华尔街经验总结的两条投资课程。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Jim Cramer 总结数十年投资经验",
+    "分享两条核心投资课程",
+    "内容来源于 Wall Street 经验"
+  ],
+  "category": "finance",
+  "tags": [
+    "投资",
+    "股市",
+    "CNBC",
+    "克莱머",
+    "理财"
+  ],
+  "entities": [
+    "Jim Cramer"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+  "publishedAt": "2026-12-18T23:14:06.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e0ac8851bdd80471",
+  "status": "published"
+}

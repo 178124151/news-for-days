@@ -1,0 +1,35 @@
+{
+  "id": "0c5aa5a266c7353b",
+  "slug": "why-cybersecurity-stocks-are-a-x2018-contra-ai-trade-x2019-b",
+  "titleZh": "BofA称网络安全股是‘反向AI交易’",
+  "titleOriginal": "Why cybersecurity stocks are a &#x2018;contra-AI trade&#x2019; built to win in almost any scenario, according to BofA",
+  "summary": "分析师指出，无论AI支出加速、平稳还是放缓，网络安全需求均持续存在，因为能够运行的模型始终掌握在攻击者手中。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "网络安全被视为‘反向AI交易’",
+    "无论AI支出如何变动，需求均持续",
+    "模型掌握在攻击者手中驱动需求"
+  ],
+  "category": "finance",
+  "tags": [
+    "网络安全",
+    "AI",
+    "投资策略",
+    "市场分析",
+    "风险"
+  ],
+  "entities": [
+    "AI",
+    "BofA"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-18T22:01:00.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7dbcc7ceae8e7a69",
+  "status": "published"
+}

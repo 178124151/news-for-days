@@ -1,0 +1,36 @@
+{
+  "id": "adf11ea533feba30",
+  "slug": "linux-app-support-fixes-one-of-the-googlebooks-biggest-probl",
+  "titleZh": "Googlebooks 现已支持 Linux 桌面版 Chrome",
+  "titleOriginal": "Linux app support fixes one of the Googlebooks’ biggest problems",
+  "summary": "Googlebooks 早期仅限移动浏览器，缺乏多配置文件等桌面功能。昨日发布 Apps Lab，现可使用 Linux 版 Chrome，支持个人/工作配置文件和扩展程序，提供类似桌面的新标签页体验。",
+  "keyPoints": [
+    "Googlebooks 早期仅支持移动浏览器，缺少桌面功能",
+    "发布 Apps Lab 后可使用 Linux 版 Chrome",
+    "现支持多配置文件、扩展程序和桌面新标签页"
+  ],
+  "category": "tech",
+  "tags": [
+    "Chrome",
+    "Linux",
+    "Googlebooks",
+    "扩展程序",
+    "配置文件"
+  ],
+  "entities": [
+    "Google",
+    "Linux",
+    "Googlebooks"
+  ],
+  "sourceId": "theverge",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+  "publishedAt": "2026-12-18T23:47:42.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "deae5be2e24586d7",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "5847de9b28c5f81e",
+  "slug": "what-colossal-didnt-say-about-its-dire-wolves",
+  "titleZh": "Colossal未提及的灰色地带",
+  "titleOriginal": "What Colossal didn’t say about its dire wolves",
+  "summary": "TechCrunch指出灰狼项目的相关叙事出现裂痕。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "灰狼项目叙事出现问题",
+    "TechCrunch进行了点评",
+    "细节有待进一步说明"
+  ],
+  "category": "tech",
+  "tags": [
+    "Colossal",
+    "灰狼",
+    "项目解读",
+    "科技新闻",
+    "细节不足"
+  ],
+  "entities": [
+    "What Colossal"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+  "publishedAt": "2026-12-19T01:10:18.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0ca90f3b123d7195",
+  "status": "published"
+}

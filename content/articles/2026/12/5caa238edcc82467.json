@@ -1,0 +1,36 @@
+{
+  "id": "5caa238edcc82467",
+  "slug": "google-launches-gemini-helium-ai-model-that-can-cut-coding-c",
+  "titleZh": "Google发布Gemini Helium AI模型降低编码成本",
+  "titleOriginal": "Google launches Gemini Helium AI model that can cut coding costs",
+  "summary": "Google表示其Gemini Helium模型可将部分编码任务成本降低最多30%。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Gemini Helium可降低编码任务成本",
+    "降幅最高可达30%",
+    "Google发布该模型"
+  ],
+  "category": "finance",
+  "tags": [
+    "Google",
+    "AI模型",
+    "编程",
+    "成本降低",
+    "技术创新"
+  ],
+  "entities": [
+    "Google",
+    "Gemini",
+    "Gemini Helium AI"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+  "publishedAt": "2026-12-18T19:20:57.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "00e2a93538eb2aa6",
+  "status": "published"
+}

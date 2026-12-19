@@ -1,0 +1,36 @@
+{
+  "id": "88f5bfc0a828ea1a",
+  "slug": "staying-in-the-loop-measuring-human-oversight-of-agent-media",
+  "titleZh": "OpenAI测量AI研究中人类监督",
+  "titleOriginal": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "summary": "OpenAI测量人类在AI研究中的监督情况，追踪Codex在设计实验时的决策以及研究人员识别的频率。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "OpenAI测量AI研究人类监督",
+    "追踪Codex设计实验的决策",
+    "研究人员识别频率是测量重点"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI监督",
+    "OpenAI",
+    "人类监督",
+    "研究安全",
+    "技术测量"
+  ],
+  "entities": [
+    "Staying",
+    "Measuring",
+    "AI"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
+  "publishedAt": "2026-12-18T11:30:00.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1137685ec3fce4e7",
+  "status": "published"
+}

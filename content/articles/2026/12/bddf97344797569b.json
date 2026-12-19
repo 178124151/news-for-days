@@ -1,0 +1,35 @@
+{
+  "id": "bddf97344797569b",
+  "slug": "sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfo",
+  "titleZh": "Sequoia回报稳健，同行多不如意",
+  "titleOriginal": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+  "summary": "TechCrunch报道风险投资领域中，一家优秀基金并不必然保证后续表现，更换管理者比听起来要困难。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Sequoia基金回报表现突出",
+    "大多数同行基金表现不及",
+    "基金更换过程存在挑战"
+  ],
+  "category": "tech",
+  "tags": [
+    "Sequoia",
+    "风险投资",
+    "基金回报",
+    "同行对比",
+    "行业格局"
+  ],
+  "entities": [
+    "Sequoia",
+    "UC"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+  "publishedAt": "2026-12-18T22:30:13.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "867a22a30b751f05",
+  "status": "published"
+}

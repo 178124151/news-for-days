@@ -1,0 +1,35 @@
+{
+  "id": "5bd559d3620895a8",
+  "slug": "how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work",
+  "titleZh": "Abundance Wealth Counselors利用AI自动化文书工作",
+  "titleOriginal": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+  "summary": "Abundance Wealth Counselors利用AI自动化文书工作，利用Codex等工具构建自定义工具，并利用AI在问题变成问题前发现问题。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "利用AI自动化文书工作",
+    "利用Codex等工具构建自定义工具",
+    "利用AI在问题变成问题前发现问题"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "财富管理",
+    "自动化",
+    "效率提升",
+    "技术应用"
+  ],
+  "entities": [
+    "ChatGPT",
+    "Codex"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+  "publishedAt": "2026-12-18T00:00:00.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "affd9e22d13a8cbb",
+  "status": "published"
+}

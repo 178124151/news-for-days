@@ -1,0 +1,35 @@
+{
+  "id": "3209e34ec0aed726",
+  "slug": "minimax-ai-40",
+  "titleZh": "MiniMax 发布金融 AI 终极考卷",
+  "titleOriginal": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+  "summary": "量子位报道，大Bench理论被验证。MiniMax 组织 40 位专家联手共创金融 AI 考卷。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "MiniMax 发布金融 AI 考卷",
+    "大Bench理论得到验证",
+    "40位专家联手共创"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "金融",
+    "MiniMax",
+    "大Bench",
+    "专家"
+  ],
+  "entities": [
+    "MiniMax",
+    "AI"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/517972.html",
+  "publishedAt": "2026-12-18T13:33:17.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d66731fb8f920d91",
+  "status": "published"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "739e6524ffcf6049",
+  "slug": "8-k-soar-ai-inc-0001853070-filer",
+  "titleZh": "SOAR AI 更换注册会计师",
+  "titleOriginal": "8-K - SOAR AI, Inc. (0001853070) (Filer)",
+  "summary": "SOAR AI, Inc. 于2026年12月18日提交8-K文件，项目4.01涉及注册会计师变更，项目9.01涉及财务报表和展品。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "SOAR AI提交8-K文件",
+    "项目4.01涉及注册会计师变更",
+    "项目9.01涉及财务报表和展品"
+  ],
+  "category": "policy",
+  "tags": [
+    "SEC EDGAR",
+    "8-K",
+    "公司治理",
+    "财务报告",
+    "变更"
+  ],
+  "entities": [
+    "SOAR AI",
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226057509/0001493152-26-057509-index.htm",
+  "publishedAt": "2026-12-18T22:28:42.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 45,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "fcfb0f08b670fd48",
+  "status": "published"
+}

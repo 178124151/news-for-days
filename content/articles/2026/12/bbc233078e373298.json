@@ -1,0 +1,32 @@
+{
+  "id": "bbc233078e373298",
+  "slug": "an-eerie-similarity-to-1929-emerges-as-markets-head-toward-r",
+  "titleZh": "市场出现类似1929的诡异相似性",
+  "titleOriginal": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+  "summary": "CNBC Markets指出市场正朝着历史性的期权到期日发展，出现了与1929年的相似之处。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "市场接近历史性期权到期日",
+    "出现类似1929年的相似性",
+    "行情可能接近记录水平"
+  ],
+  "category": "finance",
+  "tags": [
+    "市场",
+    "期权到期",
+    "1929年相似性",
+    "行情分析",
+    "风险提示"
+  ],
+  "entities": [],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+  "publishedAt": "2026-12-18T15:15:23.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 78,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "411911d3fcc82ef7",
+  "status": "published"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2b5a1efcb2128ad7",
+  "slug": "x2018-this-keeps-me-awake-at-night-x2019-could-rogue-ai-agen",
+  "titleZh": "可能让我夜不能寐：rogue AI代理会空空我的银行账户和积蓄吗？",
+  "titleOriginal": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+  "summary": "文章询问rogue AI代理是否可能通过网络攻击银行和其他机构来窃取资金，而非个人被诈骗。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "关注银行和机构被网络攻击",
+    "非个人被直接诈骗",
+    "探讨AI代理风险"
+  ],
+  "category": "finance",
+  "tags": [
+    "AI安全",
+    "网络安全",
+    "金融风险",
+    "rogue AI"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-18T23:32:00.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6cb974e71633c4b5",
+  "status": "published"
+}

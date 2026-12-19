@@ -1,0 +1,35 @@
+{
+  "id": "59a3bc9939b05d6b",
+  "slug": "introducing-gpt-live-1-2-with-full-duplex-video",
+  "titleZh": "OpenAI推出GPT-Live-1.2",
+  "titleOriginal": "Introducing GPT-Live-1.2 with full-duplex video",
+  "summary": "OpenAI推出GPT-Live-1.2，为ChatGPT和OpenAI API带来全双工视频功能，可实时感知共享内容并做出响应。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "GPT-Live-1.2发布全双工视频",
+    "ChatGPT可实时感知共享内容",
+    "支持实时双向交互"
+  ],
+  "category": "ai",
+  "tags": [
+    "OpenAI",
+    "GPT-Live",
+    "视频功能",
+    "API",
+    "实时交互"
+  ],
+  "entities": [
+    "GPT",
+    "Introducing GPT Live"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+  "publishedAt": "2026-12-18T08:00:00.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e5c91db72bcf823e",
+  "status": "published"
+}

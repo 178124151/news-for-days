@@ -1,0 +1,35 @@
+{
+  "id": "d7a9fa2c33f2e5a1",
+  "slug": "rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-th",
+  "titleZh": "火箭报告第9.23期：欧洲可重用计划受阻",
+  "titleOriginal": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+  "summary": "本期回顾本年度发射大事件，包括阿尔忒弥斯二号成功发射及 SpaceX 捕获返回太空的星际飞船。展望 2027 年，Terran R 等新火箭将首飞。Callisto 星际飞船示范器因组件制造延期推迟至 2028 年。欧洲在可重用发射领域进展缓慢。",
+  "keyPoints": [
+    "本年度发射活动丰富，包括阿尔忒弥斯二号等",
+    "展望 2027 年多款新火箭将首飞",
+    "Callisto 示范器因组件问题推迟至 2028 年"
+  ],
+  "category": "tech",
+  "tags": [
+    "火箭",
+    "可重用",
+    "SpaceX",
+    "阿尔忒弥斯",
+    "欧洲"
+  ],
+  "entities": [
+    "Rocket Report",
+    "Europe"
+  ],
+  "sourceId": "arstechnica",
+  "sourceName": "Ars Technica",
+  "sourceUrl": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+  "publishedAt": "2026-12-18T12:00:01.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 70,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7f88b061b4262301",
+  "status": "published"
+}

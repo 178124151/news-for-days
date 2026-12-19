@@ -1,0 +1,35 @@
+{
+  "id": "4f3661a595576792",
+  "slug": "googles-2026-year-in-review-research-breakthroughs-for-the-a",
+  "titleZh": "Google 2026年回顾：代理时代的研究突破",
+  "titleOriginal": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "summary": "Google博客回顾2026年进展，展示进展如何转变人们的工作、创作和解决问题的方式。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Google回顾2026年代理时代进展",
+    "展示工作创作和解决问题的变革",
+    "体现AI在多领域的应用突破"
+  ],
+  "category": "ai",
+  "tags": [
+    "Google",
+    "AI进展",
+    "代理时代",
+    "技术回顾",
+    "应用"
+  ],
+  "entities": [
+    "Google",
+    "Research"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "publishedAt": "2026-12-18T16:00:00.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5fc5a3711242443e",
+  "status": "published"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "4f5141162926b656",
+  "slug": "eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-la",
+  "titleZh": "EFF呼吁谷歌让所有人关闭搜索AI，推出去除AI摘要扩展",
+  "titleOriginal": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+  "summary": "数字权益团体呼吁谷歌让所有人能够关闭搜索AI，并推出了一个免费的浏览器扩展，用于从Google和Bing中去除AI生成的摘要。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "EFF呼吁谷歌让所有人关闭搜索AI",
+    "推出免费浏览器扩展去除AI摘要",
+    "扩展适用于Google和Bing"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI",
+    "搜索",
+    "浏览器扩展",
+    "数字权益",
+    "Google"
+  ],
+  "entities": [
+    "Google",
+    "EFF",
+    "AI",
+    "Search"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+  "publishedAt": "2026-12-18T22:19:44.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a2f106f9b6a4fa13",
+  "status": "published"
+}

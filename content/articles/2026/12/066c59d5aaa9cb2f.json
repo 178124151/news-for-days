@@ -1,0 +1,34 @@
+{
+  "id": "066c59d5aaa9cb2f",
+  "slug": "anthropic-2",
+  "titleZh": "美股三大指数集体收涨，Anthropic市值突破2万亿美元",
+  "titleOriginal": "美股三大指数集体收涨，Anthropic市值突破2万亿美元",
+  "summary": "12月18日收盘，美股三大指数集体上涨，纳指涨1.92%，标普500指数涨1.46%，道指涨1.23%。大型科技股走强，Anthropic涨超12%，总市值突破2万亿美元。热门中概股普涨，小鹏集团涨超6%，蔚来涨超5%。",
+  "keyPoints": [
+    "美股三大指数集体上涨",
+    "Anthropic市值突破2万亿美元",
+    "热门中概股普涨"
+  ],
+  "category": "tech",
+  "tags": [
+    "美股",
+    "Anthropic",
+    "市值",
+    "科技股",
+    "中概股"
+  ],
+  "entities": [
+    "Anthropic"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4118445388828932?f=rss",
+  "publishedAt": "2026-12-19T00:59:17.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ea9917688656c7b5",
+  "status": "published"
+}

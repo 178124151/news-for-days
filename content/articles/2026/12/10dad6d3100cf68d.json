@@ -1,0 +1,35 @@
+{
+  "id": "10dad6d3100cf68d",
+  "slug": "8-k-hess-midstream-lp-0001789832-filer",
+  "titleZh": "Hess Midstream LP 8-K文件",
+  "titleOriginal": "8-K - Hess Midstream LP (0001789832) (Filer)",
+  "summary": "Hess Midstream LP于2026年12月18日提交8-K文件，涉及1.01项进材料协议、1.02项终止协议、2.03项直接财务义务及7.01项FD披露等事项。",
+  "keyPoints": [
+    "Hess Midstream提交8-K文件",
+    "涉及多项材料协议变更",
+    "包含FD披露和财务安排"
+  ],
+  "category": "policy",
+  "tags": [
+    "SEC EDGAR",
+    "8-K",
+    "材料协议",
+    "财务披露",
+    "公司变动"
+  ],
+  "entities": [
+    "Hess Midstream LP",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1789832/000119312526503450/0001193125-26-503450-index.htm",
+  "publishedAt": "2026-12-18T22:27:43.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "cbfa5dc0a7e133aa",
+  "status": "published"
+}

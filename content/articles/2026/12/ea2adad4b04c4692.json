@@ -1,0 +1,35 @@
+{
+  "id": "ea2adad4b04c4692",
+  "slug": "a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-securi",
+  "titleZh": "Martin Casado：不必恐惧AI安全末日",
+  "titleOriginal": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+  "summary": "Andreessen Horowitz核心AI投资者Martin Casado表示，在众多让他担忧的AI问题中，网络安全并非主要恐惧点。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Martin Casado为Andreessen Horowitz投资者",
+    "网络安全不被视为主要AI风险",
+    "他列出了其他让他担忧的AI问题"
+  ],
+  "category": "tech",
+  "tags": [
+    "Andreessen Horowitz",
+    "AI安全",
+    "网络安全",
+    "投资观点",
+    "技术前沿"
+  ],
+  "entities": [
+    "Martin Casado",
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+  "publishedAt": "2026-12-18T23:43:27.000Z",
+  "fetchedAt": "2026-12-19T01:32:29.660Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "47a04384ddcb7c81",
+  "status": "published"
+}

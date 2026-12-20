@@ -1,0 +1,35 @@
+{
+  "id": "b580587b4deee4ac",
+  "slug": "8-k-goldman-sachs-private-credit-corp-0001920145-filer",
+  "titleZh": "8-K - Goldman Sachs Private Credit Corp. (0001920145) (Filer)",
+  "titleOriginal": "8-K - Goldman Sachs Private Credit Corp. (0001920145) (Filer)",
+  "summary": "Filed: 2026-12-18 AccNo: 0001193125-26-503443 Size: 152 KB Item 3.02: Unregistered Sales of Equity Securities Item 7.01: Regulation FD Disclosure Item 8.01: Other Events",
+  "keyPoints": [
+    "Filed: 2026-12-18 AccNo: 0001193125-26-…",
+    "8-K - Goldman Sachs Private Credit Corp…",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "Goldman Sachs Private",
+    "Filer",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Goldman Sachs Private",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1920145/000119312526503443/0001193125-26-503443-index.htm",
+  "publishedAt": "2026-12-18T22:23:02.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 38,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "1749029f3b40b9a5",
+  "status": "published"
+}

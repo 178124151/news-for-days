@@ -1,0 +1,35 @@
+{
+  "id": "0d9bdfd8504f4396",
+  "slug": "review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-a",
+  "titleZh": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+  "titleOriginal": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+  "summary": "导演迪尼斯·维伦纽瓦将《沙丘》系列改编为三部曲，第三部《Dune: Messiah》改编自弗兰克·赫伯特笔下节奏拖沓的小说。导演在保留源材料的同时，巧妙处理了剧情，使电影在 imperfect 的基础上成为更好的作品。",
+  "keyPoints": [
+    "《沙丘》系列完成三部曲，第三部改编自《Dune: Messiah》",
+    "小说节奏拖沓，导演未照搬原著，而是巧妙改编",
+    "电影在 imperfect 基础上成为保罗·艾特瑞德斯的完整故事"
+  ],
+  "category": "tech",
+  "tags": [
+    "电影",
+    "科幻",
+    "迪尼斯·维伦纽瓦",
+    "沙丘三部曲",
+    "改编"
+  ],
+  "entities": [
+    "Review",
+    "With Dune Part"
+  ],
+  "sourceId": "arstechnica",
+  "sourceName": "Ars Technica",
+  "sourceUrl": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+  "publishedAt": "2026-12-19T21:46:30.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 60,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6c03cdaf2842006a",
+  "status": "published"
+}

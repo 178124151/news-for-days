@@ -1,0 +1,35 @@
+{
+  "id": "2a9c2e14c42f7d54",
+  "slug": "gpt-6-3-astra",
+  "titleZh": "GPT-6.3 Astra学会汽修",
+  "titleOriginal": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+  "summary": "量子位报道称GPT-6.3 Astra学会汽修，据称听声就能修车。材料信息有限。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "GPT-6.3 Astra学会汽修",
+    "据称听声即可修车",
+    "材料信息有限"
+  ],
+  "category": "ai",
+  "tags": [
+    "GPT-6.3",
+    "AI汽修",
+    "语音识别",
+    "技术突破",
+    "量子位"
+  ],
+  "entities": [
+    "GPT",
+    "Astra"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/518009.html",
+  "publishedAt": "2026-12-19T15:56:44.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ddb66c4d97806873",
+  "status": "published"
+}

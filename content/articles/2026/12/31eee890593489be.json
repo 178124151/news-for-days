@@ -1,0 +1,32 @@
+{
+  "id": "31eee890593489be",
+  "slug": "31eee890593489be",
+  "titleZh": "正牌官网也会藏“毒”？国家安全部提示",
+  "titleOriginal": "正牌官网也会藏“毒”？国家安全部提示",
+  "summary": "国家安全部微信公众号发文，有攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰银行、Zoom、宜家等178个机构的官网注入了恶意代码。这些网站的服务器并未被攻破，但恶意脚本随着网站正常调用的第三方服务进入用户浏览器。链上交易记录显示，攻击者的钱包已收到多笔加密货币，但有多少银行卡号和登录凭据流向攻击者服务器目前仍不得而知。",
+  "keyPoints": [
+    "利用Optimizely平台漏洞向178机构官网注入恶意代码",
+    "网站服务器未被攻破，恶意脚本通过第三方服务进入浏览器",
+    "攻击者钱包已收到多笔加密货币，涉及银行卡号和登录凭据流向不明"
+  ],
+  "category": "tech",
+  "tags": [
+    "网络安全",
+    "供应链安全",
+    "Optimizely漏洞",
+    "178机构",
+    "恶意代码"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4119863955738887?f=rss",
+  "publishedAt": "2026-12-20T01:02:20.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b6bdcdc32dbe1b25",
+  "status": "published"
+}

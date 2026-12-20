@@ -1,0 +1,35 @@
+{
+  "id": "fa23719b272c6018",
+  "slug": "8-k-aedis-energy-inc-0001883984-filer",
+  "titleZh": "Aedis Energy Inc. 8-K 文件",
+  "titleOriginal": "8-K - Aedis Energy Inc. (0001883984) (Filer)",
+  "summary": "Aedis Energy Inc. 于2026年12月18日提交8-K文件，涉及项目1.01的重大协议、项目2.03的直接财务义务或离表外安排以及项目3.02的未注册股权证券发行。",
+  "keyPoints": [
+    "公司于2026年12月18日提交8-K文件",
+    "涉及重大协议及直接财务义务",
+    "包含未注册股权证券发行信息"
+  ],
+  "category": "policy",
+  "tags": [
+    "Aedis Energy",
+    "8-K文件",
+    "重大协议",
+    "股权证券",
+    "财务义务"
+  ],
+  "entities": [
+    "Aedis Energy Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1883984/000143774926040321/0001437749-26-040321-index.htm",
+  "publishedAt": "2026-12-18T22:26:24.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "59ab87dec766fa2b",
+  "status": "published"
+}

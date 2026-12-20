@@ -1,0 +1,34 @@
+{
+  "id": "0ec48c8a228d37be",
+  "slug": "from-market-rout-to-rally-how-we-navigated-wall-streets-wild",
+  "titleZh": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+  "titleOriginal": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+  "summary": "上周股市波动再次证明，维持充足现金并有纪律在他人抛售时部署资金的价值。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "上周股市波动加剧",
+    "维持充足现金的价值凸显",
+    "有纪律在他人抛售时部署资金"
+  ],
+  "category": "finance",
+  "tags": [
+    "股市",
+    "波动",
+    "现金管理",
+    "投资策略",
+    "Wall Street"
+  ],
+  "entities": [
+    "Wall Street"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+  "publishedAt": "2026-12-19T18:19:58.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "51f816602e2d719c",
+  "status": "published"
+}

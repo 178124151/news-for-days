@@ -1,0 +1,32 @@
+{
+  "id": "7e53724554af9b8f",
+  "slug": "youre-not-a-bad-person-if-you-feel-weird-about-a-friends-big",
+  "titleZh": "朋友大喜你不该感到尴尬",
+  "titleOriginal": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+  "summary": "友情专家Anna Goldfarb分享应对朋友工作成功带来的复杂情绪的建议，认为感到奇怪是正常的。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "感受朋友成功产生奇怪情绪正常",
+    "Anna Goldfarb提供应对建议",
+    "分享处理复杂情绪的方法"
+  ],
+  "category": "finance",
+  "tags": [
+    "人际关系",
+    "职场情绪",
+    "友情",
+    "成功感",
+    "心理疏导"
+  ],
+  "entities": [],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+  "publishedAt": "2026-12-19T15:30:01.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 45,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b583d30f701b1849",
+  "status": "published"
+}

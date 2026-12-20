@@ -1,0 +1,36 @@
+{
+  "id": "d59ce4b31e7bc863",
+  "slug": "how-a-bootleg-console-only-version-of-gta-vi-got-running-on-",
+  "titleZh": "AI助力GTA VI破解PC版运行",
+  "titleOriginal": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+  "summary": "粉丝利用AI技术让GTA VI在PC上运行，因官方尚未发行PC版。分析人士预计对该平台未来销量影响有限。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "粉丝利用AI破解GTA VI PC版运行",
+    "官方尚未发行PC版",
+    "分析人士预计影响有限"
+  ],
+  "category": "finance",
+  "tags": [
+    "GTA VI",
+    "AI破解",
+    "PC版",
+    "游戏销量",
+    "粉丝行为"
+  ],
+  "entities": [
+    "GTA VI",
+    "PCs",
+    "AI"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+  "publishedAt": "2026-12-19T14:59:19.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c15dd0c7a7cd09ab",
+  "status": "published"
+}

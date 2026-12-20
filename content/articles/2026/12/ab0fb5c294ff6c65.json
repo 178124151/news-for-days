@@ -1,0 +1,35 @@
+{
+  "id": "ab0fb5c294ff6c65",
+  "slug": "faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con",
+  "titleZh": "FAA吹哨人称AI rollout让空中交通管制员‘困惑且沮丧’",
+  "titleOriginal": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+  "summary": "联邦航空管理局的一名空中交通管制员表示，SMART系统的‘仓促整合’让同事们‘困惑且沮丧’。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "FAA空中交通管制员对AI工具表示不满",
+    "SMART系统的整合被指仓促",
+    "导致同事‘困惑且沮丧’"
+  ],
+  "category": "tech",
+  "tags": [
+    "FAA",
+    "AI",
+    "空中交通",
+    "SMART系统",
+    "管制员"
+  ],
+  "entities": [
+    "FAA",
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+  "publishedAt": "2026-12-19T20:43:28.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "06e2c3cee8b4526d",
+  "status": "published"
+}

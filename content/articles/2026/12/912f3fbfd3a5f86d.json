@@ -1,0 +1,36 @@
+{
+  "id": "912f3fbfd3a5f86d",
+  "slug": "8-k-kulr-technology-group-inc-0001662684-filer",
+  "titleZh": "8-K - KULR Technology Group, Inc. (0001662684) (Filer)",
+  "titleOriginal": "8-K - KULR Technology Group, Inc. (0001662684) (Filer)",
+  "summary": "Filed: 2026-12-18 AccNo: 0001104659-26-139208 Size: 344 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of…",
+  "keyPoints": [
+    "Filed: 2026-12-18 AccNo: 0001104659-26-…",
+    "8-K - KULR Technology Group, Inc. (0001…",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "KULR Technology Group",
+    "Inc",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "KULR Technology Group",
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926139208/0001104659-26-139208-index.htm",
+  "publishedAt": "2026-12-18T22:25:27.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 38,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "c84d5775f47134bf",
+  "status": "published"
+}

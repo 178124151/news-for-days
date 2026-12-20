@@ -1,0 +1,34 @@
+{
+  "id": "30bc467cf00aa228",
+  "slug": "from-better-models-to-faster-inference-with-etched",
+  "titleZh": "从更好模型到更快推理的 Etched",
+  "titleOriginal": "From better models to faster inference with Etched",
+  "summary": "OpenAI 模型在 Etched 芯片上实现了更快的推理速度。团队在 28 小时内构建并优化了 Kimi-K3 内核，达到该芯片估计性能上限的 97%。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "OpenAI 模型在 Etched 芯片上推理加速",
+    "团队 28 小时优化 Kimi-K3 内核",
+    "达成芯片性能上限 97%"
+  ],
+  "category": "ai",
+  "tags": [
+    "Etched 芯片",
+    "推理加速",
+    "Kimi-K3",
+    "模型优化",
+    "性能上限"
+  ],
+  "entities": [
+    "Etched"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/faster-inference-with-etched",
+  "publishedAt": "2026-12-18T00:00:00.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5874651c437bc813",
+  "status": "published"
+}

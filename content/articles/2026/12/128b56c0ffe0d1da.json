@@ -1,0 +1,37 @@
+{
+  "id": "128b56c0ffe0d1da",
+  "slug": "democrats-disagree-on-how-urgently-to-pursue-key-issues-like",
+  "titleZh": "民主党人就医保等关键议题存在分歧",
+  "titleOriginal": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+  "summary": "近期CNBC调查显示，自认民主党社会主义者与其他民主党选民之间存在政策分歧。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "CNBC调查显示民主党内部政策分歧",
+    "民主党社会主义者与其他民主党选民存在差异",
+    "调查聚焦医保等关键议题"
+  ],
+  "category": "finance",
+  "tags": [
+    "政治",
+    "医保",
+    "民主党",
+    "民调",
+    "政策"
+  ],
+  "entities": [
+    "Democrats",
+    "Medicare",
+    "All",
+    "CNBC"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+  "publishedAt": "2026-12-19T13:00:01.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "93c0a29827b7bdcf",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "a1bd67d3452098ef",
+  "slug": "a-more-helpful-creative-agent-in-google-flow",
+  "titleZh": "Google Flow 中的更有帮助的创意代理",
+  "titleOriginal": "A more helpful creative agent in Google Flow",
+  "summary": "Google Flow 代理进入 AI Ultra 实验预览版，帮助用户在一个工作空间内将简报转化为多镜头完成的成品视频。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Google Flow 代理进入实验预览版",
+    "支持 AI Ultra 用户使用",
+    "可将简报转化为多镜头成品视频"
+  ],
+  "category": "ai",
+  "tags": [
+    "Google Flow",
+    "AI Ultra",
+    "创意代理",
+    "视频生成",
+    "工作空间"
+  ],
+  "entities": [
+    "Google",
+    "Google Flow"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "publishedAt": "2026-12-15T18:00:00.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ca6858f18da2fcbc",
+  "status": "published"
+}

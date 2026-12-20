@@ -1,0 +1,35 @@
+{
+  "id": "a9e79e8ade0e8634",
+  "slug": "perfectted-is-making-ai-everyones-advantage",
+  "titleZh": "PerfectTed 让 AI 成为人人优势",
+  "titleOriginal": "PerfectTed is making AI everyone’s advantage",
+  "summary": "介绍 PerfectTed 如何利用 ChatGPT、Codex 和 OpenAI API 解锁创造力、自动化工作流程，并赋能团队扩大全球 matcha 品牌规模。",
+  "keyPoints": [
+    "PerfectTed 使用 ChatGPT、Codex 及 OpenAI API",
+    "解锁创造力并自动化工作流程",
+    "助力全球 matcha 品牌扩张"
+  ],
+  "category": "ai",
+  "tags": [
+    "PerfectTed",
+    "ChatGPT",
+    "Codex",
+    "OpenAI API",
+    "品牌扩张"
+  ],
+  "entities": [
+    "PerfectTed",
+    "AI"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
+  "publishedAt": "2026-12-17T00:00:00.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 45,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a57cb237cf276679",
+  "status": "published"
+}

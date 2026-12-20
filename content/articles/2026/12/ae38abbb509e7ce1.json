@@ -1,0 +1,32 @@
+{
+  "id": "ae38abbb509e7ce1",
+  "slug": "my-late-mother-promised-me-her-20-000-jewelry-collection-10-",
+  "titleZh": "姐姐索要2万珠宝证明所有权",
+  "titleOriginal": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it&#x2019;s mine.",
+  "summary": "女子称10年前母亲许诺将价值2万珠宝留给自己，现姐姐要求提供证明其为己有。女子称珠宝留在父亲家是个人原因。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "母亲10年前许诺将价值2万珠宝留给其",
+    "姐姐现要求提供所有权证明",
+    "女子称珠宝留在父亲家是个人原因"
+  ],
+  "category": "finance",
+  "tags": [
+    "家族继承",
+    "财产纠纷",
+    "珠宝",
+    "亲属关系",
+    "财产分割"
+  ],
+  "entities": [],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-19T20:00:00.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0775fb4062559b53",
+  "status": "published"
+}

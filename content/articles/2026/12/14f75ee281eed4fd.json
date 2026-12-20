@@ -1,0 +1,34 @@
+{
+  "id": "14f75ee281eed4fd",
+  "slug": "buy-now-pay-later-is-a-x2018-slippery-slope-x2019-for-teens-",
+  "titleZh": "分期付款服务对青少年是‘滑坡’",
+  "titleOriginal": "Buy-now-pay-later is a &#x2018;slippery slope&#x2019; for teens learning to use money",
+  "summary": "报道介绍如何帮助孩子应对普及的消费分期付款借贷。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "分期付款服务被视作青少年金融风险",
+    "报道提供家长教育指引",
+    "聚焦消费分期的普及性问题"
+  ],
+  "category": "finance",
+  "tags": [
+    "金融",
+    "青少年",
+    "消费",
+    "分期付款",
+    "理财教育"
+  ],
+  "entities": [
+    "Buy"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-19T15:00:00.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "955b2c2bf3579f2b",
+  "status": "published"
+}

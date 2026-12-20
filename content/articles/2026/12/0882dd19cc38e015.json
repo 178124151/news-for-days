@@ -1,0 +1,35 @@
+{
+  "id": "0882dd19cc38e015",
+  "slug": "a-ceo-ai",
+  "titleZh": "A社CEO也嘉豪：本可血洗AI圈但我忍住了",
+  "titleOriginal": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+  "summary": "量子位报道，A社CEO也嘉豪表示本可血洗AI圈但忍住了，少赚数十亿美元。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "A社CEO也嘉豪谈及AI圈血洗可能",
+    "表示忍住未进行大规模清洗",
+    "提及少赚数十亿美元的机会成本"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "产业观察",
+    "CEO",
+    "商业决策",
+    "盈利"
+  ],
+  "entities": [
+    "CEO",
+    "AI"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/517999.html",
+  "publishedAt": "2026-12-19T07:39:59.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 70,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d6659ae1744982ba",
+  "status": "published"
+}

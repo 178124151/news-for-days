@@ -1,0 +1,32 @@
+{
+  "id": "1f051726c89e9596",
+  "slug": "5-7",
+  "titleZh": "《复仇者联盟5》票房突破7亿",
+  "titleOriginal": "《复仇者联盟5》票房突破7亿",
+  "summary": "36氪获悉，据灯塔专业版发布的实时数据，截至12月20日0时0分，影片《复仇者联盟5》票房突破7亿。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "《复仇者联盟5》票房突破7亿",
+    "数据来源为灯塔专业版",
+    "截至12月20日0时0分统计"
+  ],
+  "category": "tech",
+  "tags": [
+    "复仇者联盟5",
+    "票房",
+    "灯塔专业版",
+    "电影",
+    "灯塔数据"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4119826550001920?f=rss",
+  "publishedAt": "2026-12-20T00:24:17.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ad1b05d64fde22c3",
+  "status": "published"
+}

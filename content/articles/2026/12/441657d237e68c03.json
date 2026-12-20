@@ -1,0 +1,32 @@
+{
+  "id": "441657d237e68c03",
+  "slug": "3a-1",
+  "titleZh": "清华数学系退学转码做3A",
+  "titleOriginal": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+  "summary": "清华数学系学生退学转向游戏开发，带着1亿元逐梦游戏圈，目标成为死前发财的游戏界梵高。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "清华数学系学生退学转码",
+    "带着1亿元投入游戏圈",
+    "目标成为游戏界梵高"
+  ],
+  "category": "ai",
+  "tags": [
+    "清华退学",
+    "游戏开发",
+    "创业",
+    "3A游戏",
+    "梵高"
+  ],
+  "entities": [],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/518011.html",
+  "publishedAt": "2026-12-19T15:59:08.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "58baeaa96eec289d",
+  "status": "published"
+}

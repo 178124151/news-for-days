@@ -1,0 +1,34 @@
+{
+  "id": "435664c7b601a797",
+  "slug": "wired-headphones-and-digital-cameras-are-topping-wish-lists-",
+  "titleZh": "线控耳机和数码相机再次登顶愿望清单",
+  "titleOriginal": "Wired headphones and digital cameras are topping wish lists again. Why the &#x2018;retro tech&#x2019; comeback is just beginning.",
+  "summary": "市场调研显示78%的Z世代购物者希望收到怀旧屏幕礼物。文章探讨复古科技回潮原因。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "78% Z世代购物者偏好怀旧屏幕礼物",
+    "文章分析复古科技回潮趋势",
+    "聚焦屏幕-free 设备需求"
+  ],
+  "category": "finance",
+  "tags": [
+    "消费",
+    "Z世代",
+    "复古科技",
+    "礼物",
+    "市场趋势"
+  ],
+  "entities": [
+    "Wired"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-19T15:13:00.000Z",
+  "fetchedAt": "2026-12-20T01:20:05.936Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "dd86acf2575373e5",
+  "status": "published"
+}

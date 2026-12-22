@@ -1,0 +1,35 @@
+{
+  "id": "446ffdd3202a17c5",
+  "slug": "gpt-ada-helps-physicists-make-progress-on-decades-old-proble",
+  "titleZh": "GPT-Ada 辅助物理突破",
+  "titleOriginal": "GPT-Ada helps physicists make progress on decades-old problems",
+  "summary": "OpenAI 官方消息称，GPT-Ada 在两篇预印本中帮助物理学家模拟加速宇宙并逼近实时模拟标准模型。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "GPT-Ada 辅助物理建模",
+    "涉及宇宙加速模拟",
+    "进展包括标准模型实时模拟"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI辅助科学",
+    "物理建模",
+    "标准模型",
+    "OpenAI",
+    "预印本"
+  ],
+  "entities": [
+    "GPT",
+    "GPT Ada"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/gpt-ada-physics",
+  "publishedAt": "2026-12-21T06:00:00.000Z",
+  "fetchedAt": "2026-12-22T03:28:38.829Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "bcc3127de1d58b30",
+  "status": "published"
+}

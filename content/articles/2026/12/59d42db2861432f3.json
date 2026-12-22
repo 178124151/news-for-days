@@ -1,0 +1,35 @@
+{
+  "id": "59d42db2861432f3",
+  "slug": "federal-reserve-board-announces-that-its-additional-capital-",
+  "titleZh": "联邦储备局维持大型银行额外资本要求",
+  "titleOriginal": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+  "summary": "联邦储备局宣布，最大最复杂银行的额外资本要求将维持至2027年12月31日，沿用2026级别，直至最终规则生效。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "维持大型银行额外资本要求至2027年底",
+    "沿用2026年级别的要求标准",
+    "等待最终规则修订生效"
+  ],
+  "category": "policy",
+  "tags": [
+    "联邦储备局",
+    "银行资本",
+    "监管政策",
+    "金融稳定"
+  ],
+  "entities": [
+    "Federal Reserve",
+    "Federal Reserve Board",
+    "December"
+  ],
+  "sourceId": "federalreserve",
+  "sourceName": "美联储",
+  "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+  "publishedAt": "2026-12-21T21:00:00.000Z",
+  "fetchedAt": "2026-12-22T03:28:38.829Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "711908e12d28d158",
+  "status": "published"
+}

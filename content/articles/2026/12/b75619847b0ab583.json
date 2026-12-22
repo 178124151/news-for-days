@@ -1,0 +1,35 @@
+{
+  "id": "b75619847b0ab583",
+  "slug": "8-k-boxlight-corp-0001624512-filer",
+  "titleZh": "8-K - Boxlight Corp (0001624512) (Filer)",
+  "titleOriginal": "8-K - Boxlight Corp (0001624512) (Filer)",
+  "summary": "Filed: 2026-12-21 AccNo: 0001437749-26-040494 Size: 262 KB Item 1.01: Entry into a Material Definitive Agreement Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appoint…",
+  "keyPoints": [
+    "Filed: 2026-12-21 AccNo: 0001437749-26-…",
+    "8-K - Boxlight Corp (0001624512) (Filer)",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "Boxlight Corp",
+    "Filer",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Boxlight Corp",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926040494/0001437749-26-040494-index.htm",
+  "publishedAt": "2026-12-21T22:30:06.000Z",
+  "fetchedAt": "2026-12-22T03:28:38.829Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "246a817d95c38092",
+  "status": "published"
+}

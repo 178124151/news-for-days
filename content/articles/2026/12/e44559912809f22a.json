@@ -1,0 +1,37 @@
+{
+  "id": "e44559912809f22a",
+  "slug": "the-us-congress-passes-the-death-bets-act-banning-prediction",
+  "titleZh": "美国国会通过死亡赌注法案",
+  "titleOriginal": "The US Congress passes the Death Bets Act, banning prediction markets from offering bets that depend on someone's death, like war, sending it to Trump's desk (Osmond Chia/BBC)",
+  "summary": "美国国会通过法案，禁止受监管的预测市场提供以他人死亡为依赖的投注，如战争相关市场。法案将提交给特朗普签署。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "禁止预测市场以死亡为依赖的投注",
+    "涵盖战争等相关市场",
+    "法案提交行政部门审批"
+  ],
+  "category": "tech",
+  "tags": [
+    "预测市场",
+    "死亡赌注",
+    "法案立法",
+    "科技监管"
+  ],
+  "entities": [
+    "The US Congress",
+    "Death Bets Act",
+    "Trump",
+    "Osmond Chia",
+    "BBC"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261221/p49#a261221p49",
+  "publishedAt": "2026-12-22T03:10:02.000Z",
+  "fetchedAt": "2026-12-22T03:28:38.829Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "615ee27e4a180bb7",
+  "status": "published"
+}

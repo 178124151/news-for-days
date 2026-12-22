@@ -1,0 +1,41 @@
+{
+  "id": "26daf7660644efea",
+  "slug": "google-launches-antigravity-apps-for-android-and-ios-theyre-",
+  "titleZh": "Google发布Antigravity应用，安卓iOS均有",
+  "titleOriginal": "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland (Ana Maria Constantin/The Next Web)",
+  "summary": "Google推出用于管理AI编码代理的Antigravity应用，现已在安卓和iOS上线。免费用户可在云端运行代理，但该应用目前不在欧洲经济区、英国或瑞士提供。",
+  "keyPoints": [
+    "Antigravity应用现已上线安卓和iOS平台",
+    "支持免费用户在云端运行AI编码代理",
+    "因地区限制暂不提供欧洲经济区、英国及瑞士服务"
+  ],
+  "category": "tech",
+  "tags": [
+    "Google",
+    "AI应用",
+    "安卓iOS",
+    "云服务",
+    "地区限制"
+  ],
+  "entities": [
+    "Google",
+    "Android",
+    "Antigravity",
+    "European Economic Area",
+    "UK",
+    "Switzerland",
+    "Ana Maria Constantin",
+    "The Next Web"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261221/p47#a261221p47",
+  "publishedAt": "2026-12-21T23:55:01.000Z",
+  "fetchedAt": "2026-12-22T03:28:38.829Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "20da184d8afed0c6",
+  "status": "published"
+}

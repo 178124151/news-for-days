@@ -1,0 +1,36 @@
+{
+  "id": "67626c11204e8ab4",
+  "slug": "up-to-4-5x-faster-lfm3-on-laptops-and-phones-with-dflash2-dr",
+  "titleZh": "LFM3 4.5倍速度提升",
+  "titleOriginal": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "summary": "Hugging Face 发布 LFM3，利用 DFlash2 drafters 在笔记本和手机上实现最高 4.5 倍加速。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "LFM3 在移动设备上速度提升",
+    "采用 DFlash2 drafters 技术",
+    "实现最高 4.5 倍加速"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI模型",
+    "加速技术",
+    "移动端",
+    "Hugging Face",
+    "推理速度"
+  ],
+  "entities": [
+    "Up",
+    "LFM3",
+    "DFlash2"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "publishedAt": "2026-12-21T18:12:39.000Z",
+  "fetchedAt": "2026-12-22T03:28:38.829Z",
+  "importance": 70,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a35b808d942dd63e",
+  "status": "published"
+}

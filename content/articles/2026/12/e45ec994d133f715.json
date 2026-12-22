@@ -1,0 +1,36 @@
+{
+  "id": "e45ec994d133f715",
+  "slug": "flash-kimi-k3-2-flash",
+  "titleZh": "月之暗面发布首款Flash模型Kimi K3.2 Flash",
+  "titleOriginal": "月之暗面发布首款Flash模型Kimi K3.2 Flash，适配国产算力",
+  "summary": "月之暗面发布首款Flash模型Kimi K3.2 Flash，适配国产算力。该模型针对日常高频使用场景，在模型能力、推理速度和使用成本间寻求平衡，拥有100万tokens上下文窗口，原生支持图片和视频输入。",
+  "keyPoints": [
+    "发布首款适配国产算力Flash模型",
+    "针对日常高频使用场景优化",
+    "支持图片和视频输入"
+  ],
+  "category": "tech",
+  "tags": [
+    "大模型",
+    "国产算力",
+    "人工智能",
+    "技术发布",
+    "成本优化"
+  ],
+  "entities": [
+    "月之暗面",
+    "Flash",
+    "Kimi K3"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4122763767255041?f=rss",
+  "publishedAt": "2026-12-22T02:12:10.000Z",
+  "fetchedAt": "2026-12-22T03:28:38.829Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b14851ff813f76bc",
+  "status": "published"
+}

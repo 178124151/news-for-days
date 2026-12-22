@@ -1,0 +1,36 @@
+{
+  "id": "95da5f4e5fbce9db",
+  "slug": "amazon-strikes-ai-shopping-deal-with-instinct-ending-ban-on-",
+  "titleZh": "Amazon解除对外部AI代理的禁令",
+  "titleOriginal": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+  "summary": "Amazon与Instinct达成AI购物协议，结束对外部AI代理的访问禁令。此前Amazon曾屏蔽所有外部AI代理访问其站点。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Amazon解除对外部AI代理的访问禁令",
+    "与Instinct达成合作",
+    "标志着电商AI生态开放"
+  ],
+  "category": "finance",
+  "tags": [
+    "Amazon",
+    "AI代理",
+    "电商",
+    "技术合作",
+    "生态开放"
+  ],
+  "entities": [
+    "Amazon",
+    "AI",
+    "Instinct"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+  "publishedAt": "2026-12-22T00:32:05.000Z",
+  "fetchedAt": "2026-12-22T03:28:38.829Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f0c64b7cac9ad557",
+  "status": "published"
+}

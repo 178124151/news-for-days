@@ -1,0 +1,38 @@
+{
+  "id": "35130b6197caef07",
+  "slug": "baltimore-based-apkudo-which-uses-ai-to-grade-used-phones-an",
+  "titleZh": "Apkudo获1.05亿美元融资",
+  "titleOriginal": "Baltimore-based Apkudo, which uses AI to grade used phones and other devices for trade-in programs, announces $105M in funding, after last raising ~$38M in 2023 (Ana-Maria Stanciuc/The Next Web)",
+  "summary": "Baltimore-based Apkudo获1.05亿美元融资，用于AI评估二手手机及设备用于换购计划。日本银行MUFG领投，此前2023年曾获3800万美元融资，本次融资规模近乎三倍。",
+  "keyPoints": [
+    "Apkudo获1.05亿美元融资规模",
+    "日本银行MUFG领投本次融资",
+    "公司专注AI技术评估二手设备换购价值"
+  ],
+  "category": "tech",
+  "tags": [
+    "Apkudo",
+    "AI评估",
+    "二手设备",
+    "融资",
+    "MUFG"
+  ],
+  "entities": [
+    "Baltimore",
+    "Apkudo",
+    "AI",
+    "Ana Maria Stanciuc",
+    "The Next Web"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261221/p46#a261221p46",
+  "publishedAt": "2026-12-21T23:30:00.000Z",
+  "fetchedAt": "2026-12-22T03:28:38.829Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "67d3048b35a3fd4f",
+  "status": "published"
+}

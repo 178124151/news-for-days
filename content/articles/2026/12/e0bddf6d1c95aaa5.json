@@ -1,0 +1,36 @@
+{
+  "id": "e0bddf6d1c95aaa5",
+  "slug": "claude-5-6-gpt-6-3-astra",
+  "titleZh": "Claude 5.6连发两弹编程双超GPT-6.3 Astra",
+  "titleOriginal": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+  "summary": "Claude 5.6连发两弹，编程能力超越GPT-6.3 Astra，重夺基础模型王座，圣诞额度最高。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Claude 5.6编程能力超越GPT-6.3 Astra",
+    "重夺基础模型王座",
+    "圣诞额度最高"
+  ],
+  "category": "ai",
+  "tags": [
+    "Claude 5.6",
+    "GPT-6.3 Astra",
+    "基础模型",
+    "编程能力",
+    "圣诞额度"
+  ],
+  "entities": [
+    "GPT",
+    "Claude",
+    "Astra"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/518477.html",
+  "publishedAt": "2026-12-22T00:34:48.000Z",
+  "fetchedAt": "2026-12-22T03:28:38.829Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "23754f889a27c9c1",
+  "status": "published"
+}

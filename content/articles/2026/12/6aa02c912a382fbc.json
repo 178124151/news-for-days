@@ -1,0 +1,35 @@
+{
+  "id": "6aa02c912a382fbc",
+  "slug": "alphabet-x2019-s-stock-gets-a-much-needed-jolt-from-rapid-fi",
+  "titleZh": "Alphabet股价获AI发布提振",
+  "titleOriginal": "Alphabet&#x2019;s stock gets a much-needed jolt from rapid-fire AI launches",
+  "summary": "Alphabet股价因Gemini Agent及新AI模型发布获得提振，有助于转变2026年 sluggish（低迷）的市场叙事。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Gemini Agent及新AI模型发布提振股价",
+    "有助转变2026年低迷的市场叙事",
+    "快速的AI发布成为股价支撑"
+  ],
+  "category": "finance",
+  "tags": [
+    "Alphabet",
+    "股价",
+    "AI模型",
+    "Gemini Agent",
+    "市场叙事"
+  ],
+  "entities": [
+    "Alphabet",
+    "AI"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-21T21:30:00.000Z",
+  "fetchedAt": "2026-12-22T03:28:38.829Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "daf5c6f9a41fda67",
+  "status": "published"
+}

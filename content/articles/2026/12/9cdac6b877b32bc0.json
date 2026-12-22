@@ -1,0 +1,32 @@
+{
+  "id": "9cdac6b877b32bc0",
+  "slug": "a-9cdac6",
+  "titleZh": "迈科科技完成亿元级A+轮融资",
+  "titleOriginal": "“迈科科技”完成亿元级A+轮融资",
+  "summary": "迈科科技完成亿元级A+轮融资，投资方包括长江长飞激光智造创投、中金榕投新兴产投等。资金将重点用于先进玻璃封装基板研发及生产，布局高算力芯片、超节点交换机等人工智能领域。",
+  "keyPoints": [
+    "完成亿元级A+轮融资",
+    "聚焦先进玻璃封装基板研发",
+    "布局人工智能领域高算力芯片"
+  ],
+  "category": "tech",
+  "tags": [
+    "融资",
+    "先进制造",
+    "人工智能",
+    "半导体",
+    "成都"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4122816540758274?f=rss",
+  "publishedAt": "2026-12-22T03:14:40.000Z",
+  "fetchedAt": "2026-12-22T03:28:38.829Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e29e430cdadeed4a",
+  "status": "published"
+}

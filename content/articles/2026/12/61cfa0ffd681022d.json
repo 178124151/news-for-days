@@ -1,0 +1,32 @@
+{
+  "id": "61cfa0ffd681022d",
+  "slug": "26-98",
+  "titleZh": "魏牌混合固液超充电池上车，26.98万元起",
+  "titleOriginal": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+  "summary": "魏牌新车搭载混合固液超充电池，起售价26.98万元，配备座舱和辅助驾驶各一套VLA系统。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "魏牌新车搭载混合固液超充电池",
+    "起售价26.98万元",
+    "配备座舱和辅助驾驶各一套VLA系统"
+  ],
+  "category": "ai",
+  "tags": [
+    "魏牌",
+    "混合固液超充",
+    "新车发布",
+    "26.98万元",
+    "VLA系统"
+  ],
+  "entities": [],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/518576.html",
+  "publishedAt": "2026-12-22T01:33:20.000Z",
+  "fetchedAt": "2026-12-22T03:28:38.829Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "dc9f6a3658078ff8",
+  "status": "published"
+}

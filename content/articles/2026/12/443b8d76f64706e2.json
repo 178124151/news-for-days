@@ -1,0 +1,32 @@
+{
+  "id": "443b8d76f64706e2",
+  "slug": "i-put-5-000-in-a-529-plan-for-my-nephew-x2014-his-mother-the",
+  "titleZh": "529计划资金被母买狗",
+  "titleOriginal": "I put $5,000 in a 529 plan for my nephew &#x2014; his mother then adopted a $1,000 dog. Do I retaliate?",
+  "summary": "网友在MarketWatch提问，将5000美元存入529大学储蓄计划给外甥，但其母随后花1000美元买狗。网友质疑‘如果买得起1000美元的狗，就不需要我的帮助’。",
+  "keyPoints": [
+    "网友将5000美元存入外甥529计划",
+    "母后随后花1000美元买狗",
+    "网友质疑买得起狗即不需要资助"
+  ],
+  "category": "finance",
+  "tags": [
+    "理财",
+    "家庭",
+    "529计划"
+  ],
+  "entities": [
+    "Do I"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-21T23:45:00.000Z",
+  "fetchedAt": "2026-12-22T03:28:38.829Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f32dbb34c2611785",
+  "status": "published"
+}

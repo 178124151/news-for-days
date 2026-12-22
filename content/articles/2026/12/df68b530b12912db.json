@@ -1,0 +1,36 @@
+{
+  "id": "df68b530b12912db",
+  "slug": "8-1-deepseek-anthropic-ai",
+  "titleZh": "屈臣氏员工被指自掏腰包冲业绩",
+  "titleOriginal": "8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；DeepSeek将首次向普通用户收费；英伟达回应Anthropic限制AI研究",
+  "summary": "多位自称屈臣氏员工的网友爆料，为完成考核指标需自掏腰包冲业绩，金额从几十元至几百元不等。员工因恐被训斥只能自费补单。近期上线‘新供给’业务后情况加剧，员工每次被分配200元销售任务。",
+  "keyPoints": [
+    "员工为完成考核自掏腰包冲业绩",
+    "新供给业务直播间每位员工分配200元任务",
+    "员工因恐压力仅能自费完成销售目标"
+  ],
+  "category": "tech",
+  "tags": [
+    "屈臣氏",
+    "员工考核",
+    "自费冲业绩",
+    "新供给业务",
+    "销售目标"
+  ],
+  "entities": [
+    "Anthropic",
+    "DeepSeek",
+    "AI"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/p/4122647347581192?f=rss",
+  "publishedAt": "2026-12-22T00:14:03.000Z",
+  "fetchedAt": "2026-12-22T03:28:38.829Z",
+  "importance": 80,
+  "readMinutes": 9,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "78e77340c7885a0b",
+  "status": "published"
+}

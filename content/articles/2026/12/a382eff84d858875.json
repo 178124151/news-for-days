@@ -1,0 +1,33 @@
+{
+  "id": "a382eff84d858875",
+  "slug": "claude-code",
+  "titleZh": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+  "titleOriginal": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+  "summary": "Claude Code之父表示已经一年没手写代码，文中论述人类在AI时代的角色。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Claude Code之父发文",
+    "称已一年未手写代码",
+    "论述人类角色仅剩想象力"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI编码",
+    "人机交互",
+    "技术哲学"
+  ],
+  "entities": [
+    "Claude",
+    "Claude Code"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/518900.html",
+  "publishedAt": "2026-12-23T00:07:51.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "cff47d58398f3bdd",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "4916f460d95c00c8",
+  "slug": "friends-ai-pendant-now-does-errands-for-a-whopping-999-a-mon",
+  "titleZh": "AI伴侣新增网购功能",
+  "titleOriginal": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+  "summary": "AI伴侣新增网页浏览和购物能力，创业公司转向每月999美元的高级订阅模式。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "新增网页浏览和购物能力",
+    "转向每月999美元的高级订阅模式",
+    "作为AI伴侣的新功能"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI伴侣",
+    "订阅模式",
+    "网购",
+    "TechCrunch",
+    "每月999美元"
+  ],
+  "entities": [
+    "Friend",
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+  "publishedAt": "2026-12-22T21:13:30.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1214ff12cb2d40f8",
+  "status": "published"
+}

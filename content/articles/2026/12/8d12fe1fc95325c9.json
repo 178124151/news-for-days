@@ -1,0 +1,35 @@
+{
+  "id": "8d12fe1fc95325c9",
+  "slug": "hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-6-3",
+  "titleZh": "Hebbia利用GPT-6.3提升效率",
+  "titleOriginal": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "summary": "Hebbia利用GPT-6.3 Astra帮助交易团队用40%更少的步骤获取答案。材料称团队可花更少时间拼凑数字，多花时间权衡其含义。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Hebbia利用GPT-6.3 Astra帮助交易团队",
+    "效率提升40%，步骤减少",
+    "团队可花更少时间拼凑数字，多花时间权衡含义"
+  ],
+  "category": "ai",
+  "tags": [
+    "Hebbia",
+    "GPT-6.3",
+    "交易效率",
+    "步骤优化",
+    "数字处理"
+  ],
+  "entities": [
+    "GPT",
+    "Hebbia"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "publishedAt": "2026-12-21T00:00:00.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "76281bfb0d798cee",
+  "status": "published"
+}

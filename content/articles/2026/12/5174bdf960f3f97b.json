@@ -1,0 +1,32 @@
+{
+  "id": "5174bdf960f3f97b",
+  "slug": "3",
+  "titleZh": "恒生科技指数涨幅达3%",
+  "titleOriginal": "恒生科技指数涨幅达3%",
+  "summary": "恒生科技指数涨幅达 3%，恒生指数涨 2.75%。大型科网股走强，腾讯控股涨幅扩大至 6%，美团、网易、阿里巴巴和京东集团均涨逾 4%。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "恒生科技指数涨幅达 3%",
+    "大型科网股普遍走强",
+    "腾讯控股、美团等多只股票涨幅超 5%"
+  ],
+  "category": "tech",
+  "tags": [
+    "恒生指数",
+    "科技股",
+    "腾讯控股",
+    "美团",
+    "阿里巴巴"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4124207020331010?f=rss",
+  "publishedAt": "2026-12-23T02:40:19.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d8140c7fca83b976",
+  "status": "published"
+}

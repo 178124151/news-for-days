@@ -1,0 +1,36 @@
+{
+  "id": "465b1006e29fa90e",
+  "slug": "irs-treasury-limit-tax-credit-refunds-for-some-immigrants-up",
+  "titleZh": "IRS 国税局限制部分移民税收抵免",
+  "titleOriginal": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+  "summary": "特朗普政府限制四项可退税抵免，包括子女税收抵免和已赚取收入税抵免，最多可能影响 70 万名申报人。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "限制子女税收抵免和已赚取收入税抵免",
+    "最多可能影响 70 万名申报人",
+    "属于特朗普政府税收政策调整"
+  ],
+  "category": "finance",
+  "tags": [
+    "税收政策",
+    "移民",
+    "国税局",
+    "退税抵免",
+    "特朗普政府"
+  ],
+  "entities": [
+    "IRS",
+    "Treasury",
+    "Up"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+  "publishedAt": "2026-12-22T18:18:48.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "455ea8db3abd6008",
+  "status": "published"
+}

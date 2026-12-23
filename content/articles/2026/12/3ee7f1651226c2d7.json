@@ -1,0 +1,36 @@
+{
+  "id": "3ee7f1651226c2d7",
+  "slug": "mistral-launching-new-max-tier-1-8k-in-vibe-usage",
+  "titleZh": "Mistral 推出新版 Max-Tier",
+  "titleOriginal": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+  "summary": "Mistral 推出每月 1800 美元的 Vibe 使用额度新版 Max-Tier 计划。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "推出每月 1800 美元的 Vibe 使用额度",
+    "新版 Max-Tier 计划上线",
+    "面向高端用户或企业客户"
+  ],
+  "category": "tech",
+  "tags": [
+    "Mistral",
+    "AI 定价",
+    "Vibe",
+    "Max-Tier",
+    "付费计划"
+  ],
+  "entities": [
+    "Mistral",
+    "Max Tier",
+    "Vibe"
+  ],
+  "sourceId": "hackernews",
+  "sourceName": "Hacker News",
+  "sourceUrl": "https://mistral.ai/pricing/",
+  "publishedAt": "2026-12-22T22:02:33.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a70e1137d5a44d2e",
+  "status": "published"
+}

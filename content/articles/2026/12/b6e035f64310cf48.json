@@ -1,0 +1,36 @@
+{
+  "id": "b6e035f64310cf48",
+  "slug": "8-k-estrella-immunopharma-inc-0001844417-filer",
+  "titleZh": "埃斯特拉免疫药业 8-K 文件",
+  "titleOriginal": "8-K - Estrella Immunopharma, Inc. (0001844417) (Filer)",
+  "summary": "埃斯特拉免疫药业提交 8-K 文件，项目包括 Item 1.01 进入重大协议、Item 2.03 创建直接财务义务或离表外安排。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "提交 8-K 文件至 SEC EDGAR",
+    "涉及 Item 1.01 与 Item 2.03 项目",
+    "文件大小 243 KB"
+  ],
+  "category": "policy",
+  "tags": [
+    "SEC",
+    "8-K",
+    "埃斯特拉免疫药业",
+    "财务义务",
+    "材料协议"
+  ],
+  "entities": [
+    "Estrella Immunopharma",
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1844417/000121390026131998/0001213900-26-131998-index.htm",
+  "publishedAt": "2026-12-22T22:29:08.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "639df2cd40df9ad7",
+  "status": "published"
+}

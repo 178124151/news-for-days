@@ -1,0 +1,35 @@
+{
+  "id": "0676ff54429e3d19",
+  "slug": "cramers-lightning-round-buy-ibm",
+  "titleZh": "克莱默闪电赛道：买入IBM",
+  "titleOriginal": "Cramer's lightning round: Buy IBM",
+  "summary": "\"疯狂之夜\"主持人克莱默在闪电赛道环节快速回答观众关于股票的提问。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "在闪电赛道环节回答股票提问",
+    "主持人为观众提供快速建议",
+    "与IBM相关的具体建议信息有限"
+  ],
+  "category": "finance",
+  "tags": [
+    "股票",
+    "克莱默",
+    "闪电赛道",
+    "IBM",
+    "CNBC"
+  ],
+  "entities": [
+    "Cramer",
+    "Buy IBM"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+  "publishedAt": "2026-12-22T23:55:01.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "051a7d7568c4a28b",
+  "status": "published"
+}

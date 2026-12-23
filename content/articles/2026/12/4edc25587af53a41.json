@@ -1,0 +1,34 @@
+{
+  "id": "4edc25587af53a41",
+  "slug": "gpt",
+  "titleZh": "东阳光未来实验室推出超清教材",
+  "titleOriginal": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+  "summary": "东阳光未来实验室推出标准化超清教材，利用 8 台相机捕获裸手千万帧 400Hz 灵巧操作数据，无需数据手套。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "东阳光未来实验室推出超清教材",
+    "使用 8 台相机捕获裸手操作数据",
+    "实现 400Hz 高频灵巧操作采集"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "灵巧操作",
+    "东阳光",
+    "教材",
+    "数据采集"
+  ],
+  "entities": [
+    "GPT"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/518786.html",
+  "publishedAt": "2026-12-22T06:31:15.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "bf90a6a18639ed3e",
+  "status": "published"
+}

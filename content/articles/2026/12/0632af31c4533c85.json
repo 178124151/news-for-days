@@ -1,0 +1,32 @@
+{
+  "id": "0632af31c4533c85",
+  "slug": "litchi-world",
+  "titleZh": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+  "titleOriginal": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+  "summary": "厘清智能发布Litchi World，旨在推动机器人训练环境随任务扩展。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "发布Litchi World平台",
+    "推动机器人训练环境扩展",
+    "支持任务随机扩展"
+  ],
+  "category": "ai",
+  "tags": [
+    "机器人",
+    "AI训练",
+    "平台发布"
+  ],
+  "entities": [
+    "Litchi World"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/518852.html",
+  "publishedAt": "2026-12-22T12:54:47.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 65,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "fa4d91cfee40855e",
+  "status": "published"
+}

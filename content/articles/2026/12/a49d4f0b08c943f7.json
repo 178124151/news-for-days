@@ -1,0 +1,33 @@
+{
+  "id": "a49d4f0b08c943f7",
+  "slug": "spacex-achieves-its-x2018-holy-grail-x2019-x2014-and-wall-st",
+  "titleZh": "SpaceX achieves its &#x2018;holy grail&#x2019; &#x2014; and Wall Street should p",
+  "titleOriginal": "SpaceX achieves its &#x2018;holy grail&#x2019; &#x2014; and Wall Street should pay attention",
+  "summary": "SpaceX实现‘holy grail’火箭成就，分析师称虽估值主要由AI驱动，但此举为更频繁铺平道路。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "实现‘holy grail’火箭成就",
+    "为更频繁铺平道路",
+    "虽估值以AI为主"
+  ],
+  "category": "finance",
+  "tags": [
+    "SpaceX",
+    "火箭技术",
+    "航天商业"
+  ],
+  "entities": [
+    "SpaceX",
+    "Wall Street"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-22T21:00:00.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "cc85db81527be7a6",
+  "status": "published"
+}

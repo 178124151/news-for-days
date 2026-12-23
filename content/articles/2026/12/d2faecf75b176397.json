@@ -1,0 +1,35 @@
+{
+  "id": "d2faecf75b176397",
+  "slug": "8-k-dynamic-aerospace-systems-corp-0001854526-filer",
+  "titleZh": "动态航空系统公司 8-K 文件",
+  "titleOriginal": "8-K - DYNAMIC AEROSPACE SYSTEMS Corp (0001854526) (Filer)",
+  "summary": "动态航空系统公司提交 8-K 文件，项目包括 Item 3.03 权利修正案、Item 5.03 章程修订、Item 9.01 财报展示。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "提交 8-K 文件至 SEC EDGAR",
+    "涉及 Item 3.03、5.03、9.01 等多个项目",
+    "文件大小 230 KB"
+  ],
+  "category": "policy",
+  "tags": [
+    "SEC",
+    "8-K",
+    "动态航空系统",
+    "章程修订",
+    "财务报告"
+  ],
+  "entities": [
+    "DYNAMIC AEROSPACE SYSTEMS",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1854526/000143774926040602/0001437749-26-040602-index.htm",
+  "publishedAt": "2026-12-22T22:25:00.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 35,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5fb5d83f42ec5d69",
+  "status": "published"
+}

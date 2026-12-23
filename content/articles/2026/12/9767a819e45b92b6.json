@@ -1,0 +1,42 @@
+{
+  "id": "9767a819e45b92b6",
+  "slug": "ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-",
+  "titleZh": "FTC 起诉 Roblox 欺骗家长儿童安全",
+  "titleOriginal": "FTC sues Roblox for allegedly deceiving parents about child safety",
+  "summary": "FTC 在 Utah 联邦法院起诉 Roblox，指控其误导家长关于防止儿童与成年人和性掠夺者联系的能力。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "FTC 起诉 Roblox 关于儿童安全问题",
+    "指控 Roblox 欺骗家长",
+    "涉及儿童与成年人互动风险"
+  ],
+  "category": "tech",
+  "tags": [
+    "FTC",
+    "Roblox",
+    "儿童安全",
+    "平台监管",
+    "法律诉讼"
+  ],
+  "entities": [
+    "FTC",
+    "Roblox"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+  "publishedAt": "2026-12-22T16:36:21.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 80,
+  "clusterId": "c9767a819e45b92b6",
+  "alsoCoveredBy": [
+    {
+      "sourceName": "The Verge",
+      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+    }
+  ],
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1920e8f4358d925d",
+  "status": "published"
+}

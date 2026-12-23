@@ -1,0 +1,37 @@
+{
+  "id": "3e25a588107ea5d9",
+  "slug": "after-lackluster-sales-ai-pendant-maker-friend-launches-an-a",
+  "titleZh": "AI pendant maker Friend 发布 AI 代理",
+  "titleOriginal": "After lackluster sales, AI pendant maker Friend launches an AI agent for $199/month and plans to release a redesigned pendant with the agent for $999/month (Sarah Perez/TechCrunch)",
+  "summary": "AI 佩戴设备 Friend 销售不佳后，推出每月 199 美元的 AI 代理，并计划推出内置代理的重新设计项链，月费 999 美元。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Friend 因销量不佳转向 AI 代理业务",
+    "推出月费 199 美元的 AI 代理服务",
+    "计划推出月费 999 美元的重新设计项链"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI 硬件",
+    "AI 代理",
+    "消费电子",
+    "产品转型",
+    "月费订阅"
+  ],
+  "entities": [
+    "AI",
+    "Friend",
+    "Sarah Perez",
+    "TechCrunch"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261222/p43#a261222p43",
+  "publishedAt": "2026-12-22T22:05:02.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "75c104adb055114d",
+  "status": "published"
+}

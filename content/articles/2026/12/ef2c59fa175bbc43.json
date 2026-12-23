@@ -1,0 +1,32 @@
+{
+  "id": "ef2c59fa175bbc43",
+  "slug": "ef2c59fa175bbc43",
+  "titleZh": "马斯克星舰两级火箭首次完整回收",
+  "titleOriginal": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+  "summary": "马斯克星舰火箭实现两级火箭首次完整回收，均可直接复飞。这有望将入轨成本打下99%，标志着可重复使用火箭技术的重大突破。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "星舰两级火箭首次完整回收，均可直接复飞",
+    "有望将入轨成本打下99%",
+    "可重复使用火箭技术突破"
+  ],
+  "category": "ai",
+  "tags": [
+    "星舰",
+    "火箭回收",
+    "航天技术",
+    "可重复使用",
+    "马斯克"
+  ],
+  "entities": [],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/518892.html",
+  "publishedAt": "2026-12-22T23:38:47.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ef91594916a568d5",
+  "status": "published"
+}

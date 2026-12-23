@@ -1,0 +1,31 @@
+{
+  "id": "7686e777aa8296aa",
+  "slug": "the-next-generation-of-game-development",
+  "titleZh": "The next generation of game development",
+  "titleOriginal": "The next generation of game development",
+  "summary": "OpenAI used GPT-Ada to build two games in two weeks.We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+  "keyPoints": [
+    "OpenAI used GPT-Ada to build two games …",
+    "We adapted CRITTERZ with the filmmakers…",
+    "The next generation of game development"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "行业动态",
+    "每日速览",
+    "全球市场"
+  ],
+  "entities": [],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/next-generation-game-development",
+  "publishedAt": "2026-12-21T05:44:00.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 48,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "42b5c4ac57a12871",
+  "status": "published"
+}

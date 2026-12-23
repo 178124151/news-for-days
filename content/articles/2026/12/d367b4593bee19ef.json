@@ -1,0 +1,32 @@
+{
+  "id": "d367b4593bee19ef",
+  "slug": "2026-300-1-11-161",
+  "titleZh": "奢当家发布2026二奢经营报告",
+  "titleOriginal": "奢当家发布《2026二奢经营报告》：头部300家商户1—11月成交额161亿元",
+  "summary": "二奢数字化经营平台奢当家发布报告，显示平台成交额前300商户1—11月成交161亿元、60万件。约50%—60%二奢同行交易通过其同行市场完成，注册店铺超6万家，同行市场在售商品108万件、货值约240亿元。",
+  "keyPoints": [
+    "平台成交额前300商户1—11月成交161亿元",
+    "约50%-60%二奢同行交易通过同行市场完成",
+    "注册店铺超6万家，同行市场在售商品108万件"
+  ],
+  "category": "tech",
+  "tags": [
+    "二手奢侈品",
+    "电商平台",
+    "交易数据",
+    "市场规模",
+    "数字化经营"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4124134582456585?f=rss",
+  "publishedAt": "2026-12-23T01:26:38.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 52,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e28850cacb1c0a9e",
+  "status": "published"
+}

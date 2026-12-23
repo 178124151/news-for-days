@@ -1,0 +1,32 @@
+{
+  "id": "c97c95595d5d46a2",
+  "slug": "2026-c97c95",
+  "titleZh": "信息光子技术发展与应用研究报告（2026年）发布",
+  "titleOriginal": "中国��通院联合发布《信息光子技术发展与应用研究报告（2026年）》",
+  "summary": "中国信通院联合中国通信学会发布报告，指出光子材料呈多体系并存格局。硅基光子兼容CMOS工艺，具备集成度和低成本优势；磷化铟产能紧缺，薄膜铌酸锂迈向量产；光子异质集成和先进封装持续演进，AI辅助仿真与标准化工艺库仍有待突破。",
+  "keyPoints": [
+    "报告发布，分析光子材料多体系发展格局",
+    "硅基光子兼容CMOS，具备集成度和低成本优势",
+    "新型薄膜材料展现大带宽潜力，异质集成和封装技术持续升级"
+  ],
+  "category": "tech",
+  "tags": [
+    "光子技术",
+    "材料研发",
+    "集成电路",
+    "先进封装",
+    "产业报告"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4124148240945156?f=rss",
+  "publishedAt": "2026-12-23T01:40:32.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 78,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5ebd732f293bd9da",
+  "status": "published"
+}

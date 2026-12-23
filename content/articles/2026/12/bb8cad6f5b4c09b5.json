@@ -1,0 +1,35 @@
+{
+  "id": "bb8cad6f5b4c09b5",
+  "slug": "a1-a2",
+  "titleZh": "荷声科技完成A1、A2两轮融资",
+  "titleOriginal": "“荷声科技”连续完成A1、A2两轮融资",
+  "summary": "芯片级超声平台公司“荷声科技”连续完成A1、A2两轮融资，累计融资金额数亿元。A1轮由启明创投领投，A2轮引入吉利资本等，熙桥资本担任财务顾问。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "完成A1、A2两轮融资，累计融资数亿元",
+    "A1轮由启明创投领投，A2轮引入吉利资本等",
+    "公司为芯片级超声平台"
+  ],
+  "category": "tech",
+  "tags": [
+    "融资",
+    "芯片",
+    "超声",
+    "硬科技",
+    "独角兽"
+  ],
+  "entities": [
+    "A1",
+    "A2"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4124172258021376?f=rss",
+  "publishedAt": "2026-12-23T02:10:52.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3b5cad7b943fe920",
+  "status": "published"
+}

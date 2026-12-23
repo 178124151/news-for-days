@@ -1,0 +1,39 @@
+{
+  "id": "67715464bd6e95da",
+  "slug": "openais-funding-issues-raise-questions-about-whether-oracles",
+  "titleZh": "OpenAI资金问题引发Oracle AI客户支付能力疑问",
+  "titleOriginal": "OpenAI's funding issues raise questions about whether Oracle's top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030 (Sebastian Pellejero/Wall Street Journal)",
+  "summary": "外媒报道指出，OpenAI资金问题引发关于Oracle头部AI客户是否能支付容量费用的疑问。Oracle虽称数据中心建设资金已通过2030年预算，但回款依赖其最大的AI客户支付情况。",
+  "keyPoints": [
+    "OpenAI资金问题引发对Oracle AI客户支付能力的疑问",
+    "Oracle称数据中心建设资金已预算至2030年",
+    "回款情况依赖其最大的AI客户"
+  ],
+  "category": "tech",
+  "tags": [
+    "OpenAI",
+    "Oracle",
+    "AI基础设施",
+    "资金流",
+    "数据中心"
+  ],
+  "entities": [
+    "OpenAI",
+    "Oracle",
+    "AI",
+    "FY",
+    "Sebastian Pellejero",
+    "Wall Street Journal"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261222/p46#a261222p46",
+  "publishedAt": "2026-12-22T23:15:21.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1546c341a3c97851",
+  "status": "published"
+}

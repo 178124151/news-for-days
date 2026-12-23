@@ -1,0 +1,35 @@
+{
+  "id": "405742c61e44c0a9",
+  "slug": "bringing-real-time-security-oversight-to-ai-agents",
+  "titleZh": "谷歌 DeepMind 实时安全监督代理",
+  "titleOriginal": "Bringing real-time security oversight to AI agents",
+  "summary": "Google DeepMind 发布内置安全监督代理的早期评估报告。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Google DeepMind 发布安全监督代理",
+    "系统为 AI 代理提供实时安全监督",
+    "属于早期评估阶段"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "DeepMind",
+    "安全监督",
+    "代理",
+    "实时监控"
+  ],
+  "entities": [
+    "Bringing",
+    "AI"
+  ],
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "publishedAt": "2026-12-22T14:02:46.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "32110e2f8124ed7d",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "be7da82a3c8eafcf",
+  "slug": "why-wealthy-asian-buyers-are-spending-millions-on-homes-in-t",
+  "titleZh": "亚洲富豪花百万购买瑞士阿尔卑斯山庄",
+  "titleOriginal": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+  "summary": "瑞士的稳定性、低借贷成本以及瑞郎的吸引力，正吸引亚洲富豪前往安德马特购买价值百万的房产。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "瑞士稳定性和低借贷成本",
+    "瑞郎吸引力吸引亚洲买家",
+    "聚焦安德马特地区的房产购买"
+  ],
+  "category": "finance",
+  "tags": [
+    "房地产",
+    "亚洲买家",
+    "瑞士阿尔卑斯山",
+    "瑞郎",
+    "安德马特"
+  ],
+  "entities": [
+    "Asian",
+    "Swiss Alps"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+  "publishedAt": "2026-12-22T23:45:21.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a97bd49512b6d757",
+  "status": "published"
+}

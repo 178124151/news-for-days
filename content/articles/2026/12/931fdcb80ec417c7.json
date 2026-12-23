@@ -1,0 +1,35 @@
+{
+  "id": "931fdcb80ec417c7",
+  "slug": "jim-cramer-says-these-5-stocks-would-make-great-christmas-gi",
+  "titleZh": "吉姆·克莱默推荐5只圣诞礼物股",
+  "titleOriginal": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+  "summary": "CNBC主持人吉姆·克莱머推荐五只股票作为孩子的圣诞礼物并长期持有：SpaceX、Anthropic、礼来、Amazon和Apple。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "推荐五只股票作为圣诞礼物",
+    "包含SpaceX、Anthropic、礼来、Amazon和Apple",
+    "建议长期持有"
+  ],
+  "category": "finance",
+  "tags": [
+    "股票推荐",
+    "吉姆·克莱默",
+    "圣诞礼物",
+    "SpaceX",
+    "Apple"
+  ],
+  "entities": [
+    "Jim Cramer",
+    "Christmas"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+  "publishedAt": "2026-12-22T23:56:51.000Z",
+  "fetchedAt": "2026-12-23T02:47:15.291Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a01b8ee0189df328",
+  "status": "published"
+}

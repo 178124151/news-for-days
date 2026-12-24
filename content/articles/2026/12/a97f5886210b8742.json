@@ -1,0 +1,35 @@
+{
+  "id": "a97f5886210b8742",
+  "slug": "how-gemini-4-is-helping-scientists-accelerate-their-research",
+  "titleZh": "Gemini 4助力科学研究加速",
+  "titleOriginal": "How Gemini 4 is helping scientists accelerate their research",
+  "summary": "展示Gemini 4和Google Antigravity如何加速量子物理、蛋白生物学和科学模拟等领域的发现。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Gemini 4加速科学发现",
+    "应用于量子物理和生物学",
+    "与Google Antigravity合作"
+  ],
+  "category": "ai",
+  "tags": [
+    "Gemini 4",
+    "科学研究",
+    "量子物理",
+    "蛋白生物学",
+    "加速"
+  ],
+  "entities": [
+    "Gemini",
+    "How Gemini"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "publishedAt": "2026-12-15T17:30:00.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6c4e6e23b920a9db",
+  "status": "published"
+}

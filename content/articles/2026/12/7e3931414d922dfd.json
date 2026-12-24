@@ -1,0 +1,34 @@
+{
+  "id": "7e3931414d922dfd",
+  "slug": "u-s-and-china-extend-trade-truce-by-six-months-as-tensions-m",
+  "titleZh": "美中延长贸易暂停六个月 芯片出口限制引关注",
+  "titleOriginal": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+  "summary": "美国拟限制芯片出口，中国或限制稀土出口。双方同意延长贸易暂停六个月。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "美国拟限制芯片出口",
+    "中国或限制稀土出口",
+    "双方延长贸易暂停六个月"
+  ],
+  "category": "finance",
+  "tags": [
+    "贸易政策",
+    "芯片出口",
+    "稀土",
+    "中美关系",
+    "经贸博弈"
+  ],
+  "entities": [
+    "China"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-23T22:03:00.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "bc24133752bb6e8e",
+  "status": "published"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "58f97a39b4080ae4",
+  "slug": "2026-58f97a",
+  "titleZh": "商务部发布2026年美国履行世贸组织规则义务情况报告",
+  "titleOriginal": "中国商务部发布《2026年美国履行世贸组织规则义务情况报告》",
+  "summary": "中国商务部发布《2026年美国履行世贸组织规则义务情况报告》。报告内容涉及美国履行世贸组织规则义务的具体情况，由央视新闻发布。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "商务部发布2026年美国履行世贸组织规则义务报告",
+    "报告关注美国履行世贸组织规则义务情况",
+    "由央视新闻发布相关信息"
+  ],
+  "category": "tech",
+  "tags": [
+    "商务部",
+    "世贸组织",
+    "美国",
+    "贸易规则",
+    "2026年"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4125531325534978?f=rss",
+  "publishedAt": "2026-12-24T01:07:29.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "dbf67314b9b70545",
+  "status": "published"
+}

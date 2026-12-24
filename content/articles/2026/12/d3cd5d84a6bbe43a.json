@@ -1,0 +1,36 @@
+{
+  "id": "d3cd5d84a6bbe43a",
+  "slug": "palo-alto-networks-to-acquire-terra-security-to-tackle-ai-se",
+  "titleZh": "Palo Alto Networks收购Terra Security应对AI安全威胁",
+  "titleOriginal": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+  "summary": "Palo Alto Networks宣布收购Terra Security，旨在帮助组织在AI攻击者利用漏洞前修补安全缺陷。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Palo Alto Networks收购Terra Security",
+    "目的是应对AI安全威胁",
+    "帮助组织提前修补安全漏洞"
+  ],
+  "category": "tech",
+  "tags": [
+    "网络安全",
+    "AI安全",
+    "收购",
+    "Palo Alto Networks",
+    "Terra Security"
+  ],
+  "entities": [
+    "Palo Alto Networks",
+    "Terra Security",
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+  "publishedAt": "2026-12-23T18:12:10.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "57dbd1778b57130d",
+  "status": "published"
+}

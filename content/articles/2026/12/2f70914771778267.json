@@ -1,0 +1,35 @@
+{
+  "id": "2f70914771778267",
+  "slug": "tesla-delivers-its-first-cybercab-to-a-private-customer",
+  "titleZh": "Tesla交付首辆Cybercab",
+  "titleOriginal": "Tesla delivers its first Cybercab to a private customer",
+  "summary": "Tesla向私人客户交付首辆Cybercab，该车型为两座机器人出租车，未配备方向盘或踏板。目前仍有联邦层面的安全标准调查进行中。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "交付首辆Cybercab给私人客户",
+    "车型为两座无方向盘踏板机器人出租车",
+    "存在联邦安全标准调查"
+  ],
+  "category": "tech",
+  "tags": [
+    "Tesla",
+    "Cybercab",
+    "机器人出租车",
+    "无驾驶舱",
+    "联邦调查"
+  ],
+  "entities": [
+    "Tesla",
+    "Cybercab"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+  "publishedAt": "2026-12-23T19:27:01.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "42e9846b21c2b963",
+  "status": "published"
+}

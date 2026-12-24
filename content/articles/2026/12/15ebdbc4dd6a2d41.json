@@ -1,0 +1,34 @@
+{
+  "id": "15ebdbc4dd6a2d41",
+  "slug": "looking-to-cash-maxx-in-the-new-year-heres-when-financial-pl",
+  "titleZh": "理财规划师支招：何时切换银行获利更高",
+  "titleOriginal": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
+  "summary": "理财规划师提醒，新的一年是否应该换银行取高利率取决于具体利率差异和操作成本。有时换银行或开设新账户的麻烦可能抵消收益。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "理财规划师分析何时切换银行获利",
+    "需权衡利率差异与操作成本",
+    "有时换银行收益可能被麻烦抵消"
+  ],
+  "category": "finance",
+  "tags": [
+    "银行理财",
+    "利率",
+    "换银行",
+    "财规划",
+    "理财"
+  ],
+  "entities": [
+    "Looking"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
+  "publishedAt": "2026-12-23T16:30:04.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 45,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "92ecc7d9c6183423",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "d725068dc77236ae",
+  "slug": "sam-altman-proposes-a-new-federal-agency-says-ai-safety-requ",
+  "titleZh": "Sam Altman提议设立新联邦机构",
+  "titleOriginal": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+  "summary": "Sam Altman在X平台表示，AI模型已超越人类在某些关键方面的智能，AI安全需要联邦政府关注。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Altman称模型已超越人类在关键方面的智能",
+    "主张AI安全需联邦政府关注",
+    "提出设立新联邦机构"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI",
+    "监管",
+    "Sam Altman",
+    "科技政策",
+    "安全"
+  ],
+  "entities": [
+    "Sam Altman",
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "publishedAt": "2026-12-23T22:19:38.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1091d12361ab8ad8",
+  "status": "published"
+}

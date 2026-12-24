@@ -1,0 +1,35 @@
+{
+  "id": "1a5eb31c26b384d6",
+  "slug": "tom-lee-defends-188-million-bitmine-pay-package-as-shares-an",
+  "titleZh": "Tom Lee 1.88亿美元Bitmine薪酬方案引争议",
+  "titleOriginal": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+  "summary": "Bitmine股价今年已下跌51%，以太坊下跌48%。Tom Lee为公司1.88亿美元薪酬方案进行辩护。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Bitmine股价今年下跌51%",
+    "以太坊价格下跌48%",
+    "Tom Lee辩护1.88亿美元薪酬方案"
+  ],
+  "category": "finance",
+  "tags": [
+    "加密货币",
+    "股权激励",
+    "市场表现",
+    "Tom Lee",
+    "以太坊"
+  ],
+  "entities": [
+    "Tom Lee",
+    "Bitmine"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+  "publishedAt": "2026-12-24T00:40:47.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "fc25e2eefbff0380",
+  "status": "published"
+}

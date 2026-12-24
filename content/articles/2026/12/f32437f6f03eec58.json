@@ -1,0 +1,35 @@
+{
+  "id": "f32437f6f03eec58",
+  "slug": "lyria-4-evolving-music-generation-into-co-production",
+  "titleZh": "Google DeepMind Lyria 4音乐生成",
+  "titleOriginal": "Lyria 4: Evolving music generation into co-production",
+  "summary": "Google DeepMind发布Lyria 4，旨在将音乐生成转向协作创作。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Lyria 4旨在实现音乐生成的协作创作。",
+    "属于Google DeepMind旗下AI音乐模型。",
+    "推动音乐生成技术向前发展。"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI音乐",
+    "Google DeepMind",
+    "生成式AI",
+    "创作工具",
+    "技术发布"
+  ],
+  "entities": [
+    "Lyria",
+    "Evolving"
+  ],
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "sourceUrl": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+  "publishedAt": "2026-12-15T18:01:30.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 70,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1e49548d21e991be",
+  "status": "published"
+}

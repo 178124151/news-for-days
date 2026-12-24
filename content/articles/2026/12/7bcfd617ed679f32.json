@@ -1,0 +1,37 @@
+{
+  "id": "7bcfd617ed679f32",
+  "slug": "introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybr",
+  "titleZh": "OpenAI推出GPT-6.2 Cyber安全模型",
+  "titleOriginal": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "summary": "OpenAI发布GPT-6.2 Cyber模型，专为漏洞研究和二进制逆向工程设计，通过Daybreak Red提供早期访问。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "发布GPT-6.2 Cyber安全模型",
+    "专为漏洞研究和逆向工程",
+    "通过Daybreak Red提供早期访问"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI模型",
+    "网络安全",
+    "GPT-6.2",
+    "漏洞研究",
+    "逆向工程"
+  ],
+  "entities": [
+    "GPT",
+    "Introducing GPT",
+    "Cyber",
+    "Daybreak"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "publishedAt": "2026-12-21T00:00:00.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f1166d33a7194684",
+  "status": "published"
+}

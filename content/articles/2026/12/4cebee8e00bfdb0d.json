@@ -1,0 +1,36 @@
+{
+  "id": "4cebee8e00bfdb0d",
+  "slug": "advancing-frontier-cyber-defense-with-gemini-titanium-4cebee",
+  "titleZh": "Gemini Titanium推进前沿网络防御",
+  "titleOriginal": "Advancing frontier cyber defense with Gemini Titanium",
+  "summary": "Google DeepMind发布Gemini Titanium，推进前沿网络防御能力。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "发布Gemini Titanium网络防御模型",
+    "由Google DeepMind推进",
+    "推进前沿网络防御"
+  ],
+  "category": "ai",
+  "tags": [
+    "Gemini Titanium",
+    "网络防御",
+    "Google DeepMind",
+    "网络安全",
+    "AI防御"
+  ],
+  "entities": [
+    "Gemini",
+    "Advancing",
+    "Gemini Titanium"
+  ],
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "sourceUrl": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+  "publishedAt": "2026-12-16T16:00:35.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 72,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "56a05f17cbf4f2a9",
+  "status": "published"
+}

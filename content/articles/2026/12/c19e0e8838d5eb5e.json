@@ -1,0 +1,36 @@
+{
+  "id": "c19e0e8838d5eb5e",
+  "slug": "8-k-kairos-pharma-ltd-0001962011-filer",
+  "titleZh": "Kairos Pharma 8-K 文件",
+  "titleOriginal": "8-K - Kairos Pharma, LTD. (0001962011) (Filer)",
+  "summary": "材料信息有限。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "材料信息有限",
+    "Kairos Pharma 8-K 文件",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "政策",
+    "SEC文件",
+    "制药",
+    "8-K",
+    "财务报告"
+  ],
+  "entities": [
+    "Kairos Pharma",
+    "LTD",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1962011/000149315226058235/0001493152-26-058235-index.htm",
+  "publishedAt": "2026-12-23T22:25:14.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 10,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d78b62cfae4f4025",
+  "status": "published"
+}

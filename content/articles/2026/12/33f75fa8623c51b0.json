@@ -1,0 +1,35 @@
+{
+  "id": "33f75fa8623c51b0",
+  "slug": "gemini-decision-2-a-frontier-decision-model",
+  "titleZh": "Google DeepMind Gemini 决策模型",
+  "titleOriginal": "Gemini Decision 2: A frontier decision model",
+  "summary": "Google DeepMind发布Gemini Decision 2，定位为前沿决策模型。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Gemini Decision 2定位为前沿决策模型。",
+    "由Google DeepMind发布。",
+    "属于AI决策领域的最新研究。"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI模型",
+    "Google DeepMind",
+    "决策智能",
+    "研究发布",
+    "技术前沿"
+  ],
+  "entities": [
+    "Gemini",
+    "Gemini Decision"
+  ],
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "sourceUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+  "publishedAt": "2026-12-15T09:55:26.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 65,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "317bd07117772fdf",
+  "status": "published"
+}

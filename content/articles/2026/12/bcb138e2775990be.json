@@ -1,0 +1,34 @@
+{
+  "id": "bcb138e2775990be",
+  "slug": "an-update-on-openais-approach-to-safety-cases",
+  "titleZh": "OpenAI安全案例更新",
+  "titleOriginal": "An update on OpenAI’s approach to safety cases",
+  "summary": "OpenAI使用安全案例决定何时启动或暂停训练。文章解释了团队如何评估对齐、容错和监控。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "OpenAI使用安全案例决定训练启停",
+    "团队评估对齐、容错和监控",
+    "用于AI训练安全决策"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI安全",
+    "OpenAI",
+    "训练安全",
+    "对齐",
+    "监控"
+  ],
+  "entities": [
+    "OpenAI"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/openai-safety-cases-update",
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "891350644c1d9cd6",
+  "status": "published"
+}

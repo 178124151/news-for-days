@@ -1,0 +1,34 @@
+{
+  "id": "39a21c2dd4c64dd6",
+  "slug": "states-launch-home-energy-rebates-after-hiatus-some-consumer",
+  "titleZh": "各州推出家庭能源补贴",
+  "titleOriginal": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+  "summary": "美国能源部自7月以来批准多个州的家庭能源补贴计划，此前因特朗普政府上台曾一度延期。符合条件的消费者最高可获1.4万美元以上补贴。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "能源部批准州级补贴计划",
+    "补贴自7月份恢复发放",
+    "最高补贴金额超1.4万美元"
+  ],
+  "category": "finance",
+  "tags": [
+    "家庭能源",
+    "政府补贴",
+    "能源部",
+    "特朗普 administration",
+    "消费者福利"
+  ],
+  "entities": [
+    "States"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+  "publishedAt": "2026-12-23T13:15:02.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7c5503272832dcd2",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "33c0dfa01d9f2189",
+  "slug": "in-memoriam-clint-eastwood",
+  "titleZh": "传记：克林特·伊斯顿·东伍德",
+  "titleOriginal": "In Memoriam: Clint Eastwood",
+  "summary": "Ars Technica报道，传奇演员/导演克林特·伊斯顿·东伍德享年96岁因自然原因去世。其发言人声明称其在加利福尼亚州卡尔梅尔 ranch 家中安详离世。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "东伍德享年96岁去世",
+    "死因为自然原因",
+    "其代表作包括《无赦》等"
+  ],
+  "category": "tech",
+  "tags": [
+    "东伍德",
+    "讣告",
+    "好莱坞",
+    "影视圈",
+    "自然原因"
+  ],
+  "entities": [
+    "In Memoriam",
+    "Clint Eastwood"
+  ],
+  "sourceId": "arstechnica",
+  "sourceName": "Ars Technica",
+  "sourceUrl": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+  "publishedAt": "2026-12-23T23:10:59.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 70,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "bfdcbacdee22157b",
+  "status": "published"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "69748ed582278ac1",
+  "slug": "the-finest-qwen4-harness-adapters-a-single-lora-adapter-for-",
+  "titleZh": "Hugging Face Qwen4适配器",
+  "titleOriginal": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "summary": "Hugging Face发布Qwen4最佳适配器，单一LoRA适配器支持各推理层级高效代理编码。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Hugging Face发布Qwen4适配器。",
+    "单一LoRA适配器支持高效代理编码。",
+    "覆盖每个推理层级的代理编码能力。"
+  ],
+  "category": "ai",
+  "tags": [
+    "Hugging Face",
+    "Qwen4",
+    "LoRA适配器",
+    "代理编码",
+    "开源AI"
+  ],
+  "entities": [
+    "Qwen",
+    "Qwen4",
+    "LoRA"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "publishedAt": "2026-12-18T00:00:00.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 60,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e9d35a586e3e0254",
+  "status": "published"
+}

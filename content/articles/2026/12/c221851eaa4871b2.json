@@ -1,0 +1,34 @@
+{
+  "id": "c221851eaa4871b2",
+  "slug": "as-trump-signs-farm-bill-into-law-there-x2019-s-a-boost-in-i",
+  "titleZh": "特朗普签署农业法案利好 grocery stocks",
+  "titleOriginal": "As Trump signs farm bill into law, there&#x2019;s a boost in it for grocery stocks",
+  "summary": "特朗普签署五年期农业法案，推迟将补充营养援助计划成本转嫁给各州的计划。该法案可能帮助 grocery chains 和食品零售商。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "特朗普签署五年期农业法案",
+    "推迟将 SNAP 成本转嫁给各州",
+    "有利 grocery chains 和食品零售商"
+  ],
+  "category": "finance",
+  "tags": [
+    "农业法案",
+    "特朗普",
+    " grocery stocks",
+    "食品零售",
+    "政策利好"
+  ],
+  "entities": [
+    "As Trump"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-23T22:13:00.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "743f3d563db2641f",
+  "status": "published"
+}

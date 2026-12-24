@@ -1,0 +1,32 @@
+{
+  "id": "4e15380ee7ce05b5",
+  "slug": "the-judgement-bubble",
+  "titleZh": "AI成本与人类判断探讨",
+  "titleOriginal": "The judgement bubble",
+  "summary": "Hemanth Asirvatham和Elliott Mokski探讨在超级智能AI时代，建议成本留下了人类判断的空间。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "探讨AI时代人类判断空间",
+    "建议成本影响人类决策",
+    "即使拥有超级智能AI"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI判断",
+    "人类因素",
+    "AI成本",
+    "超级智能",
+    "决策"
+  ],
+  "entities": [],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/the-judgement-bubble",
+  "publishedAt": "2026-12-15T18:00:00.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "fbddb28ccfcffb44",
+  "status": "published"
+}

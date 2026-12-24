@@ -1,0 +1,35 @@
+{
+  "id": "c1974c0f70168698",
+  "slug": "nord-spi-nor-flash",
+  "titleZh": "兆易创新发布NORD工艺SPI NOR Flash新品",
+  "titleOriginal": "兆易创新发布NORD工艺SPI NOR Flash新品",
+  "summary": "兆易创新宣布推出全新NORD工艺的GD25QxxM与GD25WQxxM系列SPI NOR Flash。GD25QxxM系列工作电压2.7V~3.6V，GD25WQxxM系列工作电压1.65V~3.6V，容量范围覆盖2Mb至16Mb，16Mb产品率先量产。新品可广泛应用于消费电子、AMOLED显示屏、物联网及智能可穿戴设备等领域。",
+  "keyPoints": [
+    "推出NORD工艺GD25QxxM与GD25WQxxM系列SPI NOR Fla…",
+    "GD25QxxM工作电压2.7V~3.6V",
+    "16Mb容量产品率先量产上市"
+  ],
+  "category": "tech",
+  "tags": [
+    "存储芯片",
+    "SPI NOR Flash",
+    "NORD工艺",
+    "兆易创新",
+    "物联网"
+  ],
+  "entities": [
+    "NORD",
+    "SPI NOR Flash"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4125525466092034?f=rss",
+  "publishedAt": "2026-12-24T01:31:42.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e2c064f49cf7daaa",
+  "status": "published"
+}

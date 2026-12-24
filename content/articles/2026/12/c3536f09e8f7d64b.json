@@ -1,0 +1,35 @@
+{
+  "id": "c3536f09e8f7d64b",
+  "slug": "8-k-legacy-education-inc-0001836754-filer",
+  "titleZh": "Legacy Education Inc 8-K 文件",
+  "titleOriginal": "8-K - Legacy Education Inc. (0001836754) (Filer)",
+  "summary": "材料信息有限。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "材料信息有限",
+    "Legacy Education Inc 8-K 文件",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "政策",
+    "SEC文件",
+    "教育",
+    "8-K",
+    "财务报告"
+  ],
+  "entities": [
+    "Legacy Education Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226058236/0001493152-26-058236-index.htm",
+  "publishedAt": "2026-12-23T22:25:27.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 10,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d4d557a7ed97cc5f",
+  "status": "published"
+}

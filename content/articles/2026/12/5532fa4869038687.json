@@ -1,0 +1,38 @@
+{
+  "id": "5532fa4869038687",
+  "slug": "filing-sk-hynix-plans-to-invest-10b-in-a-new-external-fund-f",
+  "titleZh": "SK Hynix计划2027年投资10亿美元设立AI和芯片外部基金",
+  "titleOriginal": "Filing: SK Hynix plans to invest $10B in a new external fund focused on AI and chips, paying in quarterly cash installments during 2027 (Shinhye Kang/Bloomberg)",
+  "summary": "据 filing 报道，SK Hynix 计划在 2027 年分季现金分期支付方式投资 100 亿美元（约 13.4 万亿韩元），设立专注于人工智能和半导体的新外部基金。",
+  "keyPoints": [
+    "SK Hynix 计划投资100亿美元设立AI和芯片基金",
+    "投资将在2027年分季现金分期支付",
+    "基金聚焦人工智能和半导体领域"
+  ],
+  "category": "tech",
+  "tags": [
+    "SK Hynix",
+    "AI基金",
+    "半导体",
+    "投资",
+    "2027年"
+  ],
+  "entities": [
+    "Filing",
+    "SK Hynix",
+    "AI",
+    "Shinhye Kang",
+    "Bloomberg"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261223/p35#a261223p35",
+  "publishedAt": "2026-12-23T23:50:01.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "aaa198ae3d4830f8",
+  "status": "published"
+}

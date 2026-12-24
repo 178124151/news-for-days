@@ -1,0 +1,34 @@
+{
+  "id": "e345645324562534",
+  "slug": "x2018-i-x2019-m-no-warren-buffett-x2019-i-just-sold-a-proper",
+  "titleZh": "‘不如巴菲特’卖房2.5万美元",
+  "titleOriginal": "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+  "summary": "网友自称非巴菲特，以250万美元卖出房产。其仅靠每月领取的社会保障金维持生活，需替代每年1.5万美元的租金收入。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "以250万美元卖出房产",
+    "仅靠社会保障金维持生活",
+    "需替代每年1.5万美元租金收入"
+  ],
+  "category": "finance",
+  "tags": [
+    "房产出售",
+    "退休规划",
+    "社会保障",
+    "租金收入",
+    "理财规划"
+  ],
+  "entities": [
+    "Warren Buffett"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-24T00:45:00.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "736275dd79bac278",
+  "status": "published"
+}

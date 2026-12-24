@@ -1,0 +1,35 @@
+{
+  "id": "9317311522f00046",
+  "slug": "stake-in-golden-state-warriors-parent-company-being-sold-at-",
+  "titleZh": "金州勇士母公司股权以110亿美元估值出售",
+  "titleOriginal": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+  "summary": "CNBC Markets报道，Golden State Group（持有NBA勇士队和WNBA勇士队）7%有限合伙股权以约7亿美元出售，估值约110亿美元。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "7%股权以7亿美元出售",
+    "估值约110亿美元",
+    "涉及NBA勇士队和WNBA勇士队"
+  ],
+  "category": "finance",
+  "tags": [
+    "金州勇士",
+    "股权出售",
+    "估值",
+    "体育产业",
+    "Golden State Group"
+  ],
+  "entities": [
+    "Stake",
+    "Golden State Warriors"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+  "publishedAt": "2026-12-24T00:27:47.000Z",
+  "fetchedAt": "2026-12-24T02:58:34.297Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "9dfd6a25d907af80",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "549af8d40367bb60",
+  "slug": "8-k-g-infra-lp-0002060192-filer",
+  "titleZh": "8-K - G-INFRA LP (0002060192) (Filer)",
+  "titleOriginal": "8-K - G-INFRA LP (0002060192) (Filer)",
+  "summary": "Filed: 2026-12-23 AccNo: 0001193125-26-508838 Size: 143 KB Item 3.02: Unregistered Sales of Equity Securities Item 7.01: Regulation FD Disclosure",
+  "keyPoints": [
+    "Filed: 2026-12-23 AccNo: 0001193125-26-…",
+    "8-K - G-INFRA LP (0002060192) (Filer)",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "G INFRA LP",
+    "Filer",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "G INFRA LP",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2060192/000119312526508838/0001193125-26-508838-index.htm",
+  "publishedAt": "2026-12-23T22:24:46.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 35,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "29fadce913cba0bc",
+  "status": "published"
+}

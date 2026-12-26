@@ -1,0 +1,36 @@
+{
+  "id": "21659285898d363e",
+  "slug": "ai-agnes-ai-meet2027",
+  "titleZh": "产业AI走向去中心化",
+  "titleOriginal": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+  "summary": "产业AI走向去中心化，Agnes AI张毅泷在MEET2027分享观点。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "产业AI走向去中心化",
+    "Agnes AI张毅泷分享观点",
+    "每家企业拥有自己的智能"
+  ],
+  "category": "ai",
+  "tags": [
+    "产业AI",
+    "去中心化",
+    "Agnes AI",
+    "企业智能",
+    "MEET2027"
+  ],
+  "entities": [
+    "AI",
+    "Agnes AI",
+    "MEET2027"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/519504.html",
+  "publishedAt": "2026-12-26T01:41:15.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "92e74663946b92cf",
+  "status": "published"
+}

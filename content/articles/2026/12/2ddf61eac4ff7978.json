@@ -1,0 +1,32 @@
+{
+  "id": "2ddf61eac4ff7978",
+  "slug": "2ddf61eac4ff7978",
+  "titleZh": "马斯克罕见收购德国公司",
+  "titleOriginal": "罕见，马斯克刚收购了一家德国公司",
+  "summary": "马斯克收购一家德国公司，涉及‘需要制造制造机器的机器’相关业务。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "马斯克收购德国公司",
+    "涉及制造机器的制造设备业务",
+    "属于罕见的收购行为"
+  ],
+  "category": "ai",
+  "tags": [
+    "马斯克",
+    "收购",
+    "德国企业",
+    "制造业",
+    "人工智能"
+  ],
+  "entities": [],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/519455.html",
+  "publishedAt": "2026-12-25T06:46:15.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 52,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b6d49ceeca31aa74",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "41d41c321f602953",
+  "slug": "the-most-popular-moneyist-column-of-2026-came-from-a-man-in-",
+  "titleZh": "2026年最受欢迎的Moneyist专栏来自一位在沃尔玛工作的70岁男子",
+  "titleOriginal": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+  "summary": "其他热门信件关注社会保障的未来和一位价值8000美元的意大利之旅婚姻纠纷。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "热门专栏来源于沃尔玛70岁员工",
+    "内容涉及社会保障与婚姻纠纷",
+    "引发读者广泛关注"
+  ],
+  "category": "finance",
+  "tags": [
+    "Moneyist",
+    "专栏",
+    "社会保障",
+    "退休生活",
+    "读者投稿"
+  ],
+  "entities": [
+    "Moneyist",
+    "Walmart"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-25T11:30:00.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d2b9a0013c906188",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "507c87edf76e02c0",
+  "slug": "gpt-6-3-astra-507c87",
+  "titleZh": "GPT-6.3 Astra视频压缩算法被逆向",
+  "titleOriginal": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+  "summary": "GPT-6.3 Astra视频压缩算法被逆向，6.3 Astra薅羊毛行为被曝光。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "GPT-6.3 Astra视频压缩算法被逆向",
+    "6.3 Astra薅羊毛行为被曝光",
+    "算法细节被公开"
+  ],
+  "category": "ai",
+  "tags": [
+    "GPT-6.3",
+    "Astra",
+    "视频压缩",
+    "算法逆向",
+    "薅羊毛"
+  ],
+  "entities": [
+    "GPT",
+    "Astra"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/519541.html",
+  "publishedAt": "2026-12-26T01:53:26.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 50,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6449385af9d01517",
+  "status": "published"
+}

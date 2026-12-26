@@ -1,0 +1,36 @@
+{
+  "id": "4a5df7a8652c5122",
+  "slug": "worldshop-training-free-scene-editing-for-interactive-world-",
+  "titleZh": "WorldShop: 训练免疫场景编辑",
+  "titleOriginal": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+  "summary": "WorldShop 是一种训练免疫的框架，用于在世界模型的实时生成过程中进行编辑。通过将模型的上下文记忆投影到统一全景，应用编辑并同步变更，实现已生成内容的持久修改。相比最强基线，局部编辑成功率 97.0%，全局编辑成功率 99.0%，显著高于 80.0% 和 38.0%。",
+  "keyPoints": [
+    "训练免疫场景编辑框架",
+    "利用上下文记忆作为编辑界面",
+    "实现局部 97.0% 和全局 99.0% 编辑成功率"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "世界模型",
+    "编辑",
+    "训练免疫",
+    "内容生成"
+  ],
+  "entities": [
+    "WorldShop",
+    "Training Free Scene",
+    "Interactive World Models"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.41455v1",
+  "publishedAt": "2026-12-24T18:59:54.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 85,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "655a007bfed16cdc",
+  "status": "published"
+}

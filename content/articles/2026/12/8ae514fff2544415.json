@@ -1,0 +1,35 @@
+{
+  "id": "8ae514fff2544415",
+  "slug": "8-k-g-private-equity-lp-0002060316-filer",
+  "titleZh": "8-K - G-Private Equity LP (0002060316) (Filer)",
+  "titleOriginal": "8-K - G-Private Equity LP (0002060316) (Filer)",
+  "summary": "Filed: 2026-12-23 AccNo: 0001193125-26-508834 Size: 143 KB Item 3.02: Unregistered Sales of Equity Securities Item 7.01: Regulation FD Disclosure",
+  "keyPoints": [
+    "Filed: 2026-12-23 AccNo: 0001193125-26-…",
+    "8-K - G-Private Equity LP (0002060316) …",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "G Private Equity",
+    "Filer",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "G Private Equity",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2060316/000119312526508834/0001193125-26-508834-index.htm",
+  "publishedAt": "2026-12-23T22:23:14.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 35,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "bd695a1364568268",
+  "status": "published"
+}

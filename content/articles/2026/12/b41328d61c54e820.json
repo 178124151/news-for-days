@@ -1,0 +1,33 @@
+{
+  "id": "b41328d61c54e820",
+  "slug": "2026-was-the-year-ai-pace-quitting-became-a-thing",
+  "titleZh": "AI研究人员流行‘节奏退休’",
+  "titleOriginal": "2026 was the year AI pace-quitting became a thing",
+  "summary": "AI研究人员因担心发展步伐超出安全防范而非‘愤怒退休’，转而选择‘节奏退休’。这一趋势推动了2027年及以后超级智能赛道的监管呼声上升。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "AI研究人员因安全顾虑选择‘节奏退休’",
+    "发展步伐超出安全防范是主要原因",
+    "或将重塑2027年后超级智能赛道格局"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI研究",
+    "节奏退休",
+    "安全监管",
+    "超级智能"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+  "publishedAt": "2026-12-25T23:25:29.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 68,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "498b57cdca8a78a2",
+  "status": "published"
+}

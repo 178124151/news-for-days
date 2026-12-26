@@ -1,0 +1,40 @@
+{
+  "id": "78061b25cb75f812",
+  "slug": "ai-recording-device-maker-plaud-raised-a-73m-series-a-from-i",
+  "titleZh": "AI录音设备厂商 Plaud 完成 7300 万美元融资",
+  "titleOriginal": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
+  "summary": "AI录音设备 maker Plaud 完成 7300 万美元 Series A 融资，估值 10 亿美元，现有用户 300 万，企业客户 8000 家。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Plaud 获得 7300 万美元 Series A 融资",
+    "公司估值达 10 亿美元",
+    "拥有 300 万用户和 8000 家企业客户"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI硬件",
+    "融资",
+    "估值",
+    "人工智能",
+    "商业客户"
+  ],
+  "entities": [
+    "AI",
+    "Plaud",
+    "Series A",
+    "Vertex",
+    "Carbide",
+    "Aaron Mok",
+    "Inc"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261225/p6#a261225p6",
+  "publishedAt": "2026-12-25T11:50:00.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 78,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c74951d38da77cd6",
+  "status": "published"
+}

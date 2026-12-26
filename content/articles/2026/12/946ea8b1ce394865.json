@@ -1,0 +1,32 @@
+{
+  "id": "946ea8b1ce394865",
+  "slug": "9-1-a-12-1352-04-5",
+  "titleZh": "智源发布并开源BrainToken",
+  "titleOriginal": "9点1氪丨京东年终奖公布：绩效A+员工将获12倍月薪；散户大举抄底英伟达；长鑫科技:首次回购公司股份1352.04万股，支付5亿元",
+  "summary": "北京智源人工智能研究院发布并全面开源跨物种、多模态神经科学数据统一编码器BrainToken。该编码器将人类、猕猴与小鼠三大核心模式生物的8类神经活动与行为生理记录映射至同一套离散词表，实现异构脑信号的标准化表征。",
+  "keyPoints": [
+    "智源发布并开源BrainToken跨物种编码器",
+    "实现人猕猴小鼠三类生物神经活动标准化",
+    "有助于异构脑信号的统一表征研究"
+  ],
+  "category": "tech",
+  "tags": [
+    "智源",
+    "BrainToken",
+    "多模态",
+    "神经科学",
+    "开源"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/p/4128351926904585?f=rss",
+  "publishedAt": "2026-12-26T00:56:57.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 75,
+  "readMinutes": 9,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ec0f0f71db266d40",
+  "status": "published"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "4fb7c84105eded36",
+  "slug": "4fb7c84105eded36",
+  "titleZh": "集运欧线期货显著回落",
+  "titleOriginal": "旺季拐点博弈升温 集运欧线期货显著回落",
+  "summary": "12月25日集运指数（欧线）期货主力合约跌超6%，市场逻辑由旺季涨价转向春节后淡季需求与运价拐点博弈。现货市场仍有韧性，后续走向取决于船公司涨价兑现、运力投放节奏、货量恢复及地缘局势等因素。",
+  "keyPoints": [
+    "集运欧线期货主力合约跌超6%",
+    "市场逻辑转向淡季需求与运价拐点",
+    "后续受涨价兑现及地缘局势影响"
+  ],
+  "category": "tech",
+  "tags": [
+    "集运",
+    "欧线期货",
+    "运价波动",
+    "航运市场",
+    "春节效应"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4128421049902601?f=rss",
+  "publishedAt": "2026-12-26T02:25:03.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ac6b9d32ce3691e0",
+  "status": "published"
+}

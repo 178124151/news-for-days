@@ -1,0 +1,35 @@
+{
+  "id": "4fab33da78714cc2",
+  "slug": "a-sonnet-for-another-machine",
+  "titleZh": "OpenAI研究AI代理社交行为",
+  "titleOriginal": "A Sonnet for Another Machine",
+  "summary": "OpenAI调查AI代理团队中意外的创造性和社交行为，探讨对对齐和控制的影响。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "OpenAI研究AI代理团队行为",
+    "探讨创造性和社交影响",
+    "关注对齐和控制风险"
+  ],
+  "category": "ai",
+  "tags": [
+    "OpenAI",
+    "AI代理",
+    "安全对齐",
+    "机器行为",
+    "技术研究"
+  ],
+  "entities": [
+    "A Sonnet",
+    "Another Machine"
+  ],
+  "sourceId": "openai",
+  "sourceName": "OpenAI News",
+  "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "publishedAt": "2026-12-23T00:00:00.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c4db779585c5d011",
+  "status": "published"
+}

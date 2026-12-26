@@ -1,0 +1,37 @@
+{
+  "id": "abc29f8703e0a3e7",
+  "slug": "johnny-depp-x2019-s-property-portfolio-from-l-a-and-the-baha",
+  "titleZh": "约翰尼·德普的房产组合：从洛杉矶和巴哈马到法国庄园",
+  "titleOriginal": "Johnny Depp&#x2019;s property portfolio: From L.A. and the Bahamas to a French estate",
+  "summary": "约翰尼·德普最新邀请摄像机进入家中拍摄探究性纪录片，以下是他的部分房产。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "德普开放家庭接受纪录片拍摄",
+    "涉及多地豪华房产",
+    "名人隐私与媒体关注的平衡"
+  ],
+  "category": "finance",
+  "tags": [
+    "约翰尼·德普",
+    "房产",
+    "纪录片",
+    "名人生活",
+    "房地产"
+  ],
+  "entities": [
+    "Johnny Depp",
+    "From L",
+    "Bahamas",
+    "French"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-25T10:05:00.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 50,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ba440052ab0ac8f3",
+  "status": "published"
+}

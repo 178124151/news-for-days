@@ -1,0 +1,36 @@
+{
+  "id": "069067158b6c6cff",
+  "slug": "wam-beats-vla-on-most-tasks-in-a-controlled-comparison",
+  "titleZh": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+  "titleOriginal": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+  "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data.We present a controlle…",
+  "keyPoints": [
+    "Comparisons between vision-language-act…",
+    "We present a controlled comparison buil…",
+    "We pair each backbone with an independe…"
+  ],
+  "category": "ai",
+  "tags": [
+    "WAM Beats VLA",
+    "Most Tasks",
+    "AI",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "WAM Beats VLA",
+    "Most Tasks",
+    "Controlled Comparison"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.41454v1",
+  "publishedAt": "2026-12-24T18:59:52.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 30,
+  "readMinutes": 3,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "041bc339100f86fd",
+  "status": "published"
+}

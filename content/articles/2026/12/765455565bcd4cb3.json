@@ -1,0 +1,32 @@
+{
+  "id": "765455565bcd4cb3",
+  "slug": "765455565bcd4cb3",
+  "titleZh": "保险‘开门红’激战正酣",
+  "titleOriginal": "保险“开门红”激战正酣：大单频现 银保发力",
+  "summary": "保险业2027年‘开门红’激战正酣，分红险成为险企主推产品。保险代理人跟进大额保单，银行渠道加紧对接高净值客户。存款利率走低促使部分客户重视保险的长期储蓄、养老规划和财富传承功能。",
+  "keyPoints": [
+    "保险业‘开门红’竞争白热化",
+    "分红险成为险企主推产品",
+    "客户开始重视保险的长期储蓄和养老功能"
+  ],
+  "category": "tech",
+  "tags": [
+    "保险",
+    "开门红",
+    "分红险",
+    "银保渠道",
+    "财富传承"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4128418382784002?f=rss",
+  "publishedAt": "2026-12-26T02:10:07.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 62,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7668b6e42b93a72b",
+  "status": "published"
+}

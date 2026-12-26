@@ -1,0 +1,34 @@
+{
+  "id": "41ca1e71c1d1023b",
+  "slug": "smolswarm-learning-to-collaborate-through-self-distillation",
+  "titleZh": "SmolSwarm：通过自蒸馏学习协作",
+  "titleOriginal": "SmolSwarm: learning to collaborate through self-distillation",
+  "summary": "Hugging Face发布SmolSwarm研究，探讨AI代理通过自蒸馏机制学习协作的方法。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "SmolSwarm研究AI代理协作",
+    "采用自蒸馏方法",
+    "Hugging Face发布相关研究"
+  ],
+  "category": "ai",
+  "tags": [
+    "Hugging Face",
+    "SmolSwarm",
+    "代理协作",
+    "自蒸馏",
+    "机器学习"
+  ],
+  "entities": [
+    "SmolSwarm"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/smolswarm",
+  "publishedAt": "2026-12-17T00:00:00.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 65,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "fe23f7137eec08d9",
+  "status": "published"
+}

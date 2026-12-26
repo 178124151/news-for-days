@@ -1,0 +1,36 @@
+{
+  "id": "a281e139c9cac535",
+  "slug": "coinbase-says-attackers-exploited-a-bug-to-steal-a-small-amo",
+  "titleZh": "Coinbase称攻击者利用漏洞盗取少量公司资金",
+  "titleOriginal": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
+  "summary": "Coinbase表示，攻击者利用漏洞盗取少量公司资金，并非客户资产。此前分析师曾标记约8000万美元的提现异常。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "攻击者利用漏洞盗取公司资金",
+    "非涉及客户资产",
+    "分析师曾标记约8000万美元提现异常"
+  ],
+  "category": "tech",
+  "tags": [
+    "Coinbase",
+    "安全漏洞",
+    "公司资金",
+    "客户资产",
+    "提现异常"
+  ],
+  "entities": [
+    "Coinbase",
+    "Helen Partz",
+    "Cointelegraph"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261225/p9#a261225p9",
+  "publishedAt": "2026-12-25T14:35:00.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "29989c05f31c4fc4",
+  "status": "published"
+}

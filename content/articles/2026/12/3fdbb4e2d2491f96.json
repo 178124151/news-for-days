@@ -1,0 +1,32 @@
+{
+  "id": "3fdbb4e2d2491f96",
+  "slug": "8-30",
+  "titleZh": "北京印发金融业发展规划 部署30项任务",
+  "titleOriginal": "北京印发“十五五”金融业发展规划 部署8方面30项任务",
+  "summary": "北京印发《十五五》金融业发展规划，聚焦八大方面部署30项重点任务。包括健全现代金融市场体系、推动北京证券交易所深化改革等。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "聚焦八大方面部署30项重点任务",
+    "健全现代金融市场体系",
+    "推动北京证券交易所深化改革"
+  ],
+  "category": "tech",
+  "tags": [
+    "北京",
+    "金融业",
+    "十五五规划",
+    "市场体系",
+    "交易所改革"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4128370768258561?f=rss",
+  "publishedAt": "2026-12-26T01:56:18.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "36d91541d086223d",
+  "status": "published"
+}

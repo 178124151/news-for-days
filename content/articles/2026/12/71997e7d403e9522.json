@@ -1,0 +1,35 @@
+{
+  "id": "71997e7d403e9522",
+  "slug": "japans-megabanks-are-betting-billions-on-indias-credit-boom",
+  "titleZh": "日本银行押注印度信贷繁荣",
+  "titleOriginal": "Japan’s megabanks are betting billions on India’s credit boom",
+  "summary": "日本银行巨头正押注数十亿美元于印度的增长，而西方贷款机构则谨慎关注该市场的扩张。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "日本银行押注印度信贷市场",
+    "西方贷款机构持谨慎观望态度",
+    "印日金融合作加深"
+  ],
+  "category": "finance",
+  "tags": [
+    "日本银行",
+    "印度信贷",
+    "跨境投资",
+    "金融扩张",
+    "市场机会"
+  ],
+  "entities": [
+    "Japan",
+    "India"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+  "publishedAt": "2026-12-23T05:07:39.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a7179e7b8231c87e",
+  "status": "published"
+}

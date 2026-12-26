@@ -1,0 +1,35 @@
+{
+  "id": "d47f9c56e02c8538",
+  "slug": "the-controversial-rosebank-oil-field-in-britain-highlights-a",
+  "titleZh": "英国罗斯巴克油田凸显全球能源张力",
+  "titleOriginal": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+  "summary": "罗斯巴克油田成为了政府在经济与气候变化之间寻找平衡的试金石。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "罗斯巴克油田成为经济与气息平衡试金石",
+    "突显全球能源政策的张力",
+    "英国罗斯巴克油田凸显全球能源张力"
+  ],
+  "category": "finance",
+  "tags": [
+    "能源政策",
+    "气候变化",
+    "罗斯巴克",
+    "北海",
+    "经济发展"
+  ],
+  "entities": [
+    "Rosebank",
+    "Britain"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+  "publishedAt": "2026-12-24T06:07:43.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "8e99750ad937abb1",
+  "status": "published"
+}

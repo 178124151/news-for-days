@@ -1,0 +1,37 @@
+{
+  "id": "c1aa557eb741ddea",
+  "slug": "i-x2019-m-the-secret-santa-for-an-unpopular-co-worker-do-i-b",
+  "titleZh": "秘密圣诞老人送礼困惑：是否购买《如何赢朋友》",
+  "titleOriginal": "I&#x2019;m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of &#x2018;How to Win Friends and Influence People&#x2019;?",
+  "summary": "针对不受欢迎的同事，Secret Santa 是否购买《如何赢朋友与影响人》25 美元版本引发讨论。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Secret Santa 送礼对象是不受欢迎的同事",
+    "考虑购买《如何赢朋友与影响人》作为礼物",
+    "礼物价格为 25 美元"
+  ],
+  "category": "finance",
+  "tags": [
+    "办公室文化",
+    "礼物",
+    "人际关系",
+    "Secret Santa",
+    "职场沟通"
+  ],
+  "entities": [
+    "Secret Santa",
+    "Do I",
+    "Win Friends",
+    "Influence People"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-25T19:15:00.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ab363e925c8e6be6",
+  "status": "published"
+}

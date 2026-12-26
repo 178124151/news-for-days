@@ -1,0 +1,36 @@
+{
+  "id": "28c506d15145ddfc",
+  "slug": "uae-spy-sheikh-gives-up-49-stake-in-trump-familys-proposed-c",
+  "titleZh": "UAE ‘Spy Sheikh’ 放弃 Trump 家族加密银行 49% 股份",
+  "titleOriginal": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+  "summary": "据称 UAE ‘Spy Sheikh’ 放弃了 Trump 家族所提议加密银行 49% 的股份，此举因民主党准备调查 UAE 投资及随后的美国政策决策而发生。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "UAE ‘Spy Sheikh’ 放弃 Trump 家族加密银行 49% 股份",
+    "原因涉及民主党的调查",
+    "涉及 UAE 投资与美国政策的关联"
+  ],
+  "category": "finance",
+  "tags": [
+    "加密货币",
+    "UAE",
+    "特朗普",
+    "金融监管",
+    "投资退出"
+  ],
+  "entities": [
+    "UAE",
+    "Spy Sheikh",
+    "Trump"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+  "publishedAt": "2026-12-25T00:22:25.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 82,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "912e13efd0a77ee3",
+  "status": "published"
+}

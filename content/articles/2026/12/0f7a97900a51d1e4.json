@@ -1,0 +1,34 @@
+{
+  "id": "0f7a97900a51d1e4",
+  "slug": "ai-is-accelerating-cyberattacks-the-playbook-looks-familiar",
+  "titleZh": "AI加速网络攻击 手法依旧熟悉",
+  "titleOriginal": "AI is accelerating cyberattacks. The playbook looks familiar",
+  "summary": "人工智能正在改变网络安全专家的游戏规则，但黑客仍在使用熟悉的破门手段。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "AI正在改变网络安全格局",
+    "黑客仍使用熟悉的破门手段",
+    "专家面临新旧并存的挑战"
+  ],
+  "category": "finance",
+  "tags": [
+    "网络安全",
+    "人工智能",
+    "网络攻击",
+    "金融科技",
+    "风险管理"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+  "publishedAt": "2026-12-25T12:00:01.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7f937a0e824044ae",
+  "status": "published"
+}

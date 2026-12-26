@@ -1,0 +1,33 @@
+{
+  "id": "b45f6d284ed2ea57",
+  "slug": "a-look-back-at-the-european-unicorns-of-2026",
+  "titleZh": "2026年欧洲独角兽新增57家",
+  "titleOriginal": "A look back at the European unicorns of 2026",
+  "summary": "2026年欧洲共产生57家独角兽，均值超过每周一家。这标志着欧洲科技创新活跃度的持续提升。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "2026年欧洲新增57家独角兽",
+    "均值超过每周一家新公司",
+    "欧洲科技创新活跃度提升"
+  ],
+  "category": "tech",
+  "tags": [
+    "欧洲独角兽",
+    "科技创新",
+    "创业生态",
+    "投资热度"
+  ],
+  "entities": [
+    "European"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+  "publishedAt": "2026-12-25T23:45:00.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e70f51c03533f728",
+  "status": "published"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "995fb32450b59999",
+  "slug": "mapping-the-ai-evaluation-ecosystem-expertise-access-and-ope",
+  "titleZh": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "titleOriginal": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "summary": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Mapping the AI Evaluation Ecosystem: Ex…",
+    "Mapping the AI Evaluation Ecosystem: Ex…",
+    "详见原文"
+  ],
+  "category": "ai",
+  "tags": [
+    "Mapping",
+    "AI Evaluation Ecosystem",
+    "AI",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Mapping",
+    "AI Evaluation Ecosystem",
+    "Expertise",
+    "Access",
+    "Openness"
+  ],
+  "sourceId": "huggingface",
+  "sourceName": "Hugging Face",
+  "sourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "publishedAt": "2026-12-17T00:00:00.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 38,
+  "readMinutes": 2,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "43f62c60a3bff58d",
+  "status": "published"
+}

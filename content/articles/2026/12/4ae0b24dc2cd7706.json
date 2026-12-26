@@ -1,0 +1,36 @@
+{
+  "id": "4ae0b24dc2cd7706",
+  "slug": "8-k-commerce-com-inc-0001626450-filer",
+  "titleZh": "8-K - Commerce.com, Inc. (0001626450) (Filer)",
+  "titleOriginal": "8-K - Commerce.com, Inc. (0001626450) (Filer)",
+  "summary": "Filed: 2026-12-23 AccNo: 0001193125-26-508832 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 3.03: Material Modifications to Rights of Security Holders Item 8.01: Other Events…",
+  "keyPoints": [
+    "Filed: 2026-12-23 AccNo: 0001193125-26-…",
+    "8-K - Commerce.com, Inc. (0001626450) (…",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "Commerce",
+    "Inc",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Commerce",
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/0001193125-26-508832-index.htm",
+  "publishedAt": "2026-12-23T22:22:51.000Z",
+  "fetchedAt": "2026-12-26T02:33:59.240Z",
+  "importance": 35,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "5035d2382982ce64",
+  "status": "published"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "7630ac30723afab9",
+  "slug": "rsi-openjiuwen",
+  "titleZh": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+  "titleOriginal": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+  "summary": "介绍openJiuwen工具，从精准归因到能力演进，旨在解决RSI盲目试错问题。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "openJiuwen工具上线",
+    "实现RSI轨迹归因",
+    "支持能力演进分析"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "RSI",
+    "工具"
+  ],
+  "entities": [
+    "RSI"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/519664.html",
+  "publishedAt": "2026-12-26T06:31:51.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a2216201ce434e7e",
+  "status": "published"
+}

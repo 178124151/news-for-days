@@ -1,0 +1,36 @@
+{
+  "id": "8ecca1847cde2997",
+  "slug": "8-k-alico-inc-0000003545-filer",
+  "titleZh": "ALICO INC 高管变动",
+  "titleOriginal": "8-K - ALICO, INC. (0000003545) (Filer)",
+  "summary": "ALICO INC 于2026年12月23日提交8-K文件，涉及高管离任、董事选举及高管补偿安排等事项。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "高管离任或当选",
+    "董事会成员变动",
+    "高管补偿安排调整"
+  ],
+  "category": "policy",
+  "tags": [
+    "公司治理",
+    "高管变动",
+    "证券披露",
+    "合规",
+    "企业变动"
+  ],
+  "entities": [
+    "ALICO",
+    "INC",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/3545/000119312526508828/0001193125-26-508828-index.htm",
+  "publishedAt": "2026-12-23T22:21:13.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "049b93a3bd9c762a",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "b7c28932c7641bac",
+  "slug": "decide-this-for-me-should-we-ditch-nyc-with-our-2-young-kids",
+  "titleZh": "带两个孩子离开纽约，搬往乡村生活该如何抉择？",
+  "titleOriginal": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
+  "summary": "CNBC Make It专栏作家Nell McShane Wulfhart就读者关于带两个孩子离开纽约搬乡村的提问提供建议，这是她建议专栏的首期节目。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "涉及带两个孩子离开纽约的生活抉择",
+    "专栏作家Nell McShane Wulfhart提供建议",
+    "这是建议专栏的首期节目"
+  ],
+  "category": "finance",
+  "tags": [
+    "生活方式",
+    "搬家决策",
+    "育儿",
+    "纽约",
+    "乡村生活"
+  ],
+  "entities": [
+    "Decide",
+    "NYC"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
+  "publishedAt": "2026-12-26T14:06:01.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 50,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2c1a57966bd719a3",
+  "status": "published"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "8ce94569cc7842d9",
+  "slug": "a-look-at-a-cluster-of-chip-design-and-testing-operations-in",
+  "titleZh": "墨西西芯片设测集群崛起，服务器硬件出口超车辆",
+  "titleOriginal": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
+  "summary": "Financial Times报道，墨西西服务器相关硬件出口已超越车辆出口。美国基础设施支出正燃墨西科技出口激增，但该国希望在芯片设计和测试领域分得更多蛋糕。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "墨西服务器硬件出口超车辆出口",
+    "美国基础设施支出推动墨西科技出口激增",
+    "墨西希望在芯片设计测试领域分得更多蛋糕"
+  ],
+  "category": "tech",
+  "tags": [
+    "墨西",
+    "服务器硬件",
+    "出口",
+    "芯片设计",
+    "美国基建"
+  ],
+  "entities": [
+    "Mexico",
+    "Mexican",
+    "Christine Murray",
+    "Financial Times"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261226/p10#a261226p10",
+  "publishedAt": "2026-12-27T01:10:01.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f2b6eeb209e534cb",
+  "status": "published"
+}

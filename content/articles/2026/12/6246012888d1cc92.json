@@ -1,0 +1,35 @@
+{
+  "id": "6246012888d1cc92",
+  "slug": "sk-hbm4e",
+  "titleZh": "SK海力士完成HBM4E研发提前量产",
+  "titleOriginal": "SK海力士宣布完成HBM4E的研发并提前启动量产",
+  "summary": "SK海力士宣布完成面向AI的下一代DRAM新产品HBM4E开发，并提前开始量产。该产品引脚速率达16Gbps以上，实现业界最高水平数据处理速度，能效提升20%以上，满足客户多样化人工智能系统性能要求。",
+  "keyPoints": [
+    "完成HBM4E研发并提前启动量产",
+    "引脚速率达16Gbps以上，实现业界最高数据处理速度",
+    "能效提升20%以上，满足AI系统性能要求"
+  ],
+  "category": "tech",
+  "tags": [
+    "SK海力士",
+    "HBM4E",
+    "AI芯片",
+    "DRAM",
+    "量产"
+  ],
+  "entities": [
+    "SK",
+    "HBM4E"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4129752780072456?f=rss",
+  "publishedAt": "2026-12-27T01:29:39.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "71dc79a36a7af05b",
+  "status": "published"
+}

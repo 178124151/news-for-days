@@ -1,0 +1,33 @@
+{
+  "id": "628afe31e3d14c03",
+  "slug": "5-deepseek-api",
+  "titleZh": "千次才5元！DeepSeek开放图片搜索API",
+  "titleOriginal": "千次才5元！DeepSeek开放图片搜索API",
+  "summary": "DeepSeek开放图片搜索API，支持以文搜图、以图搜图及局部区域搜索功能。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "API开放图片搜索",
+    "支持文搜图和图搜图",
+    "提供局部区域搜索"
+  ],
+  "category": "ai",
+  "tags": [
+    "DeepSeek",
+    "API",
+    "图片搜索"
+  ],
+  "entities": [
+    "DeepSeek",
+    "API"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/519626.html",
+  "publishedAt": "2026-12-26T06:14:29.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 82,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0fcc920241832cef",
+  "status": "published"
+}

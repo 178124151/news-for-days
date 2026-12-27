@@ -1,0 +1,30 @@
+{
+  "id": "661b862c50ed32c6",
+  "slug": "661b862c50ed32c6",
+  "titleZh": "上海出租车新政：行政垄断旧管制体系的复归",
+  "titleOriginal": "上海出租车新政：行政垄断旧管制体系的复归",
+  "summary": "上海出租车新政试图回到以运力调控为核心的牌照化管理老路，将网约车套入传统巡游出租车牌照管制框架，被指逆流而行。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "新政回归牌照化管理",
+    "网约车被重新套入传统框架",
+    "被指逆流而行"
+  ],
+  "category": "finance",
+  "tags": [
+    "上海",
+    "出租车",
+    "网约车"
+  ],
+  "entities": [],
+  "sourceId": "ftchinese",
+  "sourceName": "FT中文网",
+  "sourceUrl": "https://www.ftchinese.com/story/295df206-6b4a-4f86-92c6-049fcd7b352e",
+  "publishedAt": "2026-12-24T16:00:00.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7afce0ad4b1efbfe",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "61bfc7c2b1ccca4f",
+  "slug": "u-s-navy-warship-spotted-off-cuba-as-fears-of-a-strike-grow",
+  "titleZh": "美国海军舰船现身古巴海域",
+  "titleOriginal": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+  "summary": "据CNBC报道，圣诞夜有美国海军舰船被巡游乘客在古巴海域 spotted。美国官员正权衡可能的军事选项，因担心袭击而加剧紧张局势。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "美国海军舰船现身古巴海域",
+    "圣诞夜有美国海军舰船被巡游乘客 spotted",
+    "美国官员权衡可能的军事选项"
+  ],
+  "category": "finance",
+  "tags": [
+    "美国海军",
+    "古巴",
+    "军事",
+    "安全",
+    "圣诞夜"
+  ],
+  "entities": [
+    "Navy",
+    "Cuba"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+  "publishedAt": "2026-12-26T21:04:40.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "06b4587e1ed6a2c7",
+  "status": "published"
+}

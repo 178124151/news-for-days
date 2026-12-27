@@ -1,0 +1,35 @@
+{
+  "id": "61370bd397a66a47",
+  "slug": "north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-s",
+  "titleZh": "北韩黑客或利用AI和社交工程进行加密货币盗窃",
+  "titleOriginal": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "summary": "北韩黑客在今年一度导致币安暂停提现的6.3亿美元攻击前， reportedly 入侵至少五家加密货币交易所员工电脑。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "北韩黑客利用AI和社交工程攻击加密货币行业",
+    "曾入侵至少五家加密货币交易所员工电脑",
+    "导致币安暂停提现的6.3亿美元规模攻击"
+  ],
+  "category": "tech",
+  "tags": [
+    "加密货币",
+    "黑客",
+    "北韩",
+    "AI",
+    "网络安全"
+  ],
+  "entities": [
+    "North Korean",
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "publishedAt": "2026-12-26T21:30:32.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a6faddf9483d1182",
+  "status": "published"
+}

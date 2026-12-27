@@ -1,0 +1,32 @@
+{
+  "id": "6de3175d0fe43fb9",
+  "slug": "its-a-tough-time-for-influencers",
+  "titleZh": "网红经济寒冬：大多数网红财务受损",
+  "titleOriginal": "It’s a tough time for influencers",
+  "summary": "网红财务前景出现明显下滑，大多数网红面临困难。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "网红财务前景整体下滑",
+    "大多数网红面临经济压力",
+    "行业进入调整期"
+  ],
+  "category": "tech",
+  "tags": [
+    "网红",
+    "经济",
+    "内容创作",
+    "行业趋势",
+    "科技"
+  ],
+  "entities": [],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+  "publishedAt": "2026-12-26T20:56:38.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e9db351d6b7ddd59",
+  "status": "published"
+}

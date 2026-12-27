@@ -1,0 +1,36 @@
+{
+  "id": "46c7cc2a346a8b7b",
+  "slug": "looped-weight-space-programming-llm-written-transformers-for",
+  "titleZh": "循环权重空间编程：LLM编写的Transformer用于长算法推理",
+  "titleOriginal": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+  "summary": "研究提出了循环权重空间编程方法。LLM被要求将算法的单步写入Transformer的权重中，循环Transformer重复该块以适应输入长度。在Maze-Hard测试集上，拥有20K权重的写入Transformer解出100%测试迷宫，而梯度下降在同一架构上解出0%。",
+  "keyPoints": [
+    "LLM编写的写入Transformer在Maze-Hard上解出100%测试迷…",
+    "写入Transformer的权重可外推至100,000 x 100,000规模…",
+    "在八个额外基准测试中达到100%准准确，单次Token成本仅1至37美元"
+  ],
+  "category": "ai",
+  "tags": [
+    "写入Transformer",
+    "循环权重空间编程",
+    "算法推理",
+    "大语言模型",
+    "泛化能力"
+  ],
+  "entities": [
+    "Looped Weight Space",
+    "LLM Written Transformers",
+    "Long Algorithmic Reasoning"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.41432v1",
+  "publishedAt": "2026-12-24T18:56:31.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 78,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e6df4295666ffdd2",
+  "status": "published"
+}

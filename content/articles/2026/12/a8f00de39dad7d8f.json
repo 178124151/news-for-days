@@ -1,0 +1,36 @@
+{
+  "id": "a8f00de39dad7d8f",
+  "slug": "8-k-citius-pharmaceuticals-inc-0001506251-filer",
+  "titleZh": "Citius Pharmaceuticals 业绩与财务状况",
+  "titleOriginal": "8-K - Citius Pharmaceuticals, Inc. (0001506251) (Filer)",
+  "summary": "Citius Pharmaceuticals 于2026年12月23日提交8-K文件，披露业务运营结果及财务状况，并提交相关财务报表和展品。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "披露经营业绩变动",
+    "财务状况报告",
+    "提交财务报表及展品"
+  ],
+  "category": "policy",
+  "tags": [
+    "财务披露",
+    "业绩报告",
+    "合规",
+    "公司动态",
+    "证券监管"
+  ],
+  "entities": [
+    "Citius Pharmaceuticals",
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026132618/0001213900-26-132618-index.htm",
+  "publishedAt": "2026-12-23T22:20:14.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b755ea7e9d61c8cb",
+  "status": "published"
+}

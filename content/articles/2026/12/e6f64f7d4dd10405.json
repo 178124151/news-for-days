@@ -1,0 +1,32 @@
+{
+  "id": "e6f64f7d4dd10405",
+  "slug": "minimax-20",
+  "titleZh": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+  "titleOriginal": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+  "summary": "腾讯云联合MiniMax完成20余项沙箱优化，旨在为大模型强化学习提速。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "完成20余项沙箱优化",
+    "腾讯云联合MiniMax",
+    "提速大模型强化学习"
+  ],
+  "category": "ai",
+  "tags": [
+    "腾讯云",
+    "MiniMax",
+    "强化学习"
+  ],
+  "entities": [
+    "MiniMax"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/519501.html",
+  "publishedAt": "2026-12-25T07:33:54.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 75,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "936272b480714054",
+  "status": "published"
+}

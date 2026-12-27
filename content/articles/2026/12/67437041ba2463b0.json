@@ -1,0 +1,37 @@
+{
+  "id": "67437041ba2463b0",
+  "slug": "rua-r1-scaling-reinforcement-learning-across-heterogeneous-s",
+  "titleZh": "RUA-R1跨模拟器强化学习训练",
+  "titleOriginal": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+  "summary": "提出RUA-R1通用机器人使用代理，利用Qwen3.8-27B通过在线强化学习在13890个场景中跨七个模拟器、五个物理引擎和十个机器人本体训练。通过几何感知、动作分块和共享坐标系等方法实现跨本体探索，并采用前沿采样策略维持性能提升。",
+  "keyPoints": [
+    "跨模拟器跨物理引擎跨本体训练",
+    "利用几何感知和动作分块实现跨本体迁移",
+    "前沿采样策略维持跨域性能提升"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "机器人",
+    "强化学习",
+    "跨模拟器",
+    "通用代理"
+  ],
+  "entities": [
+    "RUA R1",
+    "Scaling Reinforcement Learning",
+    "Heterogeneous Simulators",
+    "Robot Use Agents"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.41437v1",
+  "publishedAt": "2026-12-24T18:58:11.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 80,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "96ec128b7c3cff84",
+  "status": "published"
+}

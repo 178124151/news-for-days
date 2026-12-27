@@ -1,0 +1,36 @@
+{
+  "id": "a2aa50b25ac54bd7",
+  "slug": "8-k-citius-oncology-inc-0001851484-filer",
+  "titleZh": "CITIUS ONCOLOGY 业绩与财务状况",
+  "titleOriginal": "8-K - CITIUS ONCOLOGY, INC. (0001851484) (Filer)",
+  "summary": "CITIUS ONCOLOGY 于2026年12月23日提交8-K文件，披露业务运营结果及财务状况，并提交相关财务报表和展品。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "披露经营业绩变动",
+    "财务状况报告",
+    "提交财务报表及展品"
+  ],
+  "category": "policy",
+  "tags": [
+    "财务披露",
+    "业绩报告",
+    "合规",
+    "公司动态",
+    "证券监管"
+  ],
+  "entities": [
+    "CITIUS ONCOLOGY",
+    "INC",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/0001213900-26-132617-index.htm",
+  "publishedAt": "2026-12-23T22:20:14.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "fe3526bc94cb8f9c",
+  "status": "published"
+}

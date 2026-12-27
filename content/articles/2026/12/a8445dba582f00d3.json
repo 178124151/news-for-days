@@ -1,0 +1,32 @@
+{
+  "id": "a8445dba582f00d3",
+  "slug": "it-pays-to-book-your-spring-break-flight-now-x2014-yes-durin",
+  "titleZh": "现在预订春季假期机票，即使在节假日也能省钱",
+  "titleOriginal": "It pays to book your spring-break flight now &#x2014; yes, during the holidays &#x2014; if you use this travel hack",
+  "summary": "虽然预订2027年春季航班可能显得提前，但热门航线机票可能快速上涨。文章介绍了在机票下跌时保护自己的方法。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "建议现在预订2027年春季航班",
+    "热门航线机票可能快速上涨",
+    "提供在机票下跌时的保护方法"
+  ],
+  "category": "finance",
+  "tags": [
+    "旅行技巧",
+    "航班预订",
+    "春季假期",
+    "机票价格",
+    "理财"
+  ],
+  "entities": [],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-26T18:38:00.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "cb88f6ecd67012fc",
+  "status": "published"
+}

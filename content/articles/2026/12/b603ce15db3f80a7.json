@@ -1,0 +1,35 @@
+{
+  "id": "b603ce15db3f80a7",
+  "slug": "buffetts-children-remain-in-control-at-berkshire-for-now",
+  "titleZh": "伯克希尔仍由巴菲特子女掌控...暂时",
+  "titleOriginal": "Buffett's children remain in control at Berkshire... for now",
+  "summary": "沃伦·巴菲特遗产现为伯克希尔哈撒韦股东投票权近30%股份的官方所有者，子女目前仍掌控公司。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "巴菲特遗产持有近30%伯克希尔投票权",
+    "子女目前仍掌控公司控制权",
+    "情况可能随时间推移而变化"
+  ],
+  "category": "finance",
+  "tags": [
+    "巴菲特",
+    "伯克希尔",
+    "公司治理",
+    "股权结构",
+    "传承"
+  ],
+  "entities": [
+    "Buffett",
+    "Berkshire"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+  "publishedAt": "2026-12-26T13:52:10.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5f3ab92ba7c4cdde",
+  "status": "published"
+}

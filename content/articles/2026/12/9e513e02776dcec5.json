@@ -1,0 +1,33 @@
+{
+  "id": "9e513e02776dcec5",
+  "slug": "2027-ai-vibe-coding",
+  "titleZh": "2027年AI+芯片会像Vibe Coding一样爆发",
+  "titleOriginal": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+  "summary": "对话北坡，探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "AI赋能芯片设计",
+    "讨论数据壁垒",
+    "分析行业竞争格局"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "芯片",
+    "北坡"
+  ],
+  "entities": [
+    "AI",
+    "Vibe Coding"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/519644.html",
+  "publishedAt": "2026-12-26T06:25:13.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 78,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d37c0c473d2f366b",
+  "status": "published"
+}

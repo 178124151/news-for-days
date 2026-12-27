@@ -1,0 +1,32 @@
+{
+  "id": "fecb907656da644c",
+  "slug": "10-55-1600",
+  "titleZh": "微短剧产业爆发：产量同比增长1600%，AI占比超94%",
+  "titleOriginal": "今年前10个月全国上线微短剧近55万部，产量暴涨1600%",
+  "summary": "今年前10个月全国上线微短剧近55万部，产量同比增长1600%。AI生成剧本占比超94%，创作模式迎来颠覆性变革。海外市场收入预计2026年达60亿至90亿美元，规模持续扩大。",
+  "keyPoints": [
+    "微短剧产量同比增长1600%，规模快速扩大",
+    "AI生成剧本占比超94%，创作模式发生变革",
+    "海外市场规模预计2026年达60亿至90亿美元"
+  ],
+  "category": "tech",
+  "tags": [
+    "微短剧",
+    "AI",
+    "内容创作",
+    "出海",
+    "文化产业"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4129805720266503?f=rss",
+  "publishedAt": "2026-12-27T01:43:34.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 90,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "4231dc3664769c46",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "fde48c65bd321c73",
+  "slug": "strongly-language-centric-causal-world-models",
+  "titleZh": "语言中心世界模型提升稳定性与记忆",
+  "titleOriginal": "Strongly Language-Centric Causal World Models",
+  "summary": "研究提出强语言中心世界模型，通过语言模型生成密集状态描述，配合流匹配视频生成器作为渲染器，两者共享注意力并联合训练。在世界模型核心挑战——rollout稳定性和记忆方面，该设计显著提升性能。",
+  "keyPoints": [
+    "语言模型生成密集状态描述",
+    "视频生成器作为渲染器辅助",
+    "显著提升rollout稳定性与记忆能力"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "世界模型",
+    "语言建模",
+    "强化学习",
+    "视频生成"
+  ],
+  "entities": [
+    "Strongly Language Centric"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.41447v1",
+  "publishedAt": "2026-12-24T18:59:21.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 85,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3e70c037558ccf62",
+  "status": "published"
+}

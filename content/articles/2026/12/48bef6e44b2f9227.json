@@ -1,0 +1,37 @@
+{
+  "id": "48bef6e44b2f9227",
+  "slug": "an-ai-attack-on-a-central-bank-and-ubs-in-miami-one-banks-10",
+  "titleZh": "斯维尔集团2027年10大预测：央行网络攻击、UBS搬迁迈阿密",
+  "titleOriginal": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+  "summary": "斯维尔集团发布2027年市场十大情景，包括央行遭遇网络攻击、UBS可能搬迁至迈阿密以及减肥药可能削减包装食品需求。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "斯维尔集团发布2027年市场十大情景",
+    "预测可能出现央行网络攻击事件",
+    "UBS可能搬迁至迈阿密"
+  ],
+  "category": "finance",
+  "tags": [
+    "市场预测",
+    "金融科技",
+    "UBS",
+    "网络安全",
+    "2027展望"
+  ],
+  "entities": [
+    "An AI",
+    "UBS",
+    "Miami",
+    "One"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+  "publishedAt": "2026-12-26T06:00:01.000Z",
+  "fetchedAt": "2026-12-27T01:49:09.596Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "aa187c80d692b4e1",
+  "status": "published"
+}

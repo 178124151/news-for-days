@@ -1,0 +1,38 @@
+{
+  "id": "c028040a8127909c",
+  "slug": "claude-code-agent-rag-harness",
+  "titleZh": "量子位：暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本",
+  "titleOriginal": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+  "summary": "量子位报道，Claude Code之父提出终极目标是亲手下架Claude Code，并观点称多Agent未涌现、RAG不如纯文本、好框架都在狂删Harness。",
+  "keyPoints": [
+    "Claude Code之父称多Agent未涌现",
+    "RAG不如纯文本效果",
+    "好框架都在狂删Harness"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "Claude Code",
+    "多Agent",
+    "RAG",
+    "Harness"
+  ],
+  "entities": [
+    "Claude",
+    "Claude Code",
+    "Agent",
+    "RAG",
+    "Harness"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/519770.html",
+  "publishedAt": "2026-12-27T02:20:08.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "cefc550f052badc4",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2c5e09c4174b6e1d",
+  "slug": "237-openai-ai",
+  "titleZh": "237行代码干翻神经网络",
+  "titleOriginal": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+  "summary": "量子位报道 OpenAI 翁家翌用 237 行纯代码挑战神经网络基础，探讨神经网络是否仅为通向 AGI 的脚手架。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "翁家翌用 237 行代码挑战神经网络",
+    "质疑神经网络是否仅为 AGI 脚手架",
+    "探讨 AI 基础理论与常识"
+  ],
+  "category": "ai",
+  "tags": [
+    "OpenAI",
+    "翁家翌",
+    "神经网络",
+    "AGI",
+    "代码挑战"
+  ],
+  "entities": [
+    "OpenAI",
+    "AI"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/519778.html",
+  "publishedAt": "2026-12-27T04:32:38.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "de59fd63eb8eb68f",
+  "status": "published"
+}

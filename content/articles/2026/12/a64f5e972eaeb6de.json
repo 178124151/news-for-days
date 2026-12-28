@@ -1,0 +1,35 @@
+{
+  "id": "a64f5e972eaeb6de",
+  "slug": "8-k-ispecimen-inc-0001558569-filer",
+  "titleZh": "8-K - iSpecimen Inc. (0001558569) (Filer)",
+  "titleOriginal": "8-K - iSpecimen Inc. (0001558569) (Filer)",
+  "summary": "Filed: 2026-12-23 AccNo: 0001213900-26-132611 Size: 287 KB Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 5.03: Amendments to Articles …",
+  "keyPoints": [
+    "Filed: 2026-12-23 AccNo: 0001213900-26-…",
+    "8-K - iSpecimen Inc. (0001558569) (File…",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "Inc",
+    "Filer",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026132611/0001213900-26-132611-index.htm",
+  "publishedAt": "2026-12-23T22:16:51.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 35,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "6d0fb38b72dc1bdc",
+  "status": "published"
+}

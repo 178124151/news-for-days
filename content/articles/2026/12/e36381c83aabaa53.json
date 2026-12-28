@@ -1,0 +1,32 @@
+{
+  "id": "e36381c83aabaa53",
+  "slug": "15",
+  "titleZh": "海关总署推出支持北京（京津冀）国际科技创新中心建设15条举措",
+  "titleOriginal": "海关总署推出支持北京（京津冀）国际科技创新中心建设15条举措",
+  "summary": "海关总署推出15项举措深化京津冀海关协同合作，支持北京（京津冀）国际科技创新中心建设。重点包括便利科技创新要素跨境流动、支持世界级机场港口群建设、推广减免税一次审核多次使用等便利化措施，旨在提升高新技术产品等进出口通关效率。",
+  "keyPoints": [
+    "海关总署出15条举措支持京津冀科创中心建设",
+    "聚焦便利科技创新要素跨境流动",
+    "推广减免税一次审核多次使用便利化措施"
+  ],
+  "category": "tech",
+  "tags": [
+    "海关总署",
+    "京津冀",
+    "科技创新",
+    "跨境贸易",
+    "便利化"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4131240592631559?f=rss",
+  "publishedAt": "2026-12-28T01:55:15.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6139c0a3ceff6f40",
+  "status": "published"
+}

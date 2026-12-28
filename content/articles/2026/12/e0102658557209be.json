@@ -1,0 +1,36 @@
+{
+  "id": "e0102658557209be",
+  "slug": "lawmakers-recoil-from-potential-war-with-cuba-as-trump-inten",
+  "titleZh": "议员因潜在古巴战争而退缩，特朗普加剧威胁",
+  "titleOriginal": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+  "summary": "民主党将在下周接管众议院和参议院，将坚决反对任何新的军事冲突。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "民主党将反对新的军事冲突",
+    "特朗普加剧对古巴的威胁",
+    "国会将施力阻止军事行动"
+  ],
+  "category": "finance",
+  "tags": [
+    "古巴",
+    "军事冲突",
+    "民主党",
+    "国会",
+    "地缘政治"
+  ],
+  "entities": [
+    "Lawmakers",
+    "Cuba",
+    "Trump"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+  "publishedAt": "2026-12-27T22:45:36.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ca4a377747920f11",
+  "status": "published"
+}

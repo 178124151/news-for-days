@@ -1,0 +1,34 @@
+{
+  "id": "705a2e67c6697858",
+  "slug": "asias-year-in-review-who-had-it-best-and-who-had-it-worst-in",
+  "titleZh": "亚洲年度回顾：2026年谁最受益，谁最受亏",
+  "titleOriginal": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+  "summary": "回顾2026年亚洲局势，从农民遭受苦难到K-pop超级明星Lisa表现突出，分析谁有好谁有坏。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "回顾2026年亚洲地区整体发展态势",
+    "对比农业与娱乐产业的不同命运",
+    "涵盖K-pop等文化产业的表现变化"
+  ],
+  "category": "finance",
+  "tags": [
+    "亚洲回顾",
+    "2026年经济",
+    "农业",
+    "K-pop",
+    "文化产业"
+  ],
+  "entities": [
+    "Asia"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+  "publishedAt": "2026-12-28T01:54:58.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e9932d79e93ec30d",
+  "status": "published"
+}

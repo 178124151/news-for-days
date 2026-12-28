@@ -1,0 +1,35 @@
+{
+  "id": "e9735b3d78e60b3a",
+  "slug": "ling-3-3-flash-flash",
+  "titleZh": "蚂蚁百灵发布 Ling-3.3-flash",
+  "titleOriginal": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+  "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash，参数规模不变的情况下，智能水平登顶开源 Flash 模型榜首。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "蚂蚁百灵开源 Ling-3.3-flash 模型",
+    "参数规模不变却登顶开源 Flash 榜首",
+    "12月26日正式发布并开源"
+  ],
+  "category": "ai",
+  "tags": [
+    "蚂蚁百灵",
+    "Ling-3.3-flash",
+    "开源",
+    "Flash模型",
+    "AI模型"
+  ],
+  "entities": [
+    "Ling",
+    "Flash"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/519715.html",
+  "publishedAt": "2026-12-26T11:41:30.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "76e597156d81b4ac",
+  "status": "published"
+}

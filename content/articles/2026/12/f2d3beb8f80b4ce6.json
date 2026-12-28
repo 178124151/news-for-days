@@ -1,0 +1,36 @@
+{
+  "id": "f2d3beb8f80b4ce6",
+  "slug": "mo-gepa-pareto-aware-multi-objective-search-in-reflective-te",
+  "titleZh": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+  "titleOriginal": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+  "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement.Recent approaches such as GEPA use natural-language reflection…",
+  "keyPoints": [
+    "Large language models are highly sensit…",
+    "Recent approaches such as GEPA use natu…",
+    "However, practical optimization often i…"
+  ],
+  "category": "ai",
+  "tags": [
+    "MO GEPA",
+    "Pareto Aware Multi",
+    "AI",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "MO GEPA",
+    "Pareto Aware Multi",
+    "Reflective Text Evolution"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.41428v1",
+  "publishedAt": "2026-12-24T18:55:17.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 30,
+  "readMinutes": 3,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "13c8fd23e95d63df",
+  "status": "published"
+}

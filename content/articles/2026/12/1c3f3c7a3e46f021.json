@@ -1,0 +1,40 @@
+{
+  "id": "1c3f3c7a3e46f021",
+  "slug": "at-the-edge-of-medical-understanding-benchmark-for-predictio",
+  "titleZh": "EdgeCase-EHR：医学异常病例预测与洞察生成基准",
+  "titleOriginal": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+  "summary": "每年有数千份病例报告记录临床异常，延伸疾病诊疗认知。研究构建EdgeCase-EHR知识库，将病例重构为单次住院电子病历并关联结果与作者洞察。提出Case2EHR管道限制时间漏洞。引入单病例发现任务测试LLM在仅凭一份病历无提示情况下识别异常并说明含义。评估15款LLM，GPT-6.3 Astra于败血症及器官功能衰竭精确率仅16.7%-20.4%，大多模型错失作者洞察，尤其在机制与研究问题。",
+  "keyPoints": [
+    "每年有数千份病例报告记录临床异常",
+    "GPT-6.3 Astra于败血症及器官功能衰竭精确率仅16.7%-20.4%",
+    "微调开源LLM可提升预测并胜过零-shot提示"
+  ],
+  "category": "ai",
+  "tags": [
+    "医学AI",
+    "病例报告",
+    "电子病历",
+    "大模型预测",
+    "洞察生成"
+  ],
+  "entities": [
+    "At",
+    "Edge",
+    "Medical Understanding",
+    "Benchmark",
+    "Prediction",
+    "Insight Generation",
+    "Anomalous Cases"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.41423v1",
+  "publishedAt": "2026-12-24T18:54:27.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 75,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7d01a9ecac0ac9db",
+  "status": "published"
+}

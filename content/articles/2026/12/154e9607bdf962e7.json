@@ -1,0 +1,35 @@
+{
+  "id": "154e9607bdf962e7",
+  "slug": "8-k-sui-group-holdings-ltd-0001425355-filer",
+  "titleZh": "8-K - SUI Group Holdings Ltd. (0001425355) (Filer)",
+  "titleOriginal": "8-K - SUI Group Holdings Ltd. (0001425355) (Filer)",
+  "summary": "Filed: 2026-12-23 AccNo: 0001140361-26-049475 Size: 966 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 3.03: Material Modifica…",
+  "keyPoints": [
+    "Filed: 2026-12-23 AccNo: 0001140361-26-…",
+    "8-K - SUI Group Holdings Ltd. (00014253…",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "SUI Group Holdings",
+    "Filer",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "SUI Group Holdings",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1425355/000114036126049475/0001140361-26-049475-index.htm",
+  "publishedAt": "2026-12-23T22:18:34.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 35,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "909f0411f5dc764f",
+  "status": "published"
+}

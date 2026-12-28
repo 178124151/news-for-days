@@ -1,0 +1,35 @@
+{
+  "id": "c4a102910ace01fd",
+  "slug": "ready-to-retire-answer-these-5-questions-to-make-sure-your-l",
+  "titleZh": "准备退休？回答这5个问题确保退后生活幸福",
+  "titleOriginal": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+  "summary": "长期依赖工资的生活模式将转变，退休后需要寻找新的生活动力。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "退休后需要重新找到生活目标",
+    "长期依赖工资的模式将改变",
+    "需提前规划退休生活质量"
+  ],
+  "category": "finance",
+  "tags": [
+    "退休规划",
+    "生活质量",
+    "金融规划",
+    "生活方式",
+    "职业转型"
+  ],
+  "entities": [
+    "Ready",
+    "Answer"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-27T22:56:00.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7ee6fd19da34330e",
+  "status": "published"
+}

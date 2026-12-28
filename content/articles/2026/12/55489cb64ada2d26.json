@@ -1,0 +1,34 @@
+{
+  "id": "55489cb64ada2d26",
+  "slug": "wondermind-a",
+  "titleZh": "WonderMind完成数百万美元A轮融资",
+  "titleOriginal": "“WonderMind”完成数百万美元A轮融资",
+  "summary": "东南亚教育科技公司WonderMind完成数百万美元A轮融资，投资方包括东南亚机构及个人投资人和老股东ATM Capital。资金将用于线下学习中心网络拓展及AI技术研发应用。",
+  "keyPoints": [
+    "WonderMind完成A轮融资获数百万美元",
+    "投资方包括东南亚机构及老股东",
+    "资金将支持线下中心拓展和AI技术研发"
+  ],
+  "category": "tech",
+  "tags": [
+    "WonderMind",
+    "教育科技",
+    "A轮融资",
+    "AI技术",
+    "东南亚"
+  ],
+  "entities": [
+    "WonderMind"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4131233677960967?f=rss",
+  "publishedAt": "2026-12-28T01:57:06.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "aa21756959587973",
+  "status": "published"
+}

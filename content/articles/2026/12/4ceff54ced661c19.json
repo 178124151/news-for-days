@@ -1,0 +1,32 @@
+{
+  "id": "4ceff54ced661c19",
+  "slug": "2026-4ceff5",
+  "titleZh": "AI 正式进入许愿创作时代",
+  "titleOriginal": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+  "summary": "量子位报道称，模幻 2026 项目展示 AI 从四肢乱飞到拍摄大片的能力，标志着 AI 正式进入许愿创作时代。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "AI 从四肢乱飞进化到拍摄大片",
+    "模幻 2026 项目展示 AI 创作能力",
+    "标志 AI 进入许愿创作时代"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI创作",
+    "模幻2026",
+    "视频生成",
+    "量子位",
+    "创作时代"
+  ],
+  "entities": [],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/519794.html",
+  "publishedAt": "2026-12-27T04:35:02.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b17dbaedd90d7b0d",
+  "status": "published"
+}

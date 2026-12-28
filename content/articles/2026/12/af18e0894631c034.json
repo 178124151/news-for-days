@@ -1,0 +1,32 @@
+{
+  "id": "af18e0894631c034",
+  "slug": "the-stock-market-hasn-x2019-t-bottomed-yet-here-x2019-s-why-",
+  "titleZh": "股市未见底 我仍在买入",
+  "titleOriginal": "The stock market hasn&#x2019;t bottomed yet. Here&#x2019;s why I&#x2019;m buying anyway.",
+  "summary": "MarketWatch 文章分析称，即使 VIX 指数升至 30 以上显示市场警示，作者仍选择买入股票，理由在于警告信号并不代表市场即将见底。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "VIX 升至 30 以上仍买入股票",
+    "文章认为警告信号不等于市场见底",
+    "分析了买入时机的风险与机会"
+  ],
+  "category": "finance",
+  "tags": [
+    "股市",
+    "VIX",
+    "投资策略",
+    "MarketWatch",
+    "风险"
+  ],
+  "entities": [],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-27T18:29:00.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "daa58dbd23c7025b",
+  "status": "published"
+}

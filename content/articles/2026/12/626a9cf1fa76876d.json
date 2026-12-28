@@ -1,0 +1,35 @@
+{
+  "id": "626a9cf1fa76876d",
+  "slug": "dedicated-cryptanalysis-safeguards-for-gemini",
+  "titleZh": "Google DeepMind 为 Gemini 设密码学防护",
+  "titleOriginal": "Dedicated cryptanalysis safeguards for Gemini",
+  "summary": "Google DeepMind 发布专为 Gemini 设计的密码学防护措施，旨在通过密码学手段增强模型安全性。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "DeepMind 发布 Gemini 密码学防护",
+    "旨在通过密码学手段增强模型安全",
+    "属于 AI 安全领域的技术布局"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI安全",
+    "密码学",
+    "Google",
+    "DeepMind",
+    "Gemini"
+  ],
+  "entities": [
+    "Gemini",
+    "Dedicated"
+  ],
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "publishedAt": "2026-12-27T14:50:31.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 65,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2a4a85464ec95c53",
+  "status": "published"
+}

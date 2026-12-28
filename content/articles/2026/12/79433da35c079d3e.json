@@ -1,0 +1,35 @@
+{
+  "id": "79433da35c079d3e",
+  "slug": "x2018-i-x2019-m-tired-of-being-gouged-x2019-buying-an-suv-co",
+  "titleZh": "‘我受够了被勒索’：买SUV可能破我的‘利率锁’并将我的1700美元汽车保险",
+  "titleOriginal": "&#x2018;I&#x2019;m tired of being gouged&#x2019;: Buying an SUV could break my &#x2018;rate lock&#x2019; and double my $1,700 car insurance. What can I do?",
+  "summary": "车主表示已与主要车险公司维持数年的利率锁定，担心购买SUV将导致保险费用大幅上涨。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "车主对保险费用感到不满",
+    "购买SUV可能导致保险费用",
+    "现有利率锁定面临风险"
+  ],
+  "category": "finance",
+  "tags": [
+    "汽车保险",
+    "SUV",
+    "利率锁定",
+    "保费上涨",
+    "消费者权益"
+  ],
+  "entities": [
+    "Buying",
+    "SUV"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-28T00:15:00.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a8f4a21e7fb264f3",
+  "status": "published"
+}

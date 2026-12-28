@@ -1,0 +1,32 @@
+{
+  "id": "bc586af85c93075a",
+  "slug": "2-big-things-were-watching-in-the-stock-market-in-the-week-a",
+  "titleZh": "本周股市关注的两大要点",
+  "titleOriginal": "2 big things we're watching in the stock market in the week ahead",
+  "summary": "联邦储备委员会12月会议纪要是本周主要事件。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "关注联邦储备委员会12月会议纪要",
+    "股市将聚焦货币政策信号",
+    "市场将解读政策走向"
+  ],
+  "category": "finance",
+  "tags": [
+    "股市",
+    "联邦储备委员会",
+    "会议纪要",
+    "货币政策",
+    "市场展望"
+  ],
+  "entities": [],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+  "publishedAt": "2026-12-27T22:30:10.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ba1df696e56284a2",
+  "status": "published"
+}

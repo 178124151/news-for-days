@@ -1,0 +1,35 @@
+{
+  "id": "aa29e6230b60c93f",
+  "slug": "tired-of-doomscrolling-try-these-apps-instead",
+  "titleZh": "厌倦无休止滚动？试试这些应用",
+  "titleOriginal": "Tired of doomscrolling? Try these apps instead",
+  "summary": "介绍多款应用帮助用户打破无休止滚动习惯，转而花时间浏览更具吸引力和生产力的内容。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "推荐应用帮助打破无休止滚动习惯",
+    "旨在引导用户浏览更具吸引力内容",
+    "提供替代性生产力提升工具"
+  ],
+  "category": "tech",
+  "tags": [
+    "应用推荐",
+    "数字健康",
+    "内容消费",
+    "生产力工具",
+    "用户体验"
+  ],
+  "entities": [
+    "Tired",
+    "Try"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+  "publishedAt": "2026-12-27T22:00:00.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "8cf4b785048612d3",
+  "status": "published"
+}

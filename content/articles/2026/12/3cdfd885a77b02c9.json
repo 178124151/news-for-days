@@ -1,0 +1,41 @@
+{
+  "id": "3cdfd885a77b02c9",
+  "slug": "insurance-against-default-on-bonds-from-oracle-meta-nvidia-a",
+  "titleZh": "Oracle、Meta、Nvidia等债务违约保险价格创历史新高",
+  "titleOriginal": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)",
+  "summary": "根据Financial Times报道，对Oracle、Meta、Nvidia等债务违约的信用违约互换保险价格在12月创出历史新高。Morgan Stanley指出2026年此类交易量增长6倍以上，全年成本持续上升，近期触及新高。",
+  "keyPoints": [
+    "Oracle、Meta、Nvidia等债务违约保险价格创历史新高",
+    "2026年相关交易量增长6倍以上",
+    "信用违约互换成本全年持续上升"
+  ],
+  "category": "tech",
+  "tags": [
+    "信用违约互换",
+    "Oracle",
+    "Meta",
+    "Nvidia",
+    "金融市场"
+  ],
+  "entities": [
+    "NVIDIA",
+    "Meta",
+    "Nvidia",
+    "Insurance",
+    "Oracle",
+    "Dec",
+    "Morgan Stanley",
+    "Financial Times"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261227/p11#a261227p11",
+  "publishedAt": "2026-12-27T20:15:00.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1f756e9d9e4d32d5",
+  "status": "published"
+}

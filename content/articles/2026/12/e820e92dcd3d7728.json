@@ -1,0 +1,34 @@
+{
+  "id": "e820e92dcd3d7728",
+  "slug": "trump-says-he-will-let-export-control-bill-become-law-withou",
+  "titleZh": "特朗普称将让芯片出口法案无签名生效",
+  "titleOriginal": "Trump says he will let export-control bill become law without his signature",
+  "summary": "特朗普若在收到立法后10天内既不签署也不否决芯片出口法案，该法案将自动生效。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "特朗普决定对芯片出口法案采取不签署行动",
+    "法案将在10天内自动成为法律",
+    "涉及出口管制政策走向"
+  ],
+  "category": "finance",
+  "tags": [
+    "特朗普",
+    "芯片出口",
+    "立法程序",
+    "贸易政策",
+    "金融市场"
+  ],
+  "entities": [
+    "Trump"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+  "publishedAt": "2026-12-27T22:58:31.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "adf85bacc700eb02",
+  "status": "published"
+}

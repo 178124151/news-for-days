@@ -1,0 +1,36 @@
+{
+  "id": "7f526381658765fe",
+  "slug": "trump-warns-republicans-that-chip-export-bill-would-make-att",
+  "titleZh": "特朗普警告共和党人芯片出口法案将导致台海冲突",
+  "titleOriginal": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "summary": "特朗普代发信息警告共和党人，新的芯片出口管制‘可能直接导致第三次世界大战’。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "特朗普代发信息警告共和党人芯片出口法案风险",
+    "称新管制‘可能直接导致第三次世界大战’",
+    "涉及台海局势与芯片出口管制关联"
+  ],
+  "category": "tech",
+  "tags": [
+    "特朗普",
+    "芯片出口",
+    "台海关系",
+    "共和党",
+    "地缘政治"
+  ],
+  "entities": [
+    "Trump",
+    "Republicans",
+    "Taiwan"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "publishedAt": "2026-12-27T22:15:00.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "741087cc19539293",
+  "status": "published"
+}

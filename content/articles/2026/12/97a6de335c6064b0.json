@@ -1,0 +1,34 @@
+{
+  "id": "97a6de335c6064b0",
+  "slug": "ai-debt-insurance-cost-surges-to-record-level",
+  "titleZh": "AI债务保险费用激增至历史新高",
+  "titleOriginal": "AI debt insurance cost surges to record level",
+  "summary": "文章链接指向金融时报报道，Hacker News平台显示该帖获184分，有120条评论。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "FT报道AI债务保险费用创历史新高",
+    "Hacker News社区热度高，有120条讨论",
+    "涉及AI领域的金融保险产品成本上升"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI保险",
+    "债务风险",
+    "金融科技",
+    "Hacker News",
+    "市场趋势"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "hackernews",
+  "sourceName": "Hacker News",
+  "sourceUrl": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+  "publishedAt": "2026-12-27T19:28:49.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "954dd22ce3e6ed30",
+  "status": "published"
+}

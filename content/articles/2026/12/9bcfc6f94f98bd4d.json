@@ -1,0 +1,35 @@
+{
+  "id": "9bcfc6f94f98bd4d",
+  "slug": "8-k-daily-journal-corp-0000783412-filer",
+  "titleZh": "8-K - DAILY JOURNAL CORP (0000783412) (Filer)",
+  "titleOriginal": "8-K - DAILY JOURNAL CORP (0000783412) (Filer)",
+  "summary": "Filed: 2026-12-23 AccNo: 0001437749-26-040702 Size: 360 KB Item 2.02: Results of Operations and Financial Condition Item 9.01: Financial Statements and Exhibits",
+  "keyPoints": [
+    "Filed: 2026-12-23 AccNo: 0001437749-26-…",
+    "8-K - DAILY JOURNAL CORP (0000783412) (…",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "DAILY JOURNAL CORP",
+    "Filer",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "DAILY JOURNAL CORP",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/0001437749-26-040702-index.htm",
+  "publishedAt": "2026-12-23T22:17:58.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 35,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "97e6f4735dad5711",
+  "status": "published"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "3e1d590cd6e5544a",
+  "slug": "2027",
+  "titleZh": "国家统计局发布2027年主要统计信息发布日程表",
+  "titleOriginal": "国家统计局发布2027年主要统计信息发布日程表",
+  "summary": "国家统计局发布2027年主要统计信息发布日程表，其中2026年国民经济和社会发展统计公报将于2027年2月28日9:30公布。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "发布2027年统计信息发布日程表",
+    "2026年统计公报定于2027年2月28日公布",
+    "涉及国民经济和社会发展统计信息"
+  ],
+  "category": "tech",
+  "tags": [
+    "国家统计局",
+    "统计信息",
+    "发布日程",
+    "2027年"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4131230253901568?f=rss",
+  "publishedAt": "2026-12-28T01:44:44.000Z",
+  "fetchedAt": "2026-12-28T02:19:26.654Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "012d408e33157462",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "b31447f181f5128e",
+  "slug": "gemini-b31447",
+  "titleZh": "谷歌给Gemini数学能力上锁",
+  "titleOriginal": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+  "summary": "巨头集体拉闸，Gemini数学能力被上锁，碰三条红线直接拒答。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "谷歌锁定Gemini数学能力",
+    "碰红线直接拒答",
+    "集体拉闸"
+  ],
+  "category": "ai",
+  "tags": [
+    "谷歌",
+    "Gemini",
+    "数学能力",
+    "限制",
+    "AI"
+  ],
+  "entities": [
+    "Gemini"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/519945.html",
+  "publishedAt": "2026-12-28T07:32:44.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b5d62914e970e17b",
+  "status": "published"
+}

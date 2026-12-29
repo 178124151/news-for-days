@@ -1,0 +1,34 @@
+{
+  "id": "d8e50c667ee4ec23",
+  "slug": "medicare-advantage-to-cut-back-on-drugstore-freebies-from-ba",
+  "titleZh": "Medicare Advantage削减药店免费样品",
+  "titleOriginal": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins &#x2014; what&#x2019;s next?",
+  "summary": "Medicare Advantage计划将削减对药店免费样品的覆盖，包括创可贴和维生素等。首辅急救和安全用品覆盖幅度最大，随后是眼镜。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "削减药店免费样品覆盖",
+    "首辅急救和安全用品覆盖幅度最大",
+    "眼镜类用品覆盖受影响"
+  ],
+  "category": "finance",
+  "tags": [
+    "Medicare",
+    "医保",
+    "药店",
+    "福利政策",
+    "医疗支出"
+  ],
+  "entities": [
+    "Medicare Advantage"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-28T19:15:00.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1a5aaa0e18e2d171",
+  "status": "published"
+}

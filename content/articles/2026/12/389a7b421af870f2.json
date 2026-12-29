@@ -1,0 +1,32 @@
+{
+  "id": "389a7b421af870f2",
+  "slug": "389a7b421af870f2",
+  "titleZh": "摩尔线程推出具身智能全栈平台并成立伙伴联盟",
+  "titleOriginal": "摩尔线程推出具身智能全栈平台并成立伙伴联盟",
+  "summary": "12月29日，摩尔线程在MDC 2026上推出面向物理AI打造的具身智能全栈平台MT LambdaX，打通仿真、训练与部署全流程。发布会现场，搭载MTT E300 AI模组的人形机器人展示全身运动控制模型Anchor 1的端侧落地能力。同时，摩尔线程发起成立“LambdaX 伙伴联盟”。",
+  "keyPoints": [
+    "推出具身智能全栈平台MT LambdaX，打通仿真训练部署流程",
+    "发布会现场展示搭载MTT E300模组的人形机器人端侧落地能力",
+    "发起成立LambdaX 伙伴联盟"
+  ],
+  "category": "tech",
+  "tags": [
+    "具身智能",
+    "AI平台",
+    "物理AI",
+    "机器人",
+    "MTT E300"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4132782760027653?f=rss",
+  "publishedAt": "2026-12-29T04:17:49.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "611b9c9b87430f69",
+  "status": "published"
+}

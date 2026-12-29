@@ -1,0 +1,35 @@
+{
+  "id": "30c6d54b9362d13e",
+  "slug": "8-k-ai-financial-corp-0000862861-filer",
+  "titleZh": "AI Financial Corp 8-K 文件",
+  "titleOriginal": "8-K - AI Financial Corp (0000862861) (Filer)",
+  "summary": "SEC EDGAR 于 2026-12-28 发布 8-K 文件，涉及其他事项及财务报表展示。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "于 2026-12-28 发布 8-K 文件",
+    "涉及其他事项与财务报表",
+    "由 AI Financial Corp 提交"
+  ],
+  "category": "policy",
+  "tags": [
+    "AI Financial",
+    "SEC",
+    "8-K",
+    "财务报告",
+    "合规"
+  ],
+  "entities": [
+    "AI Financial Corp",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/862861/000149315226058522/0001493152-26-058522-index.htm",
+  "publishedAt": "2026-12-28T22:29:04.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f8cf29c5ec3d26ff",
+  "status": "published"
+}

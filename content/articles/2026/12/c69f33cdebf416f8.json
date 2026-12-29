@@ -1,0 +1,37 @@
+{
+  "id": "c69f33cdebf416f8",
+  "slug": "trump-says-u-s-has-total-control-of-hormuz-as-iran-questions",
+  "titleZh": "Trump称美国对霍尔木兹海峡拥有‘完全控制权’ 伊朗质疑华盛顿对谈判的承诺",
+  "titleOriginal": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+  "summary": "近期霍尔木兹海峡多艘船只遭袭。伊朗表示直接谈判取决于华盛顿满足其要求。美国前总统Trump声称美国对霍尔木兹海峡拥有完全控制权。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "霍尔木兹海峡近期多艘船只遭袭",
+    "伊朗表示直接谈判取决于华盛顿满足其要求",
+    "Trump声称美国对霍尔木兹海峡拥有完全控制权"
+  ],
+  "category": "finance",
+  "tags": [
+    "霍尔木兹海峡",
+    "伊朗",
+    "美国",
+    "谈判",
+    "航运安全"
+  ],
+  "entities": [
+    "Trump",
+    "Hormuz",
+    "Iran",
+    "Washington"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+  "publishedAt": "2026-12-29T03:59:33.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0b647b51d76300e3",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "d0c055a0208b75a2",
+  "slug": "trump-says-cuba-posed-direct-threat-to-our-homeland-after-u-",
+  "titleZh": "特朗普称古巴构成‘直接威胁’",
+  "titleOriginal": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+  "summary": "特朗普称对古巴的袭击是‘完全成功’，但同时暗示进一步的美国军事行动仍在考虑之中。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "特朗普称古巴袭击‘完全成功’",
+    "特朗普暗示可能有进一步军事行动",
+    "涉及美国对古巴的军事行动"
+  ],
+  "category": "finance",
+  "tags": [
+    "特朗普",
+    "古巴",
+    "军事行动",
+    "美国政治",
+    "国际关系"
+  ],
+  "entities": [
+    "Trump",
+    "Cuba"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+  "publishedAt": "2026-12-29T02:47:37.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "236c0a6c66edc6c2",
+  "status": "published"
+}

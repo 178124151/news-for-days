@@ -1,0 +1,32 @@
+{
+  "id": "dd4cfcff4fb94abe",
+  "slug": "1000-dd4cfc",
+  "titleZh": "灵光事务托管量突破1000万",
+  "titleOriginal": "灵光事务托管量突破1000万",
+  "summary": "蚂蚁集团个人AI助理灵光披露新进展：灵光2.0上线60天，事务托管量突破1000万项。依托长周期任务调度与连接器生态，灵光可实现主动式事务托管、跨生态服务联动。",
+  "keyPoints": [
+    "灵光2.0上线60天事务托管量突破1000万项",
+    "依托长周期任务调度与连接器生态",
+    "可实现主动式事务托管、跨生态服务联动"
+  ],
+  "category": "tech",
+  "tags": [
+    "灵光",
+    "AI助理",
+    "事务托管",
+    "蚂蚁集团",
+    "跨生态"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4132723719055112?f=rss",
+  "publishedAt": "2026-12-29T03:03:57.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2de0c11437f29f76",
+  "status": "published"
+}

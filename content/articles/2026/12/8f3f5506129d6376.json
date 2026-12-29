@@ -1,0 +1,35 @@
+{
+  "id": "8f3f5506129d6376",
+  "slug": "trump-calls-the-fed-america-x2019-s-biggest-enemy-here-x2019",
+  "titleZh": "特朗普称美联储是美国最大敌人",
+  "titleOriginal": "Trump calls the Fed America&#x2019;s biggest enemy. Here&#x2019;s why &#x2014; and why he can&#x2019;t stop rate hikes.",
+  "summary": "特朗普表示美国最大危机是美联储，但华尔街已忽视其攻击，民主党誓言阻挠其施压利率政策。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "特朗普指责美联储为最大危机",
+    "华尔街已忽视其攻击",
+    "民主党誓言阻挠其施压"
+  ],
+  "category": "finance",
+  "tags": [
+    "特朗普",
+    "美联储",
+    "利率",
+    "政治",
+    "经济"
+  ],
+  "entities": [
+    "Trump",
+    "Fed America"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-28T20:59:00.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "268a5179d1a45c83",
+  "status": "published"
+}

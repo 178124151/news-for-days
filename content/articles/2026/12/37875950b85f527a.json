@@ -1,0 +1,34 @@
+{
+  "id": "37875950b85f527a",
+  "slug": "linux-man-pages-are-no-longer-maintained-due-to-lack-of-fund",
+  "titleZh": "Linux man-pages因资金不足停止维护",
+  "titleOriginal": "Linux man-pages are no longer maintained due to lack of funding",
+  "summary": "Lwn.net报道，由于缺乏资金，Linux man-pages项目不再维护。项目提供Linux系统命令手册页面。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "因资金不足停止维护",
+    "提供Linux系统命令手册",
+    "开源文档面临生存挑战"
+  ],
+  "category": "tech",
+  "tags": [
+    "Linux",
+    "开源",
+    "文档维护",
+    "资金短缺",
+    "技术社区"
+  ],
+  "entities": [
+    "Linux"
+  ],
+  "sourceId": "hackernews",
+  "sourceName": "Hacker News",
+  "sourceUrl": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+  "publishedAt": "2026-12-28T20:16:25.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "d4c90e4e02b4a631",
+  "status": "published"
+}

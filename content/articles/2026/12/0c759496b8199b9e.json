@@ -1,0 +1,35 @@
+{
+  "id": "0c759496b8199b9e",
+  "slug": "limits-of-peer-review-persistent-misalignment-with-later-sci",
+  "titleZh": "同行评审的局限性：与后续科学关注和方法论差距的持续错位",
+  "titleOriginal": "Limits of peer review: Persistent misalignment with later scientific attention and methodological gaps",
+  "summary": "研究链接了ICLR 2020-2022年8,915篇论文的同行评审记录与随后3年409,596次引用。评审评分能高于机会水平识别未来高被引论文，但44.7%-47.7%的前10%高被引论文却不在评分前20%。增加评审人员收益递减，即使无限评审仍有30.1%-33.6%被引论文被漏掉。评审间一致性并非总是有益。实际会议决策比单纯依靠评分更能漏掉少数高被引论文，但仍有超过五分之一被拒。",
+  "keyPoints": [
+    "评审评分虽高于机会水平但仍有较大漏评率",
+    "增加评审人员后方法论弱点检出率提升有限",
+    "第四评审员仍能显著拓宽问题检出范围"
+  ],
+  "category": "ai",
+  "tags": [
+    "同行评审",
+    "学术出版",
+    "方法论",
+    "科学关注",
+    "评估局限"
+  ],
+  "entities": [
+    "Limits",
+    "Persistent"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.42500v1",
+  "publishedAt": "2026-12-26T03:16:03.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 68,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ca4cfaeb051fc55e",
+  "status": "published"
+}

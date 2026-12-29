@@ -1,0 +1,36 @@
+{
+  "id": "20ef8f16fc8bf761",
+  "slug": "when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-",
+  "titleZh": "OpenAI 2027路图5大启示",
+  "titleOriginal": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+  "summary": "OpenAI和Anthropic拓展新市场，风险投资人和两位技术高管分享五条AI创业者在2027年保持竞争力和成功的经验。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "OpenAI和Anthropic拓展新市场",
+    "分享AI创业者2027年的五条经验",
+    "涉及保持竞争力和成功的策略"
+  ],
+  "category": "tech",
+  "tags": [
+    "OpenAI",
+    "AI创业",
+    "2027年",
+    "市场拓展",
+    "创业经验"
+  ],
+  "entities": [
+    "OpenAI",
+    "When OpenAI",
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+  "publishedAt": "2026-12-28T20:33:01.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6ff608c18549d6cd",
+  "status": "published"
+}

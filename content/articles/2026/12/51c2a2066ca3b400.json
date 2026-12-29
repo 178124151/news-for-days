@@ -1,0 +1,32 @@
+{
+  "id": "51c2a2066ca3b400",
+  "slug": "2027-1-1",
+  "titleZh": "天津积分落户新规发布 2027年1月1日起施行",
+  "titleOriginal": "天津积分落户新规发布 2027年1月1日起施行",
+  "summary": "天津市人民政府印发《天津市积分落户管理办法》，明确申请条件及办理流程。办法自2027年1月1日起施行，有效期5年。持有有效天津市居住证的男性未满55周岁、女性未满50周岁的来津公民，符合养老保险缴费条件可申请。新规将新就业形态人员纳入申请范围，满足养老保险及职业伤害保障费累计要求者可申请。",
+  "keyPoints": [
+    "新规自2027年1月1日起施行，有效期5年",
+    "明确积分落户申请条件及办理流程",
+    "将新就业形态人员纳入申请范围"
+  ],
+  "category": "tech",
+  "tags": [
+    "积分落户",
+    "天津人才",
+    "居住证",
+    "养老保险",
+    "新就业形态"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4132784463046403?f=rss",
+  "publishedAt": "2026-12-29T04:05:45.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ccbfe95628d79fdc",
+  "status": "published"
+}

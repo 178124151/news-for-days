@@ -1,0 +1,36 @@
+{
+  "id": "ddb6a47c711347f2",
+  "slug": "tougher-u-s-chip-curbs-put-washington-and-beijings-trade-tru",
+  "titleZh": "美国芯片管制加剧中美贸易休会考验",
+  "titleOriginal": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+  "summary": "美国出口管制立法在华盛顿与北京贸易休会六个月延期后实施，考验双方关系。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "美国出口管制立法实施",
+    "华盛顿与北京贸易休会延期六个月后结束",
+    "考验中美经贸关系"
+  ],
+  "category": "finance",
+  "tags": [
+    "芯片管制",
+    "中美贸易",
+    "出口管制",
+    "经贸关系",
+    "地缘政治"
+  ],
+  "entities": [
+    "Tougher U",
+    "Washington",
+    "Beijing"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+  "publishedAt": "2026-12-29T03:55:19.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c60031a79467465c",
+  "status": "published"
+}

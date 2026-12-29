@@ -1,0 +1,36 @@
+{
+  "id": "505044f22079c5fd",
+  "slug": "minimax-ai-bunny-20",
+  "titleZh": "MiniMax公开AI管家Bunny底层架构",
+  "titleOriginal": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+  "summary": "通过一条主对话最多同时推进20项独立任务，一个窗口统筹20项并行任务。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "公开AI管家Bunny底层架构",
+    "一个窗口统筹20项并行任务",
+    "最多同时推进20项独立任务"
+  ],
+  "category": "ai",
+  "tags": [
+    "MiniMax",
+    "AI管家",
+    "Bunny",
+    "底层架构",
+    "并行任务"
+  ],
+  "entities": [
+    "MiniMax",
+    "AI",
+    "Bunny"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/519897.html",
+  "publishedAt": "2026-12-28T05:51:57.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0540ee3d29eaac26",
+  "status": "published"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "8e8f0df08c4ab27b",
+  "slug": "sound-smart-this-holiday-season-with-these-conversation-star",
+  "titleZh": "假日期间AI财富对话开场白",
+  "titleOriginal": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+  "summary": "MarketWatch提供关于AI、财富等话题的小谈开场白，帮助避免假日期间尴尬沉默。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "MarketWatch提供假日期间谈资",
+    "涉及AI、财富等话题",
+    "旨在避免社交尴尬沉默"
+  ],
+  "category": "finance",
+  "tags": [
+    "MarketWatch",
+    "假期",
+    "AI",
+    "财富话题",
+    "社交交流"
+  ],
+  "entities": [
+    "Sound",
+    "AI"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-29T00:50:00.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "835b07454b4234bb",
+  "status": "published"
+}

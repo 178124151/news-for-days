@@ -1,0 +1,35 @@
+{
+  "id": "755cfd4444f8c2f1",
+  "slug": "the-iran-war-tested-crypto-heres-how-dubai-and-bitcoin-fared",
+  "titleZh": "伊朗战争考验加密货币",
+  "titleOriginal": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+  "summary": "伊朗战争期间，迪拜加密货币行业受冲击，但交易流量在几周内恢复。油价和美国制裁可能决定2027年的走向。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "迪拜加密货币行业受战争影响",
+    "交易流量短期内恢复",
+    "油价和制裁影响2027年走势"
+  ],
+  "category": "finance",
+  "tags": [
+    "加密货币",
+    "地缘政治",
+    "市场波动",
+    "迪拜",
+    "比特币"
+  ],
+  "entities": [
+    "The Iran",
+    "Dubai"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+  "publishedAt": "2026-12-29T03:44:43.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0e89953c212929e6",
+  "status": "published"
+}

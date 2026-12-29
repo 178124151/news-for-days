@@ -1,0 +1,37 @@
+{
+  "id": "94ff9e99f474e728",
+  "slug": "robotisan-robotic-english-wheel-forming-with-vision-language",
+  "titleZh": "RoboTisan：具备视觉语言规划和在线适应的机器人英语轮成型",
+  "titleOriginal": "RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation",
+  "summary": "提出RoboTisan闭环机器人系统，用于英语轮成型任务。系统利用在模拟数据上微调的视觉语言模型规划 rolling 区域和方向，通过在线多通道适应决定成型量，以弥补仿真与现实的差距。实验显示在225次模拟运行中成功率从56%提升至88%，过度成型结果从147例降至24例。初步物理试验证实其能保持单 Ridge 片材在公差内，并自动切换双凸片材的成型区域。",
+  "keyPoints": [
+    "利用视觉语言模型规划 rolling 区域和方向",
+    "在线多通道适应决定成型量并弥补仿真差距",
+    "在物理试验中实现单片材容差内成型和区域自动切换"
+  ],
+  "category": "ai",
+  "tags": [
+    "机器人",
+    "金属成型",
+    "视觉语言",
+    "仿真与现实",
+    "闭环控制"
+  ],
+  "entities": [
+    "RoboTisan",
+    "Robotic English Wheel",
+    "Vision Language Planning",
+    "Online Adaptation"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.42508v1",
+  "publishedAt": "2026-12-26T03:28:41.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 85,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "06f5110eeaddf493",
+  "status": "published"
+}

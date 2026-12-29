@@ -1,0 +1,34 @@
+{
+  "id": "07fb40afee0a928a",
+  "slug": "openjiuwen-jiuwenrouter",
+  "titleZh": "openJiuwen JiuwenRouter拿下模型路由双榜第一",
+  "titleOriginal": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+  "summary": "在质量不降的前提下实现显著降本，成本节省率最高达66.5%。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "拿下模型路由双榜第一",
+    "在质量不降前提下实现显著降本",
+    "成本节省率最高达66.5%"
+  ],
+  "category": "ai",
+  "tags": [
+    "openJiuwen",
+    "JiuwenRouter",
+    "模型路由",
+    "降本",
+    "成本节省"
+  ],
+  "entities": [
+    "JiuwenRouter"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/519915.html",
+  "publishedAt": "2026-12-28T07:02:16.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "94ff635a443efda3",
+  "status": "published"
+}

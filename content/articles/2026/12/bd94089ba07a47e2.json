@@ -1,0 +1,35 @@
+{
+  "id": "bd94089ba07a47e2",
+  "slug": "shape-morphing-mechanisms-with-freeform-plates",
+  "titleZh": "基于自由形板的形变机制",
+  "titleOriginal": "Shape-Morphing Mechanisms with Freeform Plates",
+  "summary": "研究提出将机械链条建模为自由形板，通过堆叠板的轮廓表示复杂的二维形状。通过建模拓扑、几何和运动学，提出基于优化的设计方法，并利用视觉语言模型从文本提示生成兼容目标形状。通过3D打印原型验证有效性，展示多种2D形状生成及三个应用案例。",
+  "keyPoints": [
+    "将链条链条建模为自由形板以拟合复杂形状",
+    "基于优化方法设计板 morpher 机制",
+    "利用视觉语言模型从文本生成兼容目标形状"
+  ],
+  "category": "ai",
+  "tags": [
+    "机器人",
+    "形变机制",
+    "计算几何",
+    "3D打印",
+    "视觉语言模型"
+  ],
+  "entities": [
+    "Shape Morphing Mechanisms",
+    "Freeform Plates"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.42515v1",
+  "publishedAt": "2026-12-26T03:48:57.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 72,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5acc79e81aca0114",
+  "status": "published"
+}

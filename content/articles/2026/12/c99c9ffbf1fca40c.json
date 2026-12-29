@@ -1,0 +1,36 @@
+{
+  "id": "c99c9ffbf1fca40c",
+  "slug": "beyond-answer-correctness-executable-derivation-faithfulness",
+  "titleZh": "UrbanSDF框架助力城市空间推理",
+  "titleOriginal": "Beyond Answer Correctness: Executable Derivation Faithfulness for Urban Spatial Reasoning",
+  "summary": "Urban spatial reasoning依赖外部工具获取空间证据，通过可执行推导证书评估推导忠实度，在四项任务中保持准确率的同时提升忠实轨迹比例。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "UrbanSDF框架评估推导忠实度",
+    "建立可执行推导证书",
+    "在四项任务中提升忠实轨迹比例"
+  ],
+  "category": "ai",
+  "tags": [
+    "UrbanSDF",
+    "城市空间推理",
+    "推导忠实度",
+    "可执行证书",
+    "空间计算"
+  ],
+  "entities": [
+    "Beyond Answer Correctness",
+    "Executable Derivation Faithfulness",
+    "Urban Spatial Reasoning"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.42497v1",
+  "publishedAt": "2026-12-26T03:09:21.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 80,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "418f1fc5a016eb1c",
+  "status": "published"
+}

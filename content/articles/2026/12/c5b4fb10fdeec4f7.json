@@ -1,0 +1,35 @@
+{
+  "id": "c5b4fb10fdeec4f7",
+  "slug": "megaspeed-now-faces-criminal-charges-in-singapore",
+  "titleZh": "Megaspeed面临新加坡刑事指控",
+  "titleOriginal": "Megaspeed now faces criminal charges in Singapore",
+  "summary": "新加坡当局指控Megaspeed（与Nvidia丑闻相关）涉嫌非法转移约1.62亿美元价值的搭载Nvidia芯片的服务器。此案与美国出口调查 separate。",
+  "keyPoints": [
+    "Megaspeed涉嫌非法转移价值1.62亿美元服务器",
+    "案件涉及Nvidia芯片及出口违规",
+    "公司将于2月晚些时候出庭应诉"
+  ],
+  "category": "tech",
+  "tags": [
+    "Megaspeed",
+    "Nvidia",
+    "出口违规",
+    "新加坡",
+    "刑事指控"
+  ],
+  "entities": [
+    "Megaspeed",
+    "Singapore"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+  "publishedAt": "2026-12-28T21:24:37.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "20a1b82a2b7380de",
+  "status": "published"
+}

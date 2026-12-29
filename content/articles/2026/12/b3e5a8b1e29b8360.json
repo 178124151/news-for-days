@@ -1,0 +1,36 @@
+{
+  "id": "b3e5a8b1e29b8360",
+  "slug": "8-k-swarmer-inc-0002092574-filer",
+  "titleZh": "Swarmer, Inc 8-K 文件",
+  "titleOriginal": "8-K - Swarmer, Inc (0002092574) (Filer)",
+  "summary": "SEC EDGAR 于 2026-12-28 发布 8-K 文件，涉及其他事项及财务报表展示。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "于 2026-12-28 发布 8-K 文件",
+    "涉及其他事项与财务报表",
+    "由 Swarmer, Inc 提交"
+  ],
+  "category": "policy",
+  "tags": [
+    "Swarmer, Inc",
+    "SEC",
+    "8-K",
+    "财务报告",
+    "合规"
+  ],
+  "entities": [
+    "Swarmer",
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2092574/000110465926141047/0001104659-26-141047-index.htm",
+  "publishedAt": "2026-12-28T22:27:26.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "18a19f02f6025469",
+  "status": "published"
+}

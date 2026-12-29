@@ -1,0 +1,34 @@
+{
+  "id": "758f553da310a2db",
+  "slug": "ais-gift-to-workers-in-2027-could-be-more-security-holes-to-",
+  "titleZh": "AI或在2027年给工人带来更多安全漏洞",
+  "titleOriginal": "AI’s gift to workers in 2027 could be more security holes to patch",
+  "summary": "AI尚未带来职位大量消失，但正挤压初级程序员职位，同时创造建筑类工作和可能增加网络安全防御需求。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "AI影响初级程序员就业",
+    "创造建筑类工作岗位",
+    "可能增加网络安全防御需求"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI",
+    "就业影响",
+    "网络安全",
+    "技术趋势",
+    "职场变化"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+  "publishedAt": "2026-12-28T22:30:28.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7838c9d9431bdf61",
+  "status": "published"
+}

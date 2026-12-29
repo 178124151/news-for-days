@@ -1,0 +1,34 @@
+{
+  "id": "f1ea883f120616cf",
+  "slug": "can-a-word-guessing-game-keep-ai-under-control",
+  "titleZh": "Perplexity测量AI能力难点",
+  "titleOriginal": "Can a word-guessing game keep AI under control?",
+  "summary": "Perplexity提供准确测量前沿AI模型能力的方法，但测量过程并非简单。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Perplexity提供测量AI模型能力的方法",
+    "测量前沿AI模型能力并非简单",
+    "存在测量过程的复杂性"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI",
+    "模型评估",
+    "Perplexity",
+    "技术测量",
+    "能力测试"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "publishedAt": "2026-12-28T21:27:00.000Z",
+  "fetchedAt": "2026-12-29T04:22:54.693Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "984461321e59d7fe",
+  "status": "published"
+}

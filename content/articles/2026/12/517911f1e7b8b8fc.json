@@ -1,0 +1,32 @@
+{
+  "id": "517911f1e7b8b8fc",
+  "slug": "517911f1e7b8b8fc",
+  "titleZh": "国产算力筑基低空经济",
+  "titleOriginal": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+  "summary": "太初元碁助力三大低空技术成果在深发布，国产算力筑基低空经济。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "国产算力助力低空经济",
+    "三大低空技术在深发布",
+    "太初元碁参与成果发布"
+  ],
+  "category": "ai",
+  "tags": [
+    "国产算力",
+    "低空经济",
+    "技术发布",
+    "深圳",
+    "太初元碁"
+  ],
+  "entities": [],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/519961.html",
+  "publishedAt": "2026-12-28T09:56:53.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 70,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "68ebfbaffd297d0e",
+  "status": "published"
+}

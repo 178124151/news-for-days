@@ -1,0 +1,35 @@
+{
+  "id": "f274549cf41483fe",
+  "slug": "sand-ai-magi-2",
+  "titleZh": "Sand.ai开源MAGI-2模型",
+  "titleOriginal": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+  "summary": "Sand.ai开源MAGI-2，放出全套代码权重，国产算力快速适配。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "开源MAGI-2模型",
+    "放出全套代码权重",
+    "支持国产算力适配"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "模型",
+    "开源",
+    "Sand.ai",
+    "MAGI-2"
+  ],
+  "entities": [
+    "Sand",
+    "MAGI"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/520025.html",
+  "publishedAt": "2026-12-29T06:47:36.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0e6a0b50afff4127",
+  "status": "published"
+}

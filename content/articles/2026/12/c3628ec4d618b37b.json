@@ -1,0 +1,34 @@
+{
+  "id": "c3628ec4d618b37b",
+  "slug": "8-k-colony-bankcorp-inc-0000711669-filer",
+  "titleZh": "Colony Bankcorp Inc 8-K 文件",
+  "titleOriginal": "8-K - COLONY BANKCORP INC (0000711669) (Filer)",
+  "summary": "Colony Bankcorp Inc 于 2026-12-29 提交 8-K 文件，涉及其他事件及财务报表展示。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "提交时间为 2026-12-29",
+    "涉及其他事件披露",
+    "属于证券监管常规披露"
+  ],
+  "category": "policy",
+  "tags": [
+    "8-K 文件",
+    "公司治理",
+    "金融监管",
+    "Colony Bankcorp"
+  ],
+  "entities": [
+    "COLONY BANKCORP INC",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/711669/000110465926141407/0001104659-26-141407-index.htm",
+  "publishedAt": "2026-12-29T22:20:30.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "0f37d874ce45ba2e",
+  "status": "published"
+}

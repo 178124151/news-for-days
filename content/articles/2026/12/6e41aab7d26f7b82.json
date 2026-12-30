@@ -1,0 +1,37 @@
+{
+  "id": "6e41aab7d26f7b82",
+  "slug": "american-airlines-pauses-cuba-flights-until-at-least-jan-2-f",
+  "titleZh": "美国航空暂停至古巴航班至明年1月2日",
+  "titleOriginal": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+  "summary": "美国航空因FAA实施事后禁飞令，暂停至至少1月2日的古巴航班运营。美国航空运营的U.S.-Cuba航班数量多于其他任何美国航空公司。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "暂停古巴航班运营",
+    "受FAA事后禁飞令影响",
+    "美国航空航班量最大"
+  ],
+  "category": "finance",
+  "tags": [
+    "美国航空",
+    "古巴航班",
+    "FAA禁飞",
+    "航班暂停",
+    "运营受影响"
+  ],
+  "entities": [
+    "American Airlines",
+    "Cuba",
+    "Jan",
+    "FAA"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+  "publishedAt": "2026-12-29T11:19:30.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7f208f2653595f34",
+  "status": "published"
+}

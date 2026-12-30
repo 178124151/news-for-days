@@ -1,0 +1,36 @@
+{
+  "id": "643af2c2111e8f20",
+  "slug": "trading-off-autonomy-and-learning-with-adaptive-llm-cascades",
+  "titleZh": "基于自适应LLM级联的自主与学习权衡",
+  "titleOriginal": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+  "summary": "提出一种自适应系统，大模型教师与小模型学生形成级联。查询流入时，路由器决定是否调用教师模型。每当使用教师模型时，持续更新路由器并从强大模型向小模型进行知识蒸馏。这创造了非平稳系统，路由器和学生模型持续适应。该方法通过将路由视作上下文多臂博弈问题，在系统整体性能与小模型自主性（反映计算隐私）间取得平衡，显著提升LLM服务的帕累托效率，即使无法访问教师模型日志（即API模型）亦可。",
+  "keyPoints": [
+    "通过路由器决策动态分配查询至大模型或小模型，实现性能与自主权权衡",
+    "在使用教师模型时进行持续蒸馏，使学生模型不断适应提升",
+    "将路由问题转化为非平稳数据流的上下文多臂博弈"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "LLM级联",
+    "知识蒸馏",
+    "上下文多臂博弈",
+    "帕累托效率"
+  ],
+  "entities": [
+    "Trading Off Autonomy",
+    "Learning",
+    "Adaptive LLM Cascades"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.45373v1",
+  "publishedAt": "2026-12-28T18:56:11.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 72,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "66ffa64f9ef4c3a5",
+  "status": "published"
+}

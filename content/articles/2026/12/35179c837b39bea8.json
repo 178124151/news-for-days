@@ -1,0 +1,35 @@
+{
+  "id": "35179c837b39bea8",
+  "slug": "8-k-tpg-twin-brook-capital-income-fund-0001913724-filer",
+  "titleZh": "8-K - TPG Twin Brook Capital Income Fund (0001913724) (Filer)",
+  "titleOriginal": "8-K - TPG Twin Brook Capital Income Fund (0001913724) (Filer)",
+  "summary": "Filed: 2026-12-29 AccNo: 0001913724-26-000048 Size: 154 KB Item 7.01: Regulation FD Disclosure Item 8.01: Other Events",
+  "keyPoints": [
+    "Filed: 2026-12-29 AccNo: 0001913724-26-…",
+    "8-K - TPG Twin Brook Capital Income Fun…",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "TPG Twin Brook",
+    "Filer",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "TPG Twin Brook",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1913724/000191372426000048/0001913724-26-000048-index.htm",
+  "publishedAt": "2026-12-29T22:04:32.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 72,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "25cdf66a2d6d6d88",
+  "status": "published"
+}

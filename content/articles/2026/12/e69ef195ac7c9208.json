@@ -1,0 +1,35 @@
+{
+  "id": "e69ef195ac7c9208",
+  "slug": "the-latest-ai-news-we-announced-in-december-2026",
+  "titleZh": "谷歌2026年12月最新AI新闻",
+  "titleOriginal": "The latest AI news we announced in December 2026",
+  "summary": "谷歌发布2026年12月最新AI更新。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "发布2026年12月AI更新",
+    "为最新AI相关 announcements",
+    "出自谷歌AI博客"
+  ],
+  "category": "ai",
+  "tags": [
+    "谷歌AI",
+    "月度更新",
+    "人工智能",
+    "产品更新",
+    "技术动态"
+  ],
+  "entities": [
+    "AI",
+    "December"
+  ],
+  "sourceId": "google-ai",
+  "sourceName": "Google AI Blog",
+  "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+  "publishedAt": "2026-12-29T15:00:00.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 50,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "166a126fe93701be",
+  "status": "published"
+}

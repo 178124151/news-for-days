@@ -1,0 +1,41 @@
+{
+  "id": "fa7144c2bda1d52f",
+  "slug": "chinas-moore-threads-unveils-the-s180-a-gpu-for-gaming-and-l",
+  "titleZh": "中国 Moore Threads 发布 S180 GPU",
+  "titleOriginal": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom's Hardware)",
+  "summary": "中国 Moore Threads 发布 S180 显卡，主打游戏和本地 AI，宣称 RTX 5080 级性能，配备 96GB VRAM。目前未公布价格和上市时间。",
+  "keyPoints": [
+    "S180 显卡主打游戏和本地 AI 用途",
+    "宣称性能相当于 RTX 5080 级别",
+    "配备 96GB VRAM，为消费级显卡最高"
+  ],
+  "category": "tech",
+  "tags": [
+    "显卡",
+    "AI 加速",
+    "国产 GPU",
+    "Moore Threads",
+    "硬件发布"
+  ],
+  "entities": [
+    "China",
+    "Moore Threads",
+    "S180",
+    "GPU",
+    "AI",
+    "VRAM",
+    "RTX",
+    "Jeffrey Kampman"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261229/p21#a261229p21",
+  "publishedAt": "2026-12-29T22:10:01.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2034615eece3ff79",
+  "status": "published"
+}

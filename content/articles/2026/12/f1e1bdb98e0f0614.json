@@ -1,0 +1,34 @@
+{
+  "id": "f1e1bdb98e0f0614",
+  "slug": "asian-bank-cyberattacks-led-to-20-million-in-unauthorized-tr",
+  "titleZh": "Asian bank cyberattacks led to $20 million in unauthorized transfers",
+  "titleOriginal": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+  "summary": "四次亚洲银行网络攻击导致约2000万美元未经授权转账。预计2027年，客户可能面临更严格的限额和更长的等待时间。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "四次攻击导致约2000万美元非法转账",
+    "2027年可能出现更严格的限额和更长等待",
+    "涉及亚洲银行网络安全事件"
+  ],
+  "category": "finance",
+  "tags": [
+    "网络安全",
+    "银行",
+    "网络攻击",
+    "金融风险",
+    "2027年"
+  ],
+  "entities": [
+    "Asian"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+  "publishedAt": "2026-12-30T01:46:12.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6c5df8f9440272df",
+  "status": "published"
+}

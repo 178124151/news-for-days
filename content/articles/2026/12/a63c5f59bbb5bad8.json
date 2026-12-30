@@ -1,0 +1,35 @@
+{
+  "id": "a63c5f59bbb5bad8",
+  "slug": "trumps-strikes-on-cuba-put-key-energy-shipping-routes-at-ris",
+  "titleZh": "特朗普打击古巴导致关键能源运输路线面临风险",
+  "titleOriginal": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+  "summary": "特朗普 administration 对古巴军事设施的打击，使经过古巴附近的主要石油天然气运输路线安全性受到关注。美国作为全球最大液化天然气出口国，绝大部分出口经由墨西哥湾沿岸经过古巴附近路线。",
+  "keyPoints": [
+    "古巴附近能源运输路线安全受关注",
+    "美国为全球最大LNG出口国",
+    "主要运输路线经过古巴附近"
+  ],
+  "category": "tech",
+  "tags": [
+    "能源运输",
+    "地缘政治",
+    "LNG出口",
+    "航运路线",
+    "古巴"
+  ],
+  "entities": [
+    "Trump",
+    "Cuba"
+  ],
+  "sourceId": "theverge",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+  "publishedAt": "2026-12-29T23:24:45.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 70,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2f74b4bbcc59c051",
+  "status": "published"
+}

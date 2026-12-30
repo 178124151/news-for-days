@@ -1,0 +1,35 @@
+{
+  "id": "06d76a2e85d4c5c6",
+  "slug": "roboscience-dodopod",
+  "titleZh": "RoboScience发布Dodopod咚咚包",
+  "titleOriginal": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+  "summary": "RoboScience发布Dodopod咚咚包，宣称人人都能创造机器人新玩法，并免费开放。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "发布Dodopod咚咚包",
+    "主张人人可创造机器人",
+    "免费开放使用"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "机器人",
+    "创新",
+    "开放",
+    "RoboScience"
+  ],
+  "entities": [
+    "RoboScience",
+    "Dodopod"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/519999.html",
+  "publishedAt": "2026-12-29T03:17:30.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "bb0001b43595991c",
+  "status": "published"
+}

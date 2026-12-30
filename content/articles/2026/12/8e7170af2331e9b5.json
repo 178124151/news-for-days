@@ -1,0 +1,34 @@
+{
+  "id": "8e7170af2331e9b5",
+  "slug": "pre-a-pre-a",
+  "titleZh": "风暴智能连续完成Pre-A轮及Pre-A+轮融资",
+  "titleOriginal": "“风暴智能”连续完成Pre-A轮及Pre-A+轮融资",
+  "summary": "风暴智能近日连续完成Pre-A及Pre-A+轮融资，累计融资金额近亿元人民币。Pre-A轮由启赋资本、金沙江创投共同领投，产业方湖南灵犀资本跟投；Pre-A+轮由清智资本领投，洛可可创新设计集团等产业方跟投。向阳资本担任财务顾问。",
+  "keyPoints": [
+    "累计融资近亿元，近期完成两轮融资",
+    "产业资本跟投包括湖南灵犀、洛可可创新设计集团",
+    "向阳资本担任财务顾问"
+  ],
+  "category": "tech",
+  "tags": [
+    "融资",
+    "机器人",
+    "人工智能",
+    "理疗",
+    "资本"
+  ],
+  "entities": [
+    "Pre A"
+  ],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4134115759023617?f=rss",
+  "publishedAt": "2026-12-30T02:54:54.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7eebf3fd39024a49",
+  "status": "published"
+}

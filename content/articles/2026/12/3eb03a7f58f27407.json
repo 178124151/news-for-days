@@ -1,0 +1,35 @@
+{
+  "id": "3eb03a7f58f27407",
+  "slug": "net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026",
+  "titleZh": "美国经济2026年可能零增长",
+  "titleOriginal": "Net-zero economy? GDP could show no growth at the end of 2026 &#x2014; but don&#x2019;t be fooled.",
+  "summary": "美国经济在2026年尾可能出现零增长，此前曾经历三年最快增长速度。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "美国经济增速放缓",
+    "2026年尾可能零增长",
+    "此前经历三年最快增长"
+  ],
+  "category": "finance",
+  "tags": [
+    "经济",
+    "增长",
+    "预测",
+    "金融",
+    "2026"
+  ],
+  "entities": [
+    "Net",
+    "GDP"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-29T18:43:00.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a6978c40e01266e0",
+  "status": "published"
+}

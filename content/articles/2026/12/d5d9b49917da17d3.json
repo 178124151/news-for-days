@@ -1,0 +1,39 @@
+{
+  "id": "d5d9b49917da17d3",
+  "slug": "filing-spacex-seeks-fcc-approval-to-launch-lunarlink-a-605-s",
+  "titleZh": "SpaceX申请FCC批准发射605颗卫星组月球通信网",
+  "titleOriginal": "Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon (Loren Grush/Bloomberg)",
+  "summary": "SpaceX向美国政府申请发射605颗卫星组成‘Lunarlink’月球通信星座，旨在为月球表面及周边操作提供通信服务。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "申请发射605颗卫星组成月球星座",
+    "目的是提供月球通信服务",
+    "正向FCC寻求批准"
+  ],
+  "category": "tech",
+  "tags": [
+    "SpaceX",
+    "卫星通信",
+    "月球探索",
+    "FCC批准",
+    "Lunarlink"
+  ],
+  "entities": [
+    "SpaceX",
+    "Filing",
+    "FCC",
+    "Lunarlink",
+    "Loren Grush",
+    "Bloomberg"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261229/p14#a261229p14",
+  "publishedAt": "2026-12-29T17:45:00.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "58af2db88218df9f",
+  "status": "published"
+}

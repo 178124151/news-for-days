@@ -1,0 +1,32 @@
+{
+  "id": "38c697830291ac26",
+  "slug": "we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+  "titleZh": "TechCrunch 2026年度最佳报道",
+  "titleOriginal": "We dug, we pestered, we published: our favorite scoops of 2026",
+  "summary": "TechCrunch回顾2026年度涵盖网络安全防御、AI、电动汽车及自动驾驶、风险投资及气候科技等领域的代表性报道。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "涵盖网络安全与防御领域报道",
+    "聚焦AI技术发展报道",
+    "包括电动汽车与自动驾驶等内容"
+  ],
+  "category": "tech",
+  "tags": [
+    "科技媒体",
+    "年度盘点",
+    "网络安全",
+    "人工智能",
+    "气候科技"
+  ],
+  "entities": [],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+  "publishedAt": "2026-12-29T23:23:56.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c10502668689822d",
+  "status": "published"
+}

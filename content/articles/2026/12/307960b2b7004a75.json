@@ -1,0 +1,34 @@
+{
+  "id": "307960b2b7004a75",
+  "slug": "meta-has-been-selling-a-sunny-story-about-ai-but-in-private-",
+  "titleZh": "Meta 首席 AI 高管私下形象与公开叙事分歧",
+  "titleOriginal": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+  "summary": "Meta 首席 AI 高管在私下表态与公司公开的 AI 乐观叙事存在差异。材料仅提及其言论争议，未提供具体内容细节。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "首席 AI 高管私下言论与公开形象不符",
+    "涉及 Meta 内部 AI 战略态度",
+    "材料未披露具体高管姓名或言论细节"
+  ],
+  "category": "tech",
+  "tags": [
+    "Meta",
+    "AI 高管",
+    "内部动态",
+    "科技公司文化"
+  ],
+  "entities": [
+    "Meta",
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+  "publishedAt": "2026-12-30T00:02:26.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e63e9aa38cfbbc47",
+  "status": "published"
+}

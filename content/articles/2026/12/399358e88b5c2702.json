@@ -1,0 +1,35 @@
+{
+  "id": "399358e88b5c2702",
+  "slug": "lexa-scaling-language-model-adaptation-beyond-gpu-memory",
+  "titleZh": "LexA: 超越GPU内存的语言模型适配",
+  "titleOriginal": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+  "summary": "提出LexA，一种基于CPU的词汇适配器，通过CPU驻留的嵌入库配合紧凑的GPU模块扩展后训练容量。从适配语料中选取信息丰富的词汇模式，通过上下文感知的门控将嵌入集成到冻结主干网络。可预测的词汇寻址使得提前预取和细粒度CPU-GPU传输成为可能，稀疏访问和延迟优化器更新则实现了在CPU内存中高效训练。",
+  "keyPoints": [
+    "通过CPU驻留嵌入库在不增加GPU参数的情况下扩展模型适配容量",
+    "可预测的词汇寻址实现提前预取和细粒度CPU-GPU传输，提升训练效率",
+    "扩展词汇库规模可显著提升QA准确率，同时保持训练吞吐近乎不变"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "PEFT",
+    "词汇适配",
+    "CPU内存",
+    "知识获取"
+  ],
+  "entities": [
+    "LexA",
+    "Scaling Language Model"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.45385v1",
+  "publishedAt": "2026-12-28T18:59:05.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 78,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "337934c26109b93b",
+  "status": "published"
+}

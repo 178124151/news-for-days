@@ -1,0 +1,35 @@
+{
+  "id": "d78b8848e8811510",
+  "slug": "dow-and-s-p-500-see-their-first-x2018-death-crosses-x2019-si",
+  "titleZh": "道指标普500自2025年4月以来首次出现死亡交叉",
+  "titleOriginal": "Dow and S&P 500 see their first &#x2018;death crosses&#x2019; since April 2025",
+  "summary": "道指和标普500指数自2025年4月以来首次出现死亡交叉。分析师指出，死亡交叉多为滞后指标，但仍值得关注。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "道指标普500自2025年4月以来首次出现死亡交叉",
+    "死亡交叉多为滞后指标",
+    "分析师建议仍需关注该信号"
+  ],
+  "category": "finance",
+  "tags": [
+    "股市",
+    "技术指标",
+    "标普500",
+    "道指",
+    "分析观点"
+  ],
+  "entities": [
+    "Dow",
+    "April"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-30T01:33:00.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5f5112a324b98b21",
+  "status": "published"
+}

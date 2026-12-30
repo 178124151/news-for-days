@@ -1,0 +1,37 @@
+{
+  "id": "c06d91ae4f459d21",
+  "slug": "what-trumps-cuba-strike-could-mean-for-chinas-taiwan-plans",
+  "titleZh": "特朗普的古巴打击可能对中国台湾计划产生何影响",
+  "titleOriginal": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+  "summary": "特朗普据称在假日期间警告议员，随着出口管制法案的通过，中国对台湾的攻击现在已‘不可避免’。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "特朗普警告议员称中国攻台‘不可避免'",
+    "此言基于出口管制法案通过",
+    "引发对台局势的关注"
+  ],
+  "category": "finance",
+  "tags": [
+    "地缘政治",
+    "特朗普",
+    "中国台湾",
+    "出口管制",
+    "安全担忧"
+  ],
+  "entities": [
+    "What Trump",
+    "Cuba",
+    "China",
+    "Taiwan"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+  "publishedAt": "2026-12-29T21:31:47.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7fd954279849164e",
+  "status": "published"
+}

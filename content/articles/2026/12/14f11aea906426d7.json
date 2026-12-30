@@ -1,0 +1,35 @@
+{
+  "id": "14f11aea906426d7",
+  "slug": "reelvolve-recursively-self-evolving-code-video-agents",
+  "titleZh": "Reelvolve: 递归自进化的代码-视频智能体",
+  "titleOriginal": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+  "summary": "代码视频智能体利用3D程序搭建场景并渲染代理视频，指导视频基础模型。代码与视频模型协作面临遵循不足和过度遵循的双重挑战。生成的视频可能偏离代码中指定的交互时序，却忠实再现代理视频粗糙的外观。为此提出Reelvolve框架，将代码角色从表达单个场景创意意图扩展为支持视频生成的受控实验，并编码可进化的生产策略。",
+  "keyPoints": [
+    "代码角色从创意意图扩展为支持受控实验与可进化生产策略",
+    "通过证据选择修正粒度，实现行为指令细化与工作流重构",
+    "实现程序与知识的双重继承，保留验证能力与探索洞察"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "代码视频智能体",
+    "递归自进化",
+    "视频生成",
+    "CVRSI-Bench"
+  ],
+  "entities": [
+    "Reelvolve",
+    "Recursively Self Evolving"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.45391v1",
+  "publishedAt": "2026-12-28T18:59:43.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 85,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a4b194a92b1ee43c",
+  "status": "published"
+}

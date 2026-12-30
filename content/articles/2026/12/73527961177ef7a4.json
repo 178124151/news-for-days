@@ -1,0 +1,35 @@
+{
+  "id": "73527961177ef7a4",
+  "slug": "8-k-consumers-bancorp-inc-oh-0001006830-filer",
+  "titleZh": "Consumers Bancorp Inc 8-K 文件",
+  "titleOriginal": "8-K - CONSUMERS BANCORP INC /OH/ (0001006830) (Filer)",
+  "summary": "Consumers Bancorp Inc 于 2026-12-29 提交 8-K 文件，涉及董事或高管变动及补偿安排等事项。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "提交时间为 2026-12-29",
+    "涉及董事/高管变动及补偿安排",
+    "属于证券监管常规披露"
+  ],
+  "category": "policy",
+  "tags": [
+    "8-K 文件",
+    "公司治理",
+    "金融监管",
+    "Consumers Bancorp"
+  ],
+  "entities": [
+    "CONSUMERS BANCORP INC",
+    "OH",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1006830/000143774926040855/0001437749-26-040855-index.htm",
+  "publishedAt": "2026-12-29T22:20:57.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c820454284c2bb20",
+  "status": "published"
+}

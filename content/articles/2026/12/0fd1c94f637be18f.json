@@ -1,0 +1,36 @@
+{
+  "id": "0fd1c94f637be18f",
+  "slug": "iphone-app-openai-mac",
+  "titleZh": "OpenAI新功能省用Mac",
+  "titleOriginal": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+  "summary": "OpenAI新功能使用iPhone直接开发App，把Mac编程门槛打下来。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "iPhone可直接开发App",
+    "OpenAI新功能降低编程门槛",
+    "Mac使用成本可能下降"
+  ],
+  "category": "ai",
+  "tags": [
+    "OpenAI",
+    "iPhone",
+    "编程",
+    "AI",
+    "开发"
+  ],
+  "entities": [
+    "OpenAI",
+    "App",
+    "Mac"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/520014.html",
+  "publishedAt": "2026-12-29T04:56:02.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "61c60cf11132c231",
+  "status": "published"
+}

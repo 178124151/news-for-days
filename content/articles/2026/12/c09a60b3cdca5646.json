@@ -1,0 +1,34 @@
+{
+  "id": "c09a60b3cdca5646",
+  "slug": "chinas-stock-market-is-headed-for-its-worst-year-since-2022-",
+  "titleZh": "中国股市2027年展望：经历2022年以来最差年份",
+  "titleOriginal": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+  "summary": "尽管中国成为AI强国，科技股带动亚洲指数上涨，但中国股市仍将迎来2022年以来最差年份表现。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "中国股市将迎来2022年以来最差年份",
+    "尽管AI板块表现强劲",
+    "整体表现低于预期"
+  ],
+  "category": "finance",
+  "tags": [
+    "中国股市",
+    "AI产业",
+    "市场表现",
+    "2027年展望",
+    "风险"
+  ],
+  "entities": [
+    "China"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+  "publishedAt": "2026-12-29T23:59:49.000Z",
+  "fetchedAt": "2026-12-30T02:57:27.587Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "8c31e2e659570d45",
+  "status": "published"
+}

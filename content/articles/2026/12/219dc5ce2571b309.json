@@ -1,0 +1,35 @@
+{
+  "id": "219dc5ce2571b309",
+  "slug": "qwen-audio-4",
+  "titleZh": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+  "titleOriginal": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+  "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
+    "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+    "详见原文"
+  ],
+  "category": "ai",
+  "tags": [
+    "Qwen",
+    "Qwen Audio",
+    "产品发布",
+    "AI",
+    "行业动态"
+  ],
+  "entities": [
+    "Qwen",
+    "Qwen Audio"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/520085.html",
+  "publishedAt": "2026-12-30T06:06:28.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 59,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "5671457527cd0f7a",
+  "status": "published"
+}

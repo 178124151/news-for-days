@@ -1,0 +1,34 @@
+{
+  "id": "ec17d9f5afcb7bd9",
+  "slug": "abot-sim-0-90",
+  "titleZh": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+  "titleOriginal": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+  "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+    "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路",
+    "详见原文"
+  ],
+  "category": "ai",
+  "tags": [
+    "ABot Sim",
+    "产品发布",
+    "AI",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "ABot Sim"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/520106.html",
+  "publishedAt": "2026-12-30T08:09:17.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 61,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "d81d95467d1bbc2b",
+  "status": "published"
+}

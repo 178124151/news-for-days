@@ -1,0 +1,32 @@
+{
+  "id": "492799e352ba44c4",
+  "slug": "30-492799",
+  "titleZh": "苹果接受三星电子提价，移动DRAM价格上调约30%",
+  "titleOriginal": "韩媒称苹果接受三星电子提价，手机内存供货价上调约30%",
+  "summary": "三星电子要求将供应苹果的移动DRAM价格上调约30%，苹果已接受。主要存储厂商产能转向HBM和DDR5，导致移动DRAM供应趋紧。预计2027年一季度4GB LPDDR4X和12GB LPDDR5X合约价将分别环比上涨21%和13%。",
+  "keyPoints": [
+    "苹果接受三星移动DRAM价格上调约30%",
+    "存储厂商产能向HBM和DDR5转移",
+    "预计2027年一季度移动DRAM价格将上涨"
+  ],
+  "category": "tech",
+  "tags": [
+    "苹果",
+    "三星电子",
+    "移动DRAM",
+    "存储芯片",
+    "供应链"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4135528765908744?f=rss",
+  "publishedAt": "2026-12-31T02:37:24.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 72,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "888ca3c5bf80d994",
+  "status": "published"
+}

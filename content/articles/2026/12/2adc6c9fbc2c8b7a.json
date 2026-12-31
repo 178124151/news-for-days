@@ -1,0 +1,34 @@
+{
+  "id": "2adc6c9fbc2c8b7a",
+  "slug": "restaurant-bankruptcies-hit-record-high-in-2026",
+  "titleZh": "2026年餐饮企业破产数量创历史新高",
+  "titleOriginal": "Restaurant bankruptcies hit record high in 2026",
+  "summary": "2026年餐饮企业破产数量创历史新高，至少有790家企业申请破产，据BankruptcyData统计。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "2026年餐饮业破产企业数达790家，创历史新高",
+    "破产潮在2026年达到峰值",
+    "数据来源为BankruptcyData统计"
+  ],
+  "category": "finance",
+  "tags": [
+    "餐饮业",
+    "破产",
+    "2026年",
+    "经济数据",
+    "BankruptcyData"
+  ],
+  "entities": [
+    "Restaurant"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+  "publishedAt": "2026-12-30T17:39:28.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2b245970f5aa317f",
+  "status": "published"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "aa301e3760009949",
+  "slug": "aa301e3760009949",
+  "titleZh": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+  "titleOriginal": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+  "summary": "鸡蛋大小，5毫米精度，30米测距不衰减。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "鸡蛋大小，5毫米精度，30米测距不衰减",
+    "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+    "详见原文"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "行业动态",
+    "每日速览",
+    "全球市场"
+  ],
+  "entities": [],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/520243.html",
+  "publishedAt": "2026-12-30T13:32:06.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 54,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "0b6e49de68f6b4e8",
+  "status": "published"
+}

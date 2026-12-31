@@ -1,0 +1,36 @@
+{
+  "id": "6b1421a979f0f1f5",
+  "slug": "airdive-selective-corrections-for-frozen-robot-policies",
+  "titleZh": "AirDive：针对冻结机器人策略的选择性校正",
+  "titleOriginal": "AirDive: Selective Corrections for Frozen Robot Policies",
+  "summary": "第二个视角或朝向目标的伸展动作可以在一项任务中拯救陷入停滞的机器人策略，而在另一项任务中则会破坏该策略。哪些任务值得帮助也取决于策略，因此，适合某项策略的列表可以决定该策略与另一项策略的比较结果。我们推出了AirDive，这是一种无需训练的协议，可以找到修正对每个策略有帮助的地方，以及这种选择如何影响比较。",
+  "keyPoints": [
+    "我们的想法是从同一个起点开始，在有和没有校正的情况下运行每个策略",
+    "在LIBERO-PRO上，在27项任务中的7项任务上帮助$π_{0.5}$",
+    "第二个视角或朝向目标的伸展动作可以在一项任务中拯救陷入停滞的机器人策略"
+  ],
+  "category": "ai",
+  "tags": [
+    "AirDive",
+    "Selective Corrections",
+    "AI",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "AirDive",
+    "Selective Corrections",
+    "Frozen Robot Policies"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.47757v1",
+  "publishedAt": "2026-12-30T04:58:07.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 38,
+  "readMinutes": 2,
+  "aiProvider": "translate",
+  "aiModel": "mymemory-free",
+  "contentHash": "dc797b37b8b713ac",
+  "status": "published"
+}

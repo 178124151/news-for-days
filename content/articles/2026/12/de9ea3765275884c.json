@@ -1,0 +1,36 @@
+{
+  "id": "de9ea3765275884c",
+  "slug": "8-k-liminatus-pharma-inc-0001971387-filer",
+  "titleZh": "8-K - Liminatus Pharma, Inc. (0001971387) (Filer)",
+  "titleOriginal": "8-K - Liminatus Pharma, Inc. (0001971387) (Filer)",
+  "summary": "Filed: 2026-12-30 AccNo: 0001104659-26-141741 Size: 473 KB Item 1.01: Entry into a Material Definitive Agreement Item 3.02: Unregistered Sales of Equity Securities Item 9.01: Financial Statements an…",
+  "keyPoints": [
+    "Filed: 2026-12-30 AccNo: 0001104659-26-…",
+    "8-K - Liminatus Pharma, Inc. (000197138…",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "Liminatus Pharma",
+    "Inc",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Liminatus Pharma",
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1971387/000110465926141741/0001104659-26-141741-index.htm",
+  "publishedAt": "2026-12-30T22:26:58.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 61,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "999bbe9ef1d32cef",
+  "status": "published"
+}

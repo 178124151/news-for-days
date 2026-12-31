@@ -1,0 +1,35 @@
+{
+  "id": "8ff9fd3dff5100d5",
+  "slug": "predictive-energy-based-attractors-for-open-ended-streaming-",
+  "titleZh": "用于开放式流式视觉记忆的基于能量的预测性吸引子",
+  "titleOriginal": "Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory",
+  "summary": "从单目RGB流中进行长视野感知，需要将在线观察结果组织成持久的、内容可寻址的场景记忆——无需3D传感器、摄像头姿态、分割掩码或预设场景计数。现有的记忆机制面临三个结构性瓶颈：（i）竞争性槽位模型在零和softmax下固定槽位数量，从而削弱了共视场景的影响，并阻止了对未见位置的静默处理；（ii）扁平键值存储和霍普菲尔德存储以$O(T)$的线性速度增长，缺乏场景级别的分组，也无法解释跨场景的共享对象；",
+  "keyPoints": [
+    "用于开放式流式视觉记忆的基于能量的预测性吸引子",
+    "从单目RGB流中进行长视野感知，需要将在线观察结果组织成持久的",
+    "现有的记忆机制面临三个结构性瓶颈：（i）竞争性槽位模型在零和softmax下固…"
+  ],
+  "category": "ai",
+  "tags": [
+    "Predictive Energy Based",
+    "Open Ended Streaming",
+    "AI",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Predictive Energy Based",
+    "Open Ended Streaming"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.47753v1",
+  "publishedAt": "2026-12-30T04:51:37.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 38,
+  "readMinutes": 3,
+  "aiProvider": "translate",
+  "aiModel": "mymemory-free",
+  "contentHash": "dc26913b680daa91",
+  "status": "published"
+}

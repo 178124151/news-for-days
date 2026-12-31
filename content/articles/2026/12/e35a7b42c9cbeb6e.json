@@ -1,0 +1,35 @@
+{
+  "id": "e35a7b42c9cbeb6e",
+  "slug": "from-mathcal-a-to-mathcal-a-mid-boldsymbol-s-state-condition",
+  "titleZh": "从 $\\mathcal{A}$ 到 $(\\mathcal{A} \\mid \\b…",
+  "titleOriginal": "From $\\mathcal{A}$ to $(\\mathcal{A} \\mid \\boldsymbol{s})$: State-Conditioned Optimization Algorithm Design with Large Language Models",
+  "summary": "大型语言模型（LLM）通过演化出可执行的求解器来进行优化，从而重塑了自动化算法设计。然而，大多数现有方法都寻找无条件算法$\\mathcal{A}$，而不是能够适应不断变化的优化状态$\\boldsymbol{s}$的状态条件算法策略。此类固定的整体式求解器可能对不熟悉的场景、维度或更紧张的预算的适应性有限。",
+  "keyPoints": [
+    "我们推出了$\\text{Meta}^2$，这是一个双层框架",
+    "这使LLM提升了一个层次，从设计单个求解器发展到演化算法设计空间。",
+    "大型语言模型（LLM）通过演化出可执行的求解器来进行优化"
+  ],
+  "category": "ai",
+  "tags": [
+    "State Conditioned Optimization",
+    "Large Language Models",
+    "模型",
+    "AI",
+    "行业动态"
+  ],
+  "entities": [
+    "State Conditioned Optimization",
+    "Large Language Models"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.47763v1",
+  "publishedAt": "2026-12-30T05:04:38.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 38,
+  "readMinutes": 2,
+  "aiProvider": "translate",
+  "aiModel": "mymemory-free",
+  "contentHash": "97723c5425a7b764",
+  "status": "published"
+}

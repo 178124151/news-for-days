@@ -1,0 +1,34 @@
+{
+  "id": "b3be5b60041207ed",
+  "slug": "stocks-got-cheaper-in-2026-without-falling-but-don-x2019-t-g",
+  "titleZh": "2026 年股票变便宜了，但未涨跌。但不要过于兴奋",
+  "titleOriginal": "Stocks got cheaper in 2026 without falling. But don&#x2019;t get too excited yet.",
+  "summary": "令人惊讶的是，尽管股市今年录得了不错的涨幅，但其估值仍比去年更高。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "2026 年股票变便宜了，但未涨跌。但不要过于兴奋",
+    "令人惊讶的是，尽管股市今年录得了不错的涨幅，但其估值仍比去年更高。",
+    "详见原文"
+  ],
+  "category": "finance",
+  "tags": [
+    "Stocks",
+    "金融",
+    "行业动态",
+    "每日速览",
+    "全球市场"
+  ],
+  "entities": [
+    "Stocks"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-30T20:21:00.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 61,
+  "readMinutes": 1,
+  "aiProvider": "pollinations",
+  "aiModel": "gpt-oss-20b（翻译）",
+  "contentHash": "3107c60308a5b010",
+  "status": "published"
+}

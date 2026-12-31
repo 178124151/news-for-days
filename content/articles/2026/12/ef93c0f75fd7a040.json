@@ -1,0 +1,35 @@
+{
+  "id": "ef93c0f75fd7a040",
+  "slug": "8-k-brand-engagement-network-inc-0001838163-filer-ef93c0",
+  "titleZh": "8-K - Brand Engagement Network Inc. (0001838163) (Filer)",
+  "titleOriginal": "8-K - Brand Engagement Network Inc. (0001838163) (Filer)",
+  "summary": "Filed: 2026-12-30 AccNo: 0001493152-26-058915 Size: 257 KB Item 5.07: Submission of Matters to a Vote of Security Holders",
+  "keyPoints": [
+    "Filed: 2026-12-30 AccNo: 0001493152-26-…",
+    "8-K - Brand Engagement Network Inc. (00…",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "Brand Engagement Network",
+    "Filer",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Brand Engagement Network",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226058915/0001493152-26-058915-index.htm",
+  "publishedAt": "2026-12-30T22:29:53.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 61,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "faf2ec825648cbc1",
+  "status": "published"
+}

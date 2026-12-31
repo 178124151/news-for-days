@@ -1,0 +1,37 @@
+{
+  "id": "b14483ec20426c8a",
+  "slug": "trump-says-patience-with-cuban-dictatorship-is-not-unlimited",
+  "titleZh": "特朗普称对古巴独裁耐心有限",
+  "titleOriginal": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+  "summary": "特朗普表示希望古巴快速实现自由，若不快也终将实现。联合国秘书长谴责美军袭击行动。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "特朗普重申对古巴自由的期望",
+    "联合国秘书长谴责美军袭击",
+    "古巴政治局势持续受关注"
+  ],
+  "category": "finance",
+  "tags": [
+    "特朗普",
+    "古巴",
+    "联合国",
+    "政治",
+    "国际关系"
+  ],
+  "entities": [
+    "Trump",
+    "Cuban",
+    "UN",
+    "American"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+  "publishedAt": "2026-12-30T16:39:00.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "6d4d26fa4c46019f",
+  "status": "published"
+}

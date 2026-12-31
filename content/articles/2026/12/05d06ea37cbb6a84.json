@@ -1,0 +1,34 @@
+{
+  "id": "05d06ea37cbb6a84",
+  "slug": "kering-ceo-x2019-s-remarks-about-x2018-crazy-x2019-consumers",
+  "titleZh": "Kering CEO言论显示奢侈业失去方向",
+  "titleOriginal": "Kering CEO&#x2019;s remarks about &#x2018;crazy&#x2019; consumers show the luxury industry is losing its way",
+  "summary": "Kering CEO Luca de Meo称消费者‘疯狂’，表明奢侈品牌不再重视最高净值客户，奢侈业可能正面临方向性危机。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Kering CEO称消费者‘疯狂’",
+    "奢侈业不再重视高净值客户",
+    "或面临方向性危机"
+  ],
+  "category": "finance",
+  "tags": [
+    "奢侈品",
+    "Kering",
+    "CEO",
+    "消费趋势",
+    "行业"
+  ],
+  "entities": [
+    "Kering CEO"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-31T00:22:00.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "61dca6a5617ea86c",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "e80a97d361b8c77c",
+  "slug": "chinas-factory-activity-contracts-for-a-third-straight-month",
+  "titleZh": "中国工厂活动连续第三个月收缩",
+  "titleOriginal": "China's factory activity contracts for a third straight month",
+  "summary": "美国非制造业PMI升至50，较11月的49.7上升，终止连续两个月收缩。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "美国非制造业PMI升至50",
+    "较11月49.7水平回升",
+    "终止连续两个月收缩"
+  ],
+  "category": "finance",
+  "tags": [
+    "制造业",
+    "PMI",
+    "经济数据",
+    "美国",
+    "金融"
+  ],
+  "entities": [
+    "China"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+  "publishedAt": "2026-12-31T02:42:53.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e98280fba94d2e32",
+  "status": "published"
+}

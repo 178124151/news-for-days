@@ -1,0 +1,32 @@
+{
+  "id": "1283020b88b7cc6a",
+  "slug": "1283020b88b7cc6a",
+  "titleZh": "影身智能完成三轮融资合计数亿元",
+  "titleOriginal": "“影身智能”连续完成三轮融资",
+  "summary": "具身智能企业影身智能近期连续完成三轮融资，合计金额数亿元。融资方包括晓池资本、稳致资本、水木创投等，老股东及多家机构跟投。资金将用于机器人量产交付、4D基座模型训练算力扩充及团队扩充。",
+  "keyPoints": [
+    "影身智能完成三轮融资，合计金额数亿元",
+    "资金将用于机器人量产交付与4D模型算力扩充",
+    "融资涉及晓池资本、稳致资本、水木创投等机构"
+  ],
+  "category": "tech",
+  "tags": [
+    "具身智能",
+    "融资",
+    "机器人",
+    "算力",
+    "资本"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4135523608946180?f=rss",
+  "publishedAt": "2026-12-31T02:32:09.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "45edc7207781b152",
+  "status": "published"
+}

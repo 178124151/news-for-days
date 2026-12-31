@@ -1,0 +1,32 @@
+{
+  "id": "f15446cf5754c5bf",
+  "slug": "10-f15446",
+  "titleZh": "钛虎机器人获近10亿元融资加速量产",
+  "titleOriginal": "头部关节模组厂商获近10亿元融资，产品加速规模化量产｜硬氪首发",
+  "summary": "一体化关节模组公司钛虎机器人近期完成多轮融资，累计金额近10亿元。投资方包括临港科创投、国泰君安创投等市场化及国有资本机构，老股东持续追投。资金将用于核心技术研发、生产体系建设及交付能力提升。公司关节模组已批量落地人形机器人、汽车工业等场景。",
+  "keyPoints": [
+    "钛虎机器人融资累计近10亿元，聚焦量产交付能力",
+    "核心产品一体化关节模组已批量落地多个行业场景",
+    "公司推行核心部件全栈自研自产，提升交付效率"
+  ],
+  "category": "tech",
+  "tags": [
+    "机器人",
+    "关节模组",
+    "融资",
+    "量产",
+    "硬科技"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/p/4132952452146689?f=rss",
+  "publishedAt": "2026-12-31T01:30:00.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 85,
+  "readMinutes": 6,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a1f2d9096be583e2",
+  "status": "published"
+}

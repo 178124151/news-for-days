@@ -1,0 +1,35 @@
+{
+  "id": "d93aca9e637cf53c",
+  "slug": "cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-re",
+  "titleZh": "网络安全股票有望在2027年再次飙升",
+  "titleOriginal": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the &#x2018;tip of the iceberg&#x2019;",
+  "summary": "Palo Alto 和 CrowdStrike 的股票在 2026 年见证了三位数的百分比增长，Okta 的股份几乎翻了三倍，因为网络威胁的加速速度超出了预期。",
+  "keyPoints": [
+    "网络安全股票有望在2027年再次飙升",
+    "Palo Alto 和 CrowdStrike 的股票在 2026 年见证了三…",
+    "详见原文"
+  ],
+  "category": "finance",
+  "tags": [
+    "Cybersecurity",
+    "AI",
+    "金融",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "Cybersecurity",
+    "AI"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-30T22:42:00.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 63,
+  "readMinutes": 1,
+  "aiProvider": "pollinations",
+  "aiModel": "gpt-oss-20b（翻译）",
+  "contentHash": "52540c3e05eadc8b",
+  "status": "published"
+}

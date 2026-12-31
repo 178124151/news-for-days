@@ -1,0 +1,36 @@
+{
+  "id": "990b5c8c6014cb46",
+  "slug": "nvidia-funded-an-explosion-of-ai-companies-now-it-might-leav",
+  "titleZh": "Nvidia资助AI公司爆发 或于2027年面临困境",
+  "titleOriginal": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+  "summary": "Neoclouds公司因购买Nvidia芯片租算力而兴起，但2027年可能面临动荡。Nvidia既是投资者又是核心客户，曾资助CoreWeave等公司并救助其IPO。",
+  "keyPoints": [
+    "Nvidia既是投资者也是核心客户",
+    "Neoclouds公司在2027年可能面临挑战",
+    "行业依赖Nvidia支持的公司数量众多"
+  ],
+  "category": "tech",
+  "tags": [
+    "Nvidia",
+    "AI",
+    "Neoclouds",
+    "投资",
+    "半导体"
+  ],
+  "entities": [
+    "NVIDIA",
+    "Nvidia",
+    "AI"
+  ],
+  "sourceId": "theverge",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+  "publishedAt": "2026-12-30T13:00:00.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 78,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "60412c06774eac40",
+  "status": "published"
+}

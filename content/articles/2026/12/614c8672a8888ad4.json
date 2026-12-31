@@ -1,0 +1,37 @@
+{
+  "id": "614c8672a8888ad4",
+  "slug": "sqlact-sql-as-the-action-space-for-web-agents",
+  "titleZh": "SQLAct：将 SQL 作为 Web 代理的操作空间",
+  "titleOriginal": "SQLAct: SQL as the Action Space for Web Agents",
+  "summary": "基于大语言模型的网页代理通过UI操作、代码、特定于网站的工具或编译程序在网站上执行用户任务。然而，这些行动空间中没有一个是既具有表达性（即能够表达网站支持的几乎任何任务），又具有简洁性（即任务的意图可以轻松映射到一系列简短的行动）的。因此，现有代理要么产生冗长的轨迹，要么无法表达未见过的任务，导致成功率低、延迟高、成本高。",
+  "keyPoints": [
+    "我们的关键洞察是，许多网站都由数据库提供支持",
+    "基于这一洞察，我们提出了 SQLAct",
+    "基于大语言模型的网页代理通过UI操作、代码"
+  ],
+  "category": "ai",
+  "tags": [
+    "SQLAct",
+    "SQL",
+    "AI",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "SQLAct",
+    "SQL",
+    "Action Space",
+    "Web Agents"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.47759v1",
+  "publishedAt": "2026-12-30T05:02:53.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 38,
+  "readMinutes": 3,
+  "aiProvider": "translate",
+  "aiModel": "mymemory-free",
+  "contentHash": "b1d2da491f9a26ef",
+  "status": "published"
+}

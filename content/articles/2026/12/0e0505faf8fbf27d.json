@@ -1,0 +1,34 @@
+{
+  "id": "0e0505faf8fbf27d",
+  "slug": "the-epa-wont-pull-the-plug-on-its-online-archive-just-yet",
+  "titleZh": "EPA暂停关闭在线档案",
+  "titleOriginal": "The EPA won’t pull the plug on its online archive just yet",
+  "summary": "美国环保局原计划12月31日关闭可搜索网络档案，因数十家健康环保团体反对，决定暂留档案以供科学家和倡导者查阅1990年代以来的历史记录。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "EPA原计划12月31日关闭档案",
+    "健康环保团体反对关闭",
+    "决定暂留供科学家查阅"
+  ],
+  "category": "tech",
+  "tags": [
+    "环保",
+    "档案",
+    "科研",
+    "政策",
+    "美国"
+  ],
+  "entities": [
+    "The EPA"
+  ],
+  "sourceId": "theverge",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+  "publishedAt": "2026-12-30T22:59:07.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 60,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "954da01081ccd69d",
+  "status": "published"
+}

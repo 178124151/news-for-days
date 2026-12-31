@@ -1,0 +1,38 @@
+{
+  "id": "77a754572f88094e",
+  "slug": "coinbase-says-an-attacker-stole-87-5m-of-its-corporate-funds",
+  "titleZh": "Coinbase因Solana存款缺陷被盗约87.5万美元",
+  "titleOriginal": "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months (Stephen Alpher/CoinDesk)",
+  "summary": "Coinbase称于12月25日遭攻击者盗取约87.5万美元公司资金。攻击者利用其在Solana存款信用处的漏洞，该漏洞经攻击者测试数月后被利用。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "CoinbaseSolana存款系统漏洞被利用导致87.5万美元损失",
+    "攻击者在测试漏洞方法后于圣诞节实施盗窃",
+    "涉及Coinbase自身资金而非客户资产"
+  ],
+  "category": "tech",
+  "tags": [
+    "Coinbase",
+    "Solana",
+    "安全漏洞",
+    "盗窃",
+    "加密货币"
+  ],
+  "entities": [
+    "Coinbase",
+    "December",
+    "Solana",
+    "Stephen Alpher",
+    "CoinDesk"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261230/p33#a261230p33",
+  "publishedAt": "2026-12-30T23:30:01.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "e48cc753a0e9e67d",
+  "status": "published"
+}

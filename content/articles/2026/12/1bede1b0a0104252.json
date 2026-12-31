@@ -1,0 +1,32 @@
+{
+  "id": "1bede1b0a0104252",
+  "slug": "1bede1b0a0104252",
+  "titleZh": "千里科技与北汽元启达成合作",
+  "titleOriginal": "千里科技与北汽旗下北京元启达成合作",
+  "summary": "重庆千里科技与北汽集团全资子公司北京元启签署战略合作协议，围绕智能汽车展开在技术研发、商业生态和资本协同方面的长期合作，推动物理AI在汽车产业规模化应用。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "千里科技与北汽元启达成战略合作",
+    "合作聚焦智能汽车和物理AI",
+    "旨在推动汽车产业物理AI规模化应用"
+  ],
+  "category": "tech",
+  "tags": [
+    "千里科技",
+    "北汽",
+    "物理AI",
+    "智能汽车",
+    "合作"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4135541269243652?f=rss",
+  "publishedAt": "2026-12-31T02:50:07.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b2cb05024893dd13",
+  "status": "published"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "9840d531a7567628",
+  "slug": "inside-india-newsletter-golds-worst-drop-since-2013-puts-ind",
+  "titleZh": "印度黄金跌幅创2013以来最大 危机笼罩贷款业",
+  "titleOriginal": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+  "summary": "Bain Capital、Blackstone及日本MUFG今年投资印度影子放贷机构，旨在分获金条贷需求增长份额。黄金价格跌幅创2013年以来最大，可能威胁印度蓬勃贷款业的风险。",
+  "keyPoints": [
+    "Bain Capital等投资印度影子放贷",
+    "黄金价格跌幅创2013年以来最大",
+    "或威胁印度贷款业风险"
+  ],
+  "category": "finance",
+  "tags": [
+    "印度",
+    "黄金",
+    "贷款业",
+    "投资",
+    "金融"
+  ],
+  "entities": [
+    "Inside India",
+    "Gold",
+    "India"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+  "publishedAt": "2026-12-31T00:24:13.000Z",
+  "fetchedAt": "2026-12-31T02:57:47.815Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "524aedac932624a2",
+  "status": "published"
+}

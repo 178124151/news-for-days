@@ -1,0 +1,37 @@
+{
+  "id": "409905cc40ac75d0",
+  "slug": "smart-verifiable-llm-agent-calculations-for-interacting-elec",
+  "titleZh": "SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimens",
+  "titleOriginal": "SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials",
+  "summary": "原文信息有限。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "信息不足，无法提取要点",
+    "标题来源arXiv cs.AI",
+    "涉及LLM-Agent计算"
+  ],
+  "category": "ai",
+  "tags": [
+    "SMART",
+    "LLM-Agent",
+    "低维材料",
+    "Hartree-Fock",
+    "arXiv"
+  ],
+  "entities": [
+    "SMART",
+    "Verifiable LLM Agent",
+    "Interacting Electrons",
+    "Low Dimensional Materials"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.49673v1",
+  "publishedAt": "2026-12-31T03:20:12.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 40,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1c966a9e4fe16ee1",
+  "status": "published"
+}

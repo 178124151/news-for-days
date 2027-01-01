@@ -1,0 +1,37 @@
+{
+  "id": "5eb84d5f3c4e8a7b",
+  "slug": "day-0-sand-ai-magi-2-ai",
+  "titleZh": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+  "titleOriginal": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+  "summary": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "支持Sand.ai新一代模型MAGI-2",
+    "实现本地部署",
+    "加速AI视频创作技术落地"
+  ],
+  "category": "ai",
+  "tags": [
+    "威云创达",
+    "Sand.ai",
+    "MAGI-2",
+    "AI视频",
+    "本地部署"
+  ],
+  "entities": [
+    "Day",
+    "Sand",
+    "MAGI",
+    "AI"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/520260.html",
+  "publishedAt": "2026-12-31T03:16:53.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1e6bf7e14697a557",
+  "status": "published"
+}

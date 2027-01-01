@@ -1,0 +1,36 @@
+{
+  "id": "cf7d5f1d477cded4",
+  "slug": "oil-prices-post-biggest-annual-gain-in-5-years-as-trump-weig",
+  "titleZh": "油价创五年最大年度涨幅，特朗普考虑对伊朗新打击",
+  "titleOriginal": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+  "summary": "布伦特和 WTI 原油期货上涨，因媒体报道特朗普可能对伊朗发动主要新打击。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "油价年度涨幅创五年新高",
+    "受特朗普可能对伊朗打击消息推动",
+    "布伦特和 WTI 期货价格均上涨"
+  ],
+  "category": "finance",
+  "tags": [
+    "油价",
+    "能源市场",
+    "地缘政治",
+    "原油",
+    "供需关系"
+  ],
+  "entities": [
+    "Oil",
+    "Trump",
+    "Iran"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+  "publishedAt": "2026-12-31T20:07:56.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a9d4839e3ab2f41c",
+  "status": "published"
+}

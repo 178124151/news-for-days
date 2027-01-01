@@ -1,0 +1,32 @@
+{
+  "id": "b40d14b055b75fb5",
+  "slug": "2026-341",
+  "titleZh": "2026年电影总票房超341亿元",
+  "titleOriginal": "2026年电影总票房超341亿元",
+  "summary": "国家电影局发布数据显示，2026年全年电影票房341.1亿元，城市院线观影人次8.69亿。国产影片票房254.16亿元，占比74.51%。平均票价39.25元，为2021年以来最低票价。",
+  "keyPoints": [
+    "2026年电影总票房341.1亿元",
+    "国产影片占比74.51%",
+    "平均票价创2021年以来新低"
+  ],
+  "category": "tech",
+  "tags": [
+    "电影",
+    "票房",
+    "国产影片",
+    "观影人次",
+    "平均票价"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4136926020708098?f=rss",
+  "publishedAt": "2027-01-01T02:18:46.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "bf631a9943f12201",
+  "status": "published"
+}

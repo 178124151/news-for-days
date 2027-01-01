@@ -1,0 +1,31 @@
+{
+  "id": "3b95c087562c7cdc",
+  "slug": "2026-12-41553",
+  "titleZh": "理想汽车2026年12月交付41553辆",
+  "titleOriginal": "理想汽车：2026年12月交付41553辆",
+  "summary": "36氪获悉，理想汽车公布2026年12月交付数据，当月交付新车41553辆。截至2026年12月31日，理想汽车历史累计交付量达到1949479辆。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "2026年12月交付新车41553辆",
+    "历史累计交付量达1949479辆",
+    "数据来源为官方公布"
+  ],
+  "category": "tech",
+  "tags": [
+    "理想汽车",
+    "交付数据",
+    "新能源车",
+    "月度销量"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4136939829110274?f=rss",
+  "publishedAt": "2027-01-01T02:32:48.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3a7a9d3af962eec4",
+  "status": "published"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ace7a505c396c8a5",
+  "slug": "bpebyte-reusing-bpe-vocabulary-priors-for-robust-patching-in",
+  "titleZh": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-",
+  "titleOriginal": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+  "summary": "现代语言模型使用字节对编码（BPE）作为输入和预测单元，其行为依赖于分词器特定的分段，对提示边界和字符级扰动敏感。层次化字节级模型通过在原始字节上操作并将其分组为补丁以进行全局处理来避免此问题，但通常根据隐藏状态的学习解析器或基于空格的启发式规则确定补丁边界。前者需要神经网络前向传递来确定边界，后者在扰动下脆弱且在无词分隔符时未定义。",
+  "keyPoints": [
+    "BPEByte重用预训练BPE词汇作为补丁边界的统计先验",
+    "在线解析器OnlineBPE每字节仅需O(1) CPU工作，计算高效",
+    "在字节级扰动鲁棒性和多语言（中文、基因组）应用上表现优异"
+  ],
+  "category": "ai",
+  "tags": [
+    "语言模型",
+    "BPE词汇",
+    "字节级处理",
+    "补丁边界",
+    "鲁棒性"
+  ],
+  "entities": [
+    "BPEByte",
+    "Reusing BPE Vocabulary",
+    "Robust Patching",
+    "Hierarchical Byte Level"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.49633v1",
+  "publishedAt": "2026-12-31T02:48:32.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 72,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "89eeb0205a06fde7",
+  "status": "published"
+}

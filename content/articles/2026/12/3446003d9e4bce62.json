@@ -1,0 +1,36 @@
+{
+  "id": "3446003d9e4bce62",
+  "slug": "copper-prices-jump-the-most-since-july-2025-after-trumps-15-",
+  "titleZh": "铜价因美国关税上涨创近两年最大涨幅",
+  "titleOriginal": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+  "summary": "特朗普于1月1日起对精炼铜进口征收15%关税，关税将在2028年上调至30%。铜期货随即上涨。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "特朗普于1月1日起对精炼铜进口征收15%关税",
+    "关税将在2028年上调至30%",
+    "铜期货随即上涨"
+  ],
+  "category": "finance",
+  "tags": [
+    "铜",
+    "关税",
+    "期货",
+    "贸易政策",
+    "原材料"
+  ],
+  "entities": [
+    "Copper",
+    "July",
+    "Trump"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+  "publishedAt": "2026-12-31T19:21:31.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "1278f919fd47aeb9",
+  "status": "published"
+}

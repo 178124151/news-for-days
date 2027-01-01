@@ -1,0 +1,35 @@
+{
+  "id": "140e92de6477e611",
+  "slug": "200-89-gpt-ada",
+  "titleZh": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+  "titleOriginal": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+  "summary": "具身模型在200+任务零样本泛化及89倍效率上硬刚GPT-Ada。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "具身模型实现200+任务零样本泛化",
+    "效率较GPT-Ada提升89倍",
+    "具身模型技术突破"
+  ],
+  "category": "ai",
+  "tags": [
+    "具身模型",
+    "零样本泛化",
+    "效率提升",
+    "GPT-Ada",
+    "AI技术"
+  ],
+  "entities": [
+    "GPT",
+    "GPT Ada"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/520277.html",
+  "publishedAt": "2026-12-31T03:41:23.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 70,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2240ac9e28115a95",
+  "status": "published"
+}

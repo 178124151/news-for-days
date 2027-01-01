@@ -1,0 +1,35 @@
+{
+  "id": "2df74ec07a380350",
+  "slug": "trump-hikes-canada-auto-tariffs-to-35",
+  "titleZh": "特朗普将加拿大汽车关税提至 35%",
+  "titleOriginal": "Trump hikes Canada auto tariffs to 35%",
+  "summary": "白宫表示，特朗普对加拿大征收新关税是回应加拿大行为损害美国国家安全。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "特朗普加征加拿大汽车关税至 35%",
+    "关税行动基于国家安全考量",
+    "回应加拿大行为损害美国利益"
+  ],
+  "category": "finance",
+  "tags": [
+    "关税",
+    "贸易政策",
+    "美国加拿大",
+    "汽车工业",
+    "政治经济"
+  ],
+  "entities": [
+    "Trump",
+    "Canada"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+  "publishedAt": "2026-12-31T23:22:08.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "fbcc753f8a34881a",
+  "status": "published"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "71ddf115aced8b57",
+  "slug": "the-system-specification-alignment-problem-forming-assessing",
+  "titleZh": "The System-Specification Alignment Problem: Forming, Assessing, and Warranting C",
+  "titleOriginal": "The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents",
+  "summary": "人工智能代理的能力通过形成它的整个系统获得，关于该能力的证据也依赖于同一系统。文章提出了系统-规范对齐问题（SSAP）作为一个构造性设计问题：给定预期能力及其必须成立的条件，通过设计和迭代修整整个系统——从环境、学习过程到评估——来形成具备该能力的代理，并提供支持能力归属的证据。",
+  "keyPoints": [
+    "提出系统-规范对齐问题（SSAP），旨在设计能形成代理能力并提供证据的系统",
+    "证据需满足形成、评估、担保三个要求，且随系统迭代更新",
+    "整数算术实验显示代理在5位操作数上表现良好，超过5位准确率显著下降"
+  ],
+  "category": "ai",
+  "tags": [
+    "人工智能",
+    "系统设计",
+    "能力评估",
+    "规范对齐",
+    "整数算术"
+  ],
+  "entities": [
+    "The System",
+    "Specification Alignment Problem",
+    "Forming",
+    "Assessing",
+    "Warranting Competence",
+    "Artificial Agents"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.49639v1",
+  "publishedAt": "2026-12-31T02:53:00.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 78,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "05f89efb4304add3",
+  "status": "published"
+}

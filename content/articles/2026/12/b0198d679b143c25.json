@@ -1,0 +1,36 @@
+{
+  "id": "b0198d679b143c25",
+  "slug": "8-k-eos-senolytix-inc-0001574235-filer",
+  "titleZh": "Eos SENOLYTIX, Inc. 8-K文件显示重大协议变动",
+  "titleOriginal": "8-K - Eos SENOLYTIX, Inc. (0001574235) (Filer)",
+  "summary": "SEC 8-K文件显示公司于2026年12月31日发生重大事项，包括进入/终止重大协议、资产收购/处置、无注册权益发行及章程修订等。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "2026年12月31日提交8-K文件",
+    "涉及重大协议进入或终止",
+    "涉及资产收购、处置或股权发行变动"
+  ],
+  "category": "policy",
+  "tags": [
+    "SEC",
+    "8-K",
+    "公司治理",
+    "重大协议",
+    "财务变动"
+  ],
+  "entities": [
+    "Eos SENOLYTIX",
+    "Inc",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226059136/0001493152-26-059136-index.htm",
+  "publishedAt": "2026-12-31T22:28:55.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 60,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a0305253179a1fa3",
+  "status": "published"
+}

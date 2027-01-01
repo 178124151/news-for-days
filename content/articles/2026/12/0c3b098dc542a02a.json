@@ -1,0 +1,35 @@
+{
+  "id": "0c3b098dc542a02a",
+  "slug": "8-k-patriot-national-bancorp-inc-0001098146-filer",
+  "titleZh": "爱国者国家银行公司8-K文件",
+  "titleOriginal": "8-K - PATRIOT NATIONAL BANCORP INC (0001098146) (Filer)",
+  "summary": "爱国者国家银行公司于2026年12月31日提交8-K文件，包含监管披露和财务报表。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "于2026年12月31日提交8-K文件",
+    "包含监管披露和财务报表",
+    "文件大小505 KB"
+  ],
+  "category": "policy",
+  "tags": [
+    "爱国者国家银行",
+    "8-K文件",
+    "监管披露",
+    "财务报表",
+    "2026年"
+  ],
+  "entities": [
+    "PATRIOT NATIONAL BANCORP",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1098146/000143774926040994/0001437749-26-040994-index.htm",
+  "publishedAt": "2026-12-31T22:25:47.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "94f96ee6fce092b1",
+  "status": "published"
+}

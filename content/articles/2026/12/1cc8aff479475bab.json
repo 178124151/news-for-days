@@ -1,0 +1,36 @@
+{
+  "id": "1cc8aff479475bab",
+  "slug": "faa-strikes-deal-for-potential-stake-in-ai-firm-air-space-in",
+  "titleZh": "FAA 与航空 AI 公司达成潜在股权交易",
+  "titleOriginal": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+  "summary": "FAA 宣布与航空 AI 公司达成交易，旨在改善空中交通并现代化当前基础设施。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "FAA 与航空 AI 公司签署交易",
+    "目标为改善空中交通",
+    "用于现代化基础设施建设"
+  ],
+  "category": "finance",
+  "tags": [
+    "FAA",
+    "航空",
+    "AI",
+    "基础设施",
+    "投资"
+  ],
+  "entities": [
+    "FAA",
+    "AI",
+    "Air Space Intelligence"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+  "publishedAt": "2026-12-31T21:18:13.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "aba43d19d0703644",
+  "status": "published"
+}

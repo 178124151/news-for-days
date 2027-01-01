@@ -1,0 +1,32 @@
+{
+  "id": "3503eef036033e03",
+  "slug": "how-do-you-stack-up-financially-against-your-peers-our-most-",
+  "titleZh": "你的财富与同龄人相比如何？",
+  "titleOriginal": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+  "summary": "MarketWatch 列出今年最受阅读的个人理财故事，涵盖买卖房产等话题，并提供财富对比工具。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "个人理财故事关注房产买卖",
+    "提供财富对比参考工具",
+    "多篇文章聚焦财富状况分析"
+  ],
+  "category": "finance",
+  "tags": [
+    "理财",
+    "房产",
+    "财富对比",
+    "个人理财",
+    "市场趋势"
+  ],
+  "entities": [],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-31T23:07:00.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "79a0f56fafcfb92c",
+  "status": "published"
+}

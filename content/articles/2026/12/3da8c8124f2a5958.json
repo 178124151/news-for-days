@@ -1,0 +1,35 @@
+{
+  "id": "3da8c8124f2a5958",
+  "slug": "8-k-exchangeright-income-fund-0001771514-filer",
+  "titleZh": "8-K - ExchangeRight Income Fund (0001771514) (Filer)",
+  "titleOriginal": "8-K - ExchangeRight Income Fund (0001771514) (Filer)",
+  "summary": "Filed: 2026-12-31 AccNo: 0001193125-26-516461 Size: 341 KB Item 1.01: Entry into a Material Definitive Agreement Item 9.01: Financial Statements and Exhibits",
+  "keyPoints": [
+    "Filed: 2026-12-31 AccNo: 0001193125-26-…",
+    "8-K - ExchangeRight Income Fund (000177…",
+    "详见原文"
+  ],
+  "category": "policy",
+  "tags": [
+    "ExchangeRight Income Fund",
+    "Filer",
+    "政策",
+    "行业动态",
+    "每日速览"
+  ],
+  "entities": [
+    "ExchangeRight Income Fund",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1771514/000119312526516461/0001193125-26-516461-index.htm",
+  "publishedAt": "2026-12-31T22:25:15.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 72,
+  "readMinutes": 1,
+  "aiProvider": "extractive",
+  "aiModel": "extractive-v1",
+  "contentHash": "e62b6e9a00dc3376",
+  "status": "published"
+}

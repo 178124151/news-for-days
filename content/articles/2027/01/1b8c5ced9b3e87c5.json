@@ -1,0 +1,32 @@
+{
+  "id": "1b8c5ced9b3e87c5",
+  "slug": "the-government-squeezes-in-one-more-startup-stake-before-202",
+  "titleZh": "政府在2027年前再拿一家初创公司股份",
+  "titleOriginal": "The government squeezes in one more startup stake before 2027",
+  "summary": "FAA正在支付这家AI初创公司帮助理顺空中交通，并有机会在2027年前最多持有其10%的股份。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "FAA支付AI初创公司协助理顺空中交通",
+    "政府有机会最多持有10%股份",
+    "涉及2027年前的股权安排"
+  ],
+  "category": "tech",
+  "tags": [
+    "FAA",
+    "AI初创",
+    "空中交通",
+    "政府投资",
+    "股权分配"
+  ],
+  "entities": [],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+  "publishedAt": "2027-01-01T00:27:13.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 55,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "2fb25fc706d29516",
+  "status": "published"
+}

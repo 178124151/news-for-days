@@ -1,0 +1,32 @@
+{
+  "id": "387f3d99543962af",
+  "slug": "2026-29-5",
+  "titleZh": "上海2026全年二手房成交突破29万套",
+  "titleOriginal": "上海2026全年二手房成交突破29万套，创下近5年来新高",
+  "summary": "2026年上海楼市保持平稳，全年内累计网签二手房292418套，同比增长约15%，创下近5年来新高。12月单月成交24183套，连续10个月突破2.3万套。房价方面，自2月以来二手房价连续10个月环比上涨，9月首次同比回升，11月同比涨幅扩大至3.3%。",
+  "keyPoints": [
+    "2026年全年二手房成交29.2万套，同比增长15%",
+    "12月单月成交2.4万套，连续10个月突破2.3万套",
+    "二手房价连续10个月环比上涨，11月同比涨幅3.3%"
+  ],
+  "category": "tech",
+  "tags": [
+    "上海楼市",
+    "二手房",
+    "成交量",
+    "房价回升",
+    "政策影响"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4136957169657345?f=rss",
+  "publishedAt": "2027-01-01T02:50:27.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "04f90abec9c10ab5",
+  "status": "published"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ccbf7f45c13d82eb",
+  "slug": "2026-ccbf7f",
+  "titleZh": "2026快手电商消费观察：过日子",
+  "titleOriginal": "2026快手电商消费观察：越会过日子，越知道什么值得买",
+  "summary": "36氪与九位商家访谈后发现，2026年快手消费者更谨慎，会先算账比价。但若能满足当下需求，愿多花钱。消费被重新分配，钱花在真正用得上的防风保暖或高性价比产品上。品牌商家需通过直播问答捕捉需求信号，平台帮助商家转化。龙牙、一加、永和三家品牌通过不同策略实现增量增长。",
+  "keyPoints": [
+    "消费者购买更谨慎，注重性价比和实际需求",
+    "品牌商家通过直播间问答捕捉精准需求信号",
+    "龙牙、一加、永和通过场景化、内容圈层和老牌信任实现增长"
+  ],
+  "category": "tech",
+  "tags": [
+    "快手",
+    "电商",
+    "消费趋势",
+    "品牌营销",
+    "直播带货"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/p/4136446376486409?f=rss",
+  "publishedAt": "2027-01-01T02:00:00.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 75,
+  "readMinutes": 8,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "f9519ef29f0d8187",
+  "status": "published"
+}

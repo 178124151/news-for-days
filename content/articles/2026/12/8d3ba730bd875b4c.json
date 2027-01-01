@@ -1,0 +1,38 @@
+{
+  "id": "8d3ba730bd875b4c",
+  "slug": "spacexsi-launches-grok-5-beta-for-coding-engineering-and-kno",
+  "titleZh": "SpaceXSI发布Grok 5 beta版",
+  "titleOriginal": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
+  "summary": "SpaceX Super Intelligence发布Grok 5 beta，定位为编程、工程和知识工作的前沿模型，声称在部分Tesla和SpaceX工程基准测试中击败所有公开模型。",
+  "keyPoints": [
+    "发布Grok 5 beta版用于编程和工程工作",
+    "声称在部分工程基准测试中击败公开模型",
+    "作为新一代前沿模型进行beta测试"
+  ],
+  "category": "tech",
+  "tags": [
+    "SpaceX",
+    "Grok 5",
+    "AI模型",
+    "工程基准",
+    "编程辅助"
+  ],
+  "entities": [
+    "Tesla",
+    "SpaceX",
+    "SpaceXSI",
+    "Grok",
+    "SpaceX Super Intelligence"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261231/p20#a261231p20",
+  "publishedAt": "2026-12-31T21:02:43.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 60,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b395db9a11d01eb8",
+  "status": "published"
+}

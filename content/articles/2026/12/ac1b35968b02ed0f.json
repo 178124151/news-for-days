@@ -1,0 +1,35 @@
+{
+  "id": "ac1b35968b02ed0f",
+  "slug": "nvidia-x2019-s-stock-just-had-its-worst-year-since-2022-why-",
+  "titleZh": "Nvidia股价2026年创2022年最大跌幅，分析师看好2027年反弹",
+  "titleOriginal": "Nvidia&#x2019;s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+  "summary": "受竞争担忧和国家安全丑事影响，Nvidia股价全年下跌。但公司近期举措可能有助于扭转局面。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Nvidia股价全年下跌，创2022年最大跌幅",
+    "受竞争和国家安全丑事拖累",
+    "近期举措可能助力2027年反弹"
+  ],
+  "category": "finance",
+  "tags": [
+    "Nvidia",
+    "股价",
+    "半导体",
+    "竞争",
+    "2027年展望"
+  ],
+  "entities": [
+    "NVIDIA",
+    "Nvidia"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+  "publishedAt": "2026-12-31T20:35:00.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "96ea9eae60343c20",
+  "status": "published"
+}

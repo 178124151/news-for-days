@@ -1,0 +1,36 @@
+{
+  "id": "9164ccc729e4ffe4",
+  "slug": "progress-aware-action-generation-and-selection-for-web-agent",
+  "titleZh": "Progress-Aware Action Generation and Selection for Web Agents",
+  "titleOriginal": "Progress-Aware Action Generation and Selection for Web Agents",
+  "summary": "尽管大语言模型近期有进展，但目前最先进的网页代理仍面临高失败率，且在各类网页环境中落后于人类表现。研究者归因于缺乏任务进度的明确意识，导致代理跳过关键步骤或产生混乱轨迹。为此，提出了MAPLE方法，通过元计划指导动作生成和选择，使代理能够跟踪进度并选择与剩余子任务一致的动作。在各类网页基准测试中，MAPLE显著优于以往最先进的网页代理框架，有效缓解了因缺乏进度意识导致的常见失效。",
+  "keyPoints": [
+    "MAPLE是一个简单有效的add-on方法，引入进度感知机制",
+    "通过MetA-PLan指导动作生成和选择，帮助代理跟踪剩余子任务",
+    "在多个网页基准测试中显著优于现有框架，降低失败率"
+  ],
+  "category": "ai",
+  "tags": [
+    "网页代理",
+    "大语言模型",
+    "进度感知",
+    "动作选择",
+    "MAPLE"
+  ],
+  "entities": [
+    "Progress Aware Action",
+    "Selection",
+    "Web Agents"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.49652v1",
+  "publishedAt": "2026-12-31T03:03:02.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 85,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "54cc9504332eb9ad",
+  "status": "published"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "0a9da094656c9387",
+  "slug": "ai-is-coming-up-with-math-that-even-experts-find-strange",
+  "titleZh": "AI 生成数学新概念",
+  "titleOriginal": "AI is coming up with math that even experts find strange",
+  "summary": "TechCrunch 报道称，AI 可能正在产生独立的数学创意，包括一种令人费解的新型数学形式。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "AI 可能产生独立数学创意",
+    "出现新型且令人费解的数学概念",
+    "材料信息有限，仅陈述报道要点"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI",
+    "数学",
+    "TechCrunch",
+    "技术创新"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+  "publishedAt": "2026-12-31T19:27:58.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 40,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b1a4b052e4c46b41",
+  "status": "published"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "6f504c1024a7eaff",
+  "slug": "the-us-gets-a-warrant-to-acquire-up-to-10-of-asi-which-won-a",
+  "titleZh": "美国获取ASI最多10%股权",
+  "titleOriginal": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
+  "summary": "美国政府获取最多10%股权的ASI，该公司在6月获FAA签署875万美元合同建设AI空中交通工具，并于9月估值30亿美元。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "美国政府获取ASI最多10%股权",
+    "ASI在6月获FAA签署875万美元合同",
+    "公司9月估值30亿美元"
+  ],
+  "category": "tech",
+  "tags": [
+    "ASI",
+    "政府持股",
+    "AI空中交通",
+    "FAA合同",
+    "估值30亿美元"
+  ],
+  "entities": [
+    "The US",
+    "ASI",
+    "FAA",
+    "June",
+    "AI",
+    "September",
+    "Andrew Tangel",
+    "Wall Street Journal"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/261231/p17#a261231p17",
+  "publishedAt": "2026-12-31T19:35:01.000Z",
+  "fetchedAt": "2027-01-01T03:04:18.041Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "340f067ad0817ad8",
+  "status": "published"
+}

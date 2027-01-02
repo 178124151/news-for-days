@@ -1,0 +1,37 @@
+{
+  "id": "09c33e64ba8a5a9f",
+  "slug": "sapience-a-hybrid-architecture-for-long-context-reasoning-an",
+  "titleZh": "Sapience：混合架构助力长上下文推理与持续学习",
+  "titleOriginal": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+  "summary": "Sapience 架构结合可替换的 transformer 读取器与持久化存储。将 700 个存储事实代替 959K token 原始上下文，可将 3 路准确率从 34.4% 提升至 66.7%。存储记录值替换关系，在维基百科修订历史上比 naive 检索提升 40.4 个百分点。 replay 机制可减少两阶段 LoRA 训练中的遗忘，但泛化效果有限。",
+  "keyPoints": [
+    "结合 transformer 读取器与持久化存储",
+    "700 事实代替 959K token 显著提升准确率",
+    "记录值替换关系优于 naive 检索"
+  ],
+  "category": "ai",
+  "tags": [
+    "混合架构",
+    "长上下文",
+    "持续学习",
+    "事实提取",
+    "AI模型"
+  ],
+  "entities": [
+    "Sapience",
+    "A Hybrid Architecture",
+    "Long Context Reasoning",
+    "Continual Learning"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.51130v1",
+  "publishedAt": "2026-12-31T18:45:25.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 70,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "ea57cd7caee56fb7",
+  "status": "published"
+}

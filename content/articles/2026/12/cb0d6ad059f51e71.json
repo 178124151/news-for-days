@@ -1,0 +1,35 @@
+{
+  "id": "cb0d6ad059f51e71",
+  "slug": "agencies-release-annual-asset-size-thresholds-under-communit",
+  "titleZh": "监管机构发布社区再投资法年度资产规模阈值",
+  "titleOriginal": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+  "summary": "监管机构发布 Community Reinvestment Act 法规下的年度资产规模阈值。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "发布年度资产规模阈值",
+    "基于 Community Reinvestment Act 法规",
+    "由监管机构发布"
+  ],
+  "category": "policy",
+  "tags": [
+    "政策",
+    "合规",
+    "资产规模",
+    "监管",
+    "银行"
+  ],
+  "entities": [
+    "Agencies",
+    "Community Reinvestment Act"
+  ],
+  "sourceId": "federalreserve",
+  "sourceName": "美联储",
+  "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+  "publishedAt": "2026-12-29T19:00:00.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 50,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "8661ec575f42f4d1",
+  "status": "published"
+}

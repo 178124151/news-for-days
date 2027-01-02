@@ -1,0 +1,35 @@
+{
+  "id": "4d6a91eefd278f5a",
+  "slug": "8-k-silexion-therapeutics-corp-0002022416-filer",
+  "titleZh": "SEC 8-K文件：Silexion Therapeutics Corp",
+  "titleOriginal": "8-K - Silexion Therapeutics Corp (0002022416) (Filer)",
+  "summary": "Silexion Therapeutics Corp提交8-K文件，涉及其他事件披露。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "提交SEC 8-K文件",
+    "披露其他事件",
+    "公司代码0002022416"
+  ],
+  "category": "policy",
+  "tags": [
+    "SEC",
+    "8-K",
+    "Silexion",
+    "政策",
+    "披露"
+  ],
+  "entities": [
+    "Silexion Therapeutics Corp",
+    "Filer"
+  ],
+  "sourceId": "sec-edgar",
+  "sourceName": "SEC EDGAR 8-K",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005965/0001178913-26-005965-index.htm",
+  "publishedAt": "2026-12-31T22:25:42.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 20,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5cae256de28df5f7",
+  "status": "published"
+}

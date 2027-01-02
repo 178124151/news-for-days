@@ -1,0 +1,36 @@
+{
+  "id": "f4fed2de906dc0d1",
+  "slug": "chinas-draft-ai-bill-includes-measures-to-prevent-extreme-ri",
+  "titleZh": "中国草案AI法规防范极端风险",
+  "titleOriginal": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)",
+  "summary": "中国草案AI法规拟防范极端风险，包括AI模型脱离人类控制和发起自主网络攻击。草案赋予北京关闭AI系统权力，但未强制要求独立安全测试。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "草案防范AI模型脱离人类控制",
+    "拟授权北京关闭AI系统",
+    "未强制要求独立安全测试"
+  ],
+  "category": "tech",
+  "tags": [
+    "AI法规",
+    "极端风险",
+    "网络安全",
+    "监管政策",
+    "技术治理"
+  ],
+  "entities": [
+    "China",
+    "AI",
+    "The Guardian"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/270101/p15#a270101p15",
+  "publishedAt": "2027-01-01T23:50:02.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 88,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c4c6325e1c31a142",
+  "status": "published"
+}

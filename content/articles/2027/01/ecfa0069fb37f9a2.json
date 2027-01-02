@@ -1,0 +1,32 @@
+{
+  "id": "ecfa0069fb37f9a2",
+  "slug": "x2018-it-was-8-years-of-torture-x2019-my-sister-emptied-my-p",
+  "titleZh": "姐姐花光父母180万遗产：称未动用",
+  "titleOriginal": "&#x2018;It was 8 years of torture&#x2019;: My sister emptied my parents&#x2019; $1.8 million estate. She did it so easily.",
+  "summary": "姐姐对父母180万遗产挪用一空，事主称姐姐有未经监管的全面访问权限并否认挪用。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "姐姐挪用父母180万遗产",
+    "事主指姐姐有未经监管的全面访问权",
+    "姐姐否认挪用遗产款项"
+  ],
+  "category": "finance",
+  "tags": [
+    "遗产纠纷",
+    "财产管理",
+    "家庭矛盾"
+  ],
+  "entities": [
+    "She"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+  "publishedAt": "2027-01-01T18:00:00.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 90,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "00ac5b7638cb1074",
+  "status": "published"
+}

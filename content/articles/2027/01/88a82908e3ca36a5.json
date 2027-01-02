@@ -1,0 +1,36 @@
+{
+  "id": "88a82908e3ca36a5",
+  "slug": "oil-jumps-in-offshore-trading-bitcoin-slides-as-u-s-and-isra",
+  "titleZh": "离岸石油价格上涨，比特币下滑",
+  "titleOriginal": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+  "summary": "受美国和以色列对伊朗新袭击影响，线下石油价格上涨；尽管美国因新年假期休市，但线下平台价格仍出现波动。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "美国和以色列对伊朗新袭击",
+    "线下石油价格上涨",
+    "比特币价格下滑"
+  ],
+  "category": "finance",
+  "tags": [
+    "油价波动",
+    "比特币",
+    "中东冲突",
+    "能源市场",
+    "避险情绪"
+  ],
+  "entities": [
+    "Oil",
+    "Israel",
+    "Iran"
+  ],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+  "publishedAt": "2027-01-02T02:26:00.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "67ade5effdf04b9d",
+  "status": "published"
+}

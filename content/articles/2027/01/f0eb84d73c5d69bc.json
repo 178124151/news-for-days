@@ -1,0 +1,38 @@
+{
+  "id": "f0eb84d73c5d69bc",
+  "slug": "ai-notetaking-startup-plaud-says-an-unauthorized-actor-acces",
+  "titleZh": "Plaud AI记录笔记应用爆出数据泄露事件",
+  "titleOriginal": "AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget)",
+  "summary": "AI笔记应用Plaud于12月15日发现未经授权的访问行为，导致部分银行客户的录音、转录稿和AI摘要泄露。公司已开始通过邮件通知受影响用户。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "Plaud爆出数据泄露事件",
+    "涉及客户录音、转录和AI摘要",
+    "公司正通知受影响用户"
+  ],
+  "category": "tech",
+  "tags": [
+    "数据泄露",
+    "AI应用",
+    "隐私安全",
+    "Plaud",
+    "网络安全"
+  ],
+  "entities": [
+    "AI",
+    "Plaud",
+    "Dec",
+    "Cheyenne MacDonald",
+    "Engadget"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/270101/p11#a270101p11",
+  "publishedAt": "2027-01-01T18:01:42.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 78,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "40b64f2a921b4a16",
+  "status": "published"
+}

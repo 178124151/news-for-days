@@ -1,0 +1,32 @@
+{
+  "id": "3c572820dfacdf81",
+  "slug": "3c572820dfacdf81",
+  "titleZh": "三部门联合印发网络交易小程序平台合规经营指引",
+  "titleOriginal": "三部门联合印发《网络交易小程序平台合规经营指引》",
+  "summary": "市场监管总局、税务总局、国家网信办联合印发《网络交易小程序平台合规经营指引》，明确小程序平台经营者的规范化发展制度框架和行为准则。要求落实资质审核、建立检查监控制度、强化消费者权益保护等。",
+  "keyPoints": [
+    "三部门联合印发合规指引",
+    "明确小程序平台经营者责任",
+    "要求资质审核和风险监控"
+  ],
+  "category": "tech",
+  "tags": [
+    "网络交易",
+    "小程序",
+    "合规指引",
+    "监管政策",
+    "平台经济"
+  ],
+  "entities": [],
+  "sourceId": "36kr",
+  "sourceName": "36氪",
+  "sourceUrl": "https://36kr.com/newsflashes/4138365499434757?f=rss",
+  "publishedAt": "2027-01-02T02:43:04.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 88,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "773e1f10dce91693",
+  "status": "published"
+}

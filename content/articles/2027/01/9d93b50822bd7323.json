@@ -1,0 +1,39 @@
+{
+  "id": "9d93b50822bd7323",
+  "slug": "openai-anthropic-google-meta-and-other-ai-companies-will-be-",
+  "titleZh": "纽约RAISE法案生效 六大AI公司将面临更严格安全报告",
+  "titleOriginal": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+  "summary": "纽约州RAISE法案于1月1日生效，六大AI实验室将面临更严格的安全事件报告要求。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "RAISE法案于1月1日生效",
+    "六大AI实验室需遵守更严格报告要求",
+    "涉及OpenAI、Anthropic、Google、Meta等公司"
+  ],
+  "category": "finance",
+  "tags": [
+    "AI监管",
+    "安全法案",
+    "合规要求"
+  ],
+  "entities": [
+    "OpenAI",
+    "Anthropic",
+    "Google",
+    "Meta",
+    "AI",
+    "New York",
+    "RAISE Act",
+    "Jan"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+  "publishedAt": "2027-01-01T17:22:10.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 80,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "914efe5a51a40ee3",
+  "status": "published"
+}

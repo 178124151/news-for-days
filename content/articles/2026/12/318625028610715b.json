@@ -1,0 +1,32 @@
+{
+  "id": "318625028610715b",
+  "slug": "318625028610715b",
+  "titleZh": "具身大模型的就业面相当广阔",
+  "titleOriginal": "这年头具身大模型的就业面，属实有点广了啊…",
+  "summary": "材料信息有限。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "具身大模型就业面广",
+    "模型能力用于新行业作业",
+    "信息有限"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "具身大模型",
+    "就业",
+    "行业应用",
+    "信息有限"
+  ],
+  "entities": [],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/520408.html",
+  "publishedAt": "2026-12-31T08:16:03.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5789da78f8f5b821",
+  "status": "published"
+}

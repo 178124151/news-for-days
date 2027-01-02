@@ -1,0 +1,38 @@
+{
+  "id": "858fda9de5778746",
+  "slug": "understanding-state-tracking-in-multimodal-llms-a-study-of-f",
+  "titleZh": "多模态大语言模型状态跟踪研究：最终状态充分性分析",
+  "titleOriginal": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+  "summary": "研究提出最终状态充分性要求：最终状态确定答案分布。通过使用相同最终图的相反更新顺序作为对照测试。七款模型在四节点完整图上均违反该要求，其正确答案边际概率随更新顺序变化。Qwen3-VL-8B 与 Gemma-4-12B 虽然四组组合中准确率完美，但三组中正确答案边际仍依赖更新顺序。Gemma-4-12B 的依赖性延伸至非完整四节点图。",
+  "keyPoints": [
+    "七款模型在完整四节点图上违反最终状态充分性",
+    "Qwen3-VL-8B 与 Gemma-4-12B 虽然准确率完美",
+    "Gemma-4-12B 的顺序依赖性延伸至非完整图结构"
+  ],
+  "category": "ai",
+  "tags": [
+    "状态跟踪",
+    "图推理",
+    "多模态模型",
+    "逻辑推理",
+    "模型鲁棒性"
+  ],
+  "entities": [
+    "Understanding State Tracking",
+    "Multimodal LLMs",
+    "A Study",
+    "Final State Sufficiency",
+    "Graph Reasoning"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.51117v1",
+  "publishedAt": "2026-12-31T18:41:19.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 72,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "7bbcc784339499e5",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "4dc2635ca6a7a114",
+  "slug": "ai-4dc263",
+  "titleZh": "亚历山大王因“反人类”热搜：痛批人类太弱智",
+  "titleOriginal": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+  "summary": "亚历山大王在社交媒体上痛批人类太弱智，引发热搜。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "亚历山大王痛批人类太弱智",
+    "引发社交媒体热搜",
+    "评论涉及AI创业话题"
+  ],
+  "category": "ai",
+  "tags": [
+    "亚历山大王",
+    "AI",
+    "热搜",
+    "言论",
+    "科技"
+  ],
+  "entities": [
+    "AI"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/520409.html",
+  "publishedAt": "2026-12-31T08:08:17.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 30,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "3dba4b07fad1db53",
+  "status": "published"
+}

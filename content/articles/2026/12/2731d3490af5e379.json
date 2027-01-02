@@ -1,0 +1,36 @@
+{
+  "id": "2731d3490af5e379",
+  "slug": "lafree-world-model-label-free-pretraining-for-action-conditi",
+  "titleZh": "LaFree World Model: 无标签预训练动作条件 JEPA 世界模型",
+  "titleOriginal": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+  "summary": "LaFreeWM 仅需少量动作标签即可训练。它端到端训练紧凑编码器和潜在动力学模型，对未标记视频学习真实动作。通过命名帧间变化的离散代码替代动作，引导编码器追踪代理。1% 标签下，成功率达 75%，超越 LeWM 的 64%-66%。在 PushT 任务中，更是使成功率。当每个背景图唯一时，模型易学背景而非代理。引入可见帧间变化作为第二目标后，成功率恢复至无背景图水平。",
+  "keyPoints": [
+    "仅需 1% 动作标签即可规划，成功率达 75%",
+    "对单一背景图易产生过拟合，引入帧间变化目标可缓解",
+    "模型体积小且规划速度较 DINO-WM 快 70 倍"
+  ],
+  "category": "ai",
+  "tags": [
+    "世界模型",
+    "强化学习",
+    "无监督预训练",
+    "视频建模",
+    "规划效率"
+  ],
+  "entities": [
+    "LaFree World Model",
+    "Label Free Pretraining",
+    "Action Conditioned JEPA"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.51122v1",
+  "publishedAt": "2026-12-31T18:42:34.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 85,
+  "readMinutes": 2,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "efbb648c3226f3ce",
+  "status": "published"
+}

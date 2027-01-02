@@ -1,0 +1,30 @@
+{
+  "id": "ab2c18cb3db2a7db",
+  "slug": "how-to-regain-control-of-your-feed-if-youre-sticking-with-so",
+  "titleZh": "想重新掌控社交媒体内容流？",
+  "titleOriginal": "How to regain control of your feed if you’re sticking with social media",
+  "summary": "如果不想完全退出社交媒体，可以采取步骤重新掌控内容流，让其重新为你服务。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "不想退出社交媒体可尝试调整内容流",
+    "目标是让内容流重新为用户服务",
+    "可采取具体步骤重新掌控内容体验"
+  ],
+  "category": "tech",
+  "tags": [
+    "社交媒体",
+    "内容管理",
+    "用户体验"
+  ],
+  "entities": [],
+  "sourceId": "techcrunch",
+  "sourceName": "TechCrunch",
+  "sourceUrl": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+  "publishedAt": "2027-01-01T18:00:00.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "557c2e7cf3f90f0e",
+  "status": "published"
+}

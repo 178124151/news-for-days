@@ -1,0 +1,35 @@
+{
+  "id": "5a5bb882cbc12559",
+  "slug": "trump-says-the-u-s-has-launched-airstrikes-against-iran",
+  "titleZh": "特朗普称美已对伊朗发动袭击",
+  "titleOriginal": "Trump says the U.S. has launched airstrikes against Iran",
+  "summary": "美国总统特朗普警告伊朗，若其袭击地区能源资产，美国将摧毁其基础设施。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "特朗普警告伊朗将遭摧毁若袭击能源资产",
+    "美国已对伊朗发动袭击",
+    "地区能源资产成为冲突焦点"
+  ],
+  "category": "finance",
+  "tags": [
+    "地缘政治",
+    "军事行动",
+    "伊朗",
+    "能源安全",
+    "美国外交"
+  ],
+  "entities": [
+    "Trump",
+    "Iran"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+  "publishedAt": "2027-01-02T01:47:44.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "8c571a2a0fdc0bd9",
+  "status": "published"
+}

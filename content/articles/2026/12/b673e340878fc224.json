@@ -1,0 +1,36 @@
+{
+  "id": "b673e340878fc224",
+  "slug": "manifold-ai-3-a1-astra",
+  "titleZh": "Manifold AI流形空间获超 3 亿元A1轮融资",
+  "titleOriginal": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+  "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资，用于构建国产具身 Astra。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "完成超 3 亿元 A1轮融资",
+    "构建国产具身 Astra",
+    "聚焦流形空间技术"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "融资",
+    "具身智能",
+    "国产",
+    "流形空间"
+  ],
+  "entities": [
+    "Manifold AI",
+    "A1",
+    "Astra"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/520317.html",
+  "publishedAt": "2026-12-31T05:28:39.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 75,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "c2c32775dbc6a468",
+  "status": "published"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "5415be94f2b4269a",
+  "slug": "6-stocks-that-look-attractive-because-they-are-beaten-down-b",
+  "titleZh": "税损抛售后的6只具吸引力股票",
+  "titleOriginal": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+  "summary": "一月是投资者以折扣价获取优质股票的好时机，税损抛售可能创造买入机会。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "一月可因税损抛售获取股票折扣",
+    "关注具吸引力的优质股票",
+    "税务因素可能影响股价走势"
+  ],
+  "category": "finance",
+  "tags": [
+    "税损抛售",
+    "投资机会",
+    "股票估值"
+  ],
+  "entities": [],
+  "sourceId": "marketwatch",
+  "sourceName": "MarketWatch",
+  "sourceUrl": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+  "publishedAt": "2027-01-01T18:04:00.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "4dc99b8c2c32042b",
+  "status": "published"
+}

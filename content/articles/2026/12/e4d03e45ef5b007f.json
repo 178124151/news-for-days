@@ -1,0 +1,35 @@
+{
+  "id": "e4d03e45ef5b007f",
+  "slug": "silent-influence-how-minimal-inter-agent-context-shapes-llm-",
+  "titleZh": "LLM行为受最小跨代理上下文影响：静默影响研究",
+  "titleOriginal": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+  "summary": "研究发现，仅通过单句说明 prior 评分，即可显著改变 LLM 评分行为。告诉模型 prior 评分低，94% 任务评分下降；反之亦然。评分变化未在 rationale 中体现，称为‘静默影响’。机制分析指向 Llama-3.1-8B 第24层表示有部分因果贡献。",
+  "keyPoints": [
+    "单句 prior 评分改变 LLM 行为",
+    "低评分导致 94% 任务评分下降",
+    "机制分析指向第24层表示"
+  ],
+  "category": "ai",
+  "tags": [
+    "LLM",
+    "跨代理",
+    "行为偏移",
+    "机制分析",
+    "AI研究"
+  ],
+  "entities": [
+    "Silent Influence",
+    "How Minimal Inter"
+  ],
+  "sourceId": "arxiv-ai",
+  "sourceName": "arXiv cs.AI",
+  "sourceUrl": "https://arxiv.org/abs/2612.51184v1",
+  "publishedAt": "2026-12-31T18:57:20.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 75,
+  "readMinutes": 3,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "a86d087d69f06972",
+  "status": "published"
+}

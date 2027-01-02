@@ -1,0 +1,34 @@
+{
+  "id": "f163afc08c04a375",
+  "slug": "the-strongest-el-nin-o-in-decades-is-set-to-push-up-shipping",
+  "titleZh": "史上最强厄尔尼诺将推升2027年运输与食品价格",
+  "titleOriginal": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+  "summary": "有史以来最强厄尔尼诺现象将在 2027 年推升运输成本和食品价格，因天气扰乱农业生产并复杂化航运路线。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "史上最强厄尔尼诺将在 2027 年影响",
+    "将推升运输和食品价格",
+    "扰乱农业生产和航运路线"
+  ],
+  "category": "finance",
+  "tags": [
+    "气候",
+    "厄尔尼诺",
+    "运输",
+    "食品价格",
+    "2027"
+  ],
+  "entities": [
+    "El Ni"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+  "publishedAt": "2027-01-01T05:01:01.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 65,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "078520ce183b2794",
+  "status": "published"
+}

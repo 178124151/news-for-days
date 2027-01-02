@@ -1,0 +1,36 @@
+{
+  "id": "d3064be6bcbc240f",
+  "slug": "sota-rsi-halo",
+  "titleZh": "百曜科技发布RSI生命科学研发智能体Halo",
+  "titleOriginal": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+  "summary": "百曜科技发布 Halo 生命科学研发智能体，CellAura 版本面向科研机构及生物医药团队开放内测。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "发布 RSI 生命科学研发智能体",
+    "CellAura 版本开放内测",
+    "面向科研及生物医药团队"
+  ],
+  "category": "ai",
+  "tags": [
+    "AI",
+    "生命科学",
+    "研发智能体",
+    "内测",
+    "生物医药"
+  ],
+  "entities": [
+    "SOTA",
+    "RSI",
+    "Halo"
+  ],
+  "sourceId": "qbitai",
+  "sourceName": "量子位",
+  "sourceUrl": "https://www.qbitai.com/2026/12/520306.html",
+  "publishedAt": "2026-12-31T05:21:39.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 70,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "5d87d6bc35d22fc2",
+  "status": "published"
+}

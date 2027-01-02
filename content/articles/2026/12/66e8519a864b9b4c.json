@@ -1,0 +1,32 @@
+{
+  "id": "66e8519a864b9b4c",
+  "slug": "crypto-hack-losses-more-than-tripled-to-a-record-high-in-202",
+  "titleZh": "2026年加密黑客损失激增至 record high $100亿",
+  "titleOriginal": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+  "summary": "2026年加密黑客损失较前年翻三倍，整体盗窃金额达91亿美元，Binance占总额大头。原文信息有限，建议阅读原文。",
+  "keyPoints": [
+    "2026年加密黑客损失翻三倍创纪录",
+    "整体盗窃金额达91亿美元",
+    "Binance占总损失比例最大"
+  ],
+  "category": "finance",
+  "tags": [
+    "加密货币",
+    "安全事件",
+    "损失统计"
+  ],
+  "entities": [
+    "Crypto"
+  ],
+  "sourceId": "cnbc",
+  "sourceName": "CNBC Markets",
+  "sourceUrl": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+  "publishedAt": "2026-12-31T03:26:20.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 85,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "19867009c4e72dfa",
+  "status": "published"
+}

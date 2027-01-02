@@ -1,0 +1,39 @@
+{
+  "id": "f26f3e864e96bffa",
+  "slug": "pitchbook-us-startups-raised-a-record-618-5b-in-2026-over-40",
+  "titleZh": "PitchBook：2026年美国初创公司融资创纪录6185亿美元",
+  "titleOriginal": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+  "summary": "2026年美国初创公司融资总额创纪录达618.5亿美元，其中40%以上集中在Q1，较2025年近乎。AI初创公司融资占比达80%。Blue Origin的10亿美元融资轮次为全球最大风险投资交易。",
+  "keyPoints": [
+    "2026年美国初创融资总额创历史新高",
+    "AI初创公司融资占比达80%",
+    "Blue Origin 10亿美元融资为全球最大VC交易"
+  ],
+  "category": "tech",
+  "tags": [
+    "风险投资",
+    "AI融资",
+    "美国初创",
+    "2026年融资数据",
+    "Blue Origin"
+  ],
+  "entities": [
+    "PitchBook",
+    "US",
+    "Q1",
+    "AI",
+    "Todd Bishop",
+    "GeekWire"
+  ],
+  "sourceId": "techmeme",
+  "sourceName": "Techmeme",
+  "sourceUrl": "https://www.techmeme.com/270101/p14#a270101p14",
+  "publishedAt": "2027-01-01T22:10:01.000Z",
+  "fetchedAt": "2027-01-02T02:51:41.954Z",
+  "importance": 92,
+  "readMinutes": 1,
+  "aiProvider": "nvidia",
+  "aiModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "contentHash": "b7feaef9c63737c9",
+  "status": "published"
+}
